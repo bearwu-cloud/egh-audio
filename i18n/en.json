@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 11,
+  "version": 12,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -947,7 +947,8 @@
     "名醫聲望勳章": "Master Prestige Crest",
     "每次成功治癒病人時，醫院與醫生聲望額外獲得 +50% 漲幅": "Grants an extra +50% doctor and hospital prestige gain each time a patient is cured",
     "急救電擊器": "Emergency Defibrillator",
-    "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Automatically saves a patient once per case during a surgery crisis with zero penalty"
+    "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Automatically saves a patient once per case during a surgery crisis with zero penalty",
+    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 styles unlocked by default; buy to unlock all remaining 8 patient styles"
   },
   "cueWords": {
     "昨天": "Yesterday",

@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 11,
+  "version": 12,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2428,7 +2428,8 @@
     "名醫聲望勳章": "Huy Chương Danh Y",
     "每次成功治癒病人時，醫院與醫生聲望額外獲得 +50% 漲幅": "Tăng thêm +50% danh tiếng cho bác sĩ và bệnh viện mỗi khi chữa khỏi một bệnh nhân",
     "急救電擊器": "Máy Sốc Tim Cấp Cứu",
-    "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Tự động cứu nguy miễn phí 1 lần cho mỗi bệnh nhân khi gặp sự cố trong phòng mổ (không bị phạt)"
+    "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Tự động cứu nguy miễn phí 1 lần cho mỗi bệnh nhân khi gặp sự cố trong phòng mổ (không bị phạt)",
+    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "Mặc định mở 2 kiểu; mua để mở khóa ngay 8 kiểu bệnh nhân chữ cái còn lại"
   },
   "cueWords": {
     "昨天": "hôm qua",

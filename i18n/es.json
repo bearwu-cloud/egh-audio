@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 11,
+  "version": 12,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2428,7 +2428,8 @@
     "名醫聲望勳章": "Insignia de Prestigio Médico",
     "每次成功治癒病人時，醫院與醫生聲望額外獲得 +50% 漲幅": "Otorga un +50% adicional de prestigio para el médico y el hospital cada vez que curas a un paciente",
     "急救電擊器": "Desfibrilador de Emergencia",
-    "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Salva automáticamente al paciente 1 vez por caso ante una crisis en quirófano sin penalización"
+    "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Salva automáticamente al paciente 1 vez por caso ante una crisis en quirófano sin penalización",
+    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 estilos disponibles por defecto; cómpralo para desbloquear los otros 8 diseños"
   },
   "cueWords": {
     "昨天": "ayer",
