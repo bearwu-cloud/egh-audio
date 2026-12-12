@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 25,
+  "version": 26,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.24<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.25<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -693,7 +693,10 @@
     "mapToastNeedMoneyRelocate": "Not enough funds! Relocating Doctor's Home costs ${cost}.",
     "tipGoHome": "Go Home",
     "mapToastGoHomeOk": "🏠 Centered on Doctor's Home",
-    "mapToastNoDoctorHome": "No Doctor's Home built yet — reset to start view"
+    "mapToastNoDoctorHome": "No Doctor's Home built yet — reset to start view",
+    "achCelebrateTag": "🎉 Achievement Unlocked!",
+    "achCelebrateNextBtn": "View Certificate →",
+    "achCelebrateRewardFmt": "Bonus +${reward}"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",
