@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 23,
+  "version": 24,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2018,7 +2018,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 148 động từ tiếng Anh thông dụng và 1,480 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v0.9.22<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v0.9.23<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2171,7 +2171,10 @@
     "mapToastDoctorHomeBuiltFree": "🏠 Đã xây Nhà Bác Sĩ miễn phí!",
     "mapToastDoctorHomeRelocated": "🏠 Đã dời Nhà Bác Sĩ với chi phí ${cost}!",
     "mapToastDoctorHomeExists": "Đã có Nhà Bác Sĩ trên bản đồ! Hãy thu hồi miễn phí trước khi dời sang vị trí mới ($20,000).",
-    "mapToastNeedMoneyRelocate": "Không đủ tiền! Chi phí dời Nhà Bác Sĩ là ${cost}."
+    "mapToastNeedMoneyRelocate": "Không đủ tiền! Chi phí dời Nhà Bác Sĩ là ${cost}.",
+    "tipGoHome": "Về Nhà",
+    "mapToastGoHomeOk": "🏠 Đã về Nhà Bác Sĩ",
+    "mapToastNoDoctorHome": "Chưa xây Nhà Bác Sĩ — đã về góc nhìn ban đầu"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",

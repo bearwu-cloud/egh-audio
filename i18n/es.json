@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 23,
+  "version": 24,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2018,7 +2018,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 148 verbos esenciales en inglés y 1,480 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v0.9.22<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v0.9.23<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2171,7 +2171,10 @@
     "mapToastDoctorHomeBuiltFree": "🏠 ¡Casa del Doctor construida gratis!",
     "mapToastDoctorHomeRelocated": "🏠 ¡Casa del Doctor reubicada por ${cost}!",
     "mapToastDoctorHomeExists": "¡Ya tienes una Casa del Doctor en el mapa! Recíclala gratis primero para reubicarla por $20,000.",
-    "mapToastNeedMoneyRelocate": "¡Fondos insuficientes! Reubicar la Casa del Doctor cuesta ${cost}."
+    "mapToastNeedMoneyRelocate": "¡Fondos insuficientes! Reubicar la Casa del Doctor cuesta ${cost}.",
+    "tipGoHome": "Ir a Casa",
+    "mapToastGoHomeOk": "🏠 En la Casa del Doctor",
+    "mapToastNoDoctorHome": "Aún no hay Casa del Doctor — vista inicial restaurada"
   },
   "catalog": {
     "實習醫生": "Médico interno",

@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 23,
+  "version": 24,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2018,7 +2018,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞148語と日常例文1,480文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v0.9.22<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v0.9.23<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2171,7 +2171,10 @@
     "mapToastDoctorHomeBuiltFree": "🏠 「ドクターの家」を無料で建てました！",
     "mapToastDoctorHomeRelocated": "🏠 引越し費用 ${cost} で「ドクターの家」を再建しました！",
     "mapToastDoctorHomeExists": "マップにすでに「ドクターの家」があります！引越す場合は先に無料回収してから $20,000 で再建してください。",
-    "mapToastNeedMoneyRelocate": "資金不足！ドクターの家の引越しには ${cost} が必要です！"
+    "mapToastNeedMoneyRelocate": "資金不足！ドクターの家の引越しには ${cost} が必要です！",
+    "tipGoHome": "家へ戻る",
+    "mapToastGoHomeOk": "🏠 「ドクターの家」へ移動しました",
+    "mapToastNoDoctorHome": "まだ「ドクターの家」が建てられていないため、初期視点に戻りました"
   },
   "catalog": {
     "實習醫生": "研修医",

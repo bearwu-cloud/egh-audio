@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 23,
+  "version": 24,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.22<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.23<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -690,7 +690,10 @@
     "mapToastDoctorHomeBuiltFree": "🏠 Doctor's Home built for free!",
     "mapToastDoctorHomeRelocated": "🏠 Relocated Doctor's Home for ${cost}!",
     "mapToastDoctorHomeExists": "You already have a Doctor's Home on the map! Recycle it for free first, then relocate for $20,000.",
-    "mapToastNeedMoneyRelocate": "Not enough funds! Relocating Doctor's Home costs ${cost}."
+    "mapToastNeedMoneyRelocate": "Not enough funds! Relocating Doctor's Home costs ${cost}.",
+    "tipGoHome": "Go Home",
+    "mapToastGoHomeOk": "🏠 Centered on Doctor's Home",
+    "mapToastNoDoctorHome": "No Doctor's Home built yet — reset to start view"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",
