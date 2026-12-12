@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 18,
+  "version": 19,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1634,7 +1634,7 @@
     "Yesterday, we went to slide down the slide.": "昨天，我们去玩滑梯。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v0.9.17<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v0.9.18<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 148 个常用英语动词与 1,480 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -2079,12 +2079,12 @@
     "ach_misdiag_d": "在诊症室累计发生 {target} 次误诊经验",
     "ach_angel_t": "小天使护送队",
     "ach_angel_d": "累计 {target} 位病人变成小天使飘走",
-    "toolBuildTrailName": "建造小路 (0.1格)",
-    "toolEraseTrailName": "消除小路 (0.1格)",
+    "toolBuildTrailName": "建造小路",
+    "toolEraseTrailName": "消除小路",
     "freeLbl": "免费",
     "mapTrailModalTitle": "🪨 城市泥土小路",
-    "mapTrailModalSub": "坐标 ({x}, {y}) · 以 0.1 格为单位，消除后除非重建否则不再生",
-    "mapEraseOneTrailBtn": "🧹 消除这一小段小路 (0.1格)",
+    "mapTrailModalSub": "坐标 ({x}, {y}) · 消除后除非重建否则不再生",
+    "mapEraseOneTrailBtn": "🧹 消除这一小段小路",
     "mapEraseChainTrailBtn": "🧹 消除整条相连小路",
     "mapSwitchBuildTrailBtn": "🪨 自己建造延伸小路",
     "mapToastTrailBuilt": "🪨 已建造小路！",
@@ -2152,7 +2152,7 @@
     "mapHammerActiveSub": "在地图上点选或滑动即可铲除道路，对其他建筑物没有效果",
     "mapHammerToBuildBtn": "🪨 铺路",
     "mapTrailBuildActiveTitle": "🪨 建造小路模式（${cost}）",
-    "mapTrailBuildActiveSub": "在地图空地点击或滑动即可铺设 0.1 格小路",
+    "mapTrailBuildActiveSub": "在地图空地点击或滑动即可铺设小路",
     "mapBuildToHammerBtn": "🔨 除路",
     "mapBackListBtn": "列表",
     "mapToastPickTrailBuild": "🪨 已选建造小路（${cost}）：请在地图空地点击或滑动铺设！",
