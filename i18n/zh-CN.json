@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 29,
+  "version": 30,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1634,7 +1634,7 @@
     "Yesterday, we went to slide down the slide.": "昨天，我们去玩滑梯。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v0.9.28<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v0.9.29<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 148 个常用英语动词与 1,480 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -2179,7 +2179,8 @@
     "achCelebrateNextBtn": "查看荣誉奖状 →",
     "achCelebrateRewardFmt": "奖励奖金 +${reward}",
     "emergSurgTitle": "诊断有误！病人在诊疗室外！",
-    "diagWrongSurgMsg": "刚才的「{base}（{mean}）」并不是你诊断的手术类别，病人仍在诊疗室外等候，请重新安排诊断！"
+    "diagWrongSurgMsg": "刚才的「{base}（{mean}）」并不是你诊断的手术类别，病人仍在诊疗室外等候，请重新安排诊断！",
+    "tipDockShop": "前往医疗商店"
   },
   "catalog": {
     "♨️ 迷你小溫泉 (1×1)": "♨️ 迷你小温泉 (1×1)",
