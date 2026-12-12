@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 30,
+  "version": 31,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -2018,7 +2018,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 148개와 생활 예문 1,480문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v0.9.29<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v0.9.30<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/6",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2180,7 +2180,18 @@
     "achCelebrateRewardFmt": "보너스 +${reward}",
     "emergSurgTitle": "진단 오류! 환자가 진료실 밖에 있습니다!",
     "diagWrongSurgMsg": "방금 「{base}({mean})」 환자는 다른 수술 유형이 필요합니다. 진료실 밖에서 대기 중이니 다시 진단해 주세요!",
-    "tipDockShop": "병원 상점 열기"
+    "tipDockShop": "병원 상점 열기",
+    "progTapViewHint": "자세히",
+    "progModalLandsTitle": "개발된 땅 목록",
+    "progModalBldgsTitle": "건설된 건물 목록",
+    "progModalChartTitle": "땅별 건물 비율",
+    "progPlotSizeFmt": "크기 {cols}×{rows} (총 {cells}칸)",
+    "progPlotOccFmt": "{bldgs}개 · 사용 {occ}/{cells}칸 ({pct}%)",
+    "progBldgSummaryFmt": "총 {total}개 (병원 {hosps}곳 · 시설/조경 {others}개)",
+    "progBldgEmpty": "아직 건설된 건물이 없습니다.",
+    "progChartOverview": "땅별 건물 분포 원형 차트",
+    "progChartCellsFmt": "{occ}/{cap}칸",
+    "progTotalLvFmt": "누적 Lv.{lv}"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

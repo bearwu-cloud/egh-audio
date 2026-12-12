@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 30,
+  "version": 31,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.29<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.30<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -699,7 +699,18 @@
     "achCelebrateRewardFmt": "Bonus +${reward}",
     "emergSurgTitle": "Wrong Surgery Type! Patient is outside the clinic room!",
     "diagWrongSurgMsg": "\"{base} ({mean})\" needs a different surgery type—the patient is waiting right outside the clinic room. Please re-diagnose!",
-    "tipDockShop": "Open Hospital Shop"
+    "tipDockShop": "Open Hospital Shop",
+    "progTapViewHint": "View",
+    "progModalLandsTitle": "Developed Lands",
+    "progModalBldgsTitle": "Built Structures",
+    "progModalChartTitle": "Land Building Ratio",
+    "progPlotSizeFmt": "Size {cols}×{rows} ({cells} tiles)",
+    "progPlotOccFmt": "{bldgs} built · {occ}/{cells} tiles ({pct}%)",
+    "progBldgSummaryFmt": "{total} total ({hosps} hospitals · {others} facilities/scenery)",
+    "progBldgEmpty": "No buildings have been built yet.",
+    "progChartOverview": "City Building Share Chart",
+    "progChartCellsFmt": "{occ}/{cap} tiles",
+    "progTotalLvFmt": "Total Lv.{lv}"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

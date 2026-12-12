@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 30,
+  "version": 31,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2018,7 +2018,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞148語と日常例文1,480文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v0.9.29<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v0.9.30<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2180,7 +2180,18 @@
     "achCelebrateRewardFmt": "ボーナス +${reward}",
     "emergSurgTitle": "診断違い！患者は診察室の外にいます！",
     "diagWrongSurgMsg": "さきほどの「{base}（{mean}）」は手術の種類が異なります。患者はまだ診察室の外で待っていますので、再診断してください！",
-    "tipDockShop": "医療ショップを開く"
+    "tipDockShop": "医療ショップを開く",
+    "progTapViewHint": "詳細",
+    "progModalLandsTitle": "開発済みの土地",
+    "progModalBldgsTitle": "建設済みの建物",
+    "progModalChartTitle": "土地別の建物比率",
+    "progPlotSizeFmt": "サイズ {cols}×{rows}（全 {cells} マス）",
+    "progPlotOccFmt": "{bldgs} 棟 · 使用 {occ}/{cells} マス（{pct}%）",
+    "progBldgSummaryFmt": "合計 {total} 棟（病院 {hosps} 棟 · 施設/景観 {others} 棟）",
+    "progBldgEmpty": "まだ建物が建てられていません。",
+    "progChartOverview": "土地別建物割合グラフ",
+    "progChartCellsFmt": "{occ}/{cap} マス",
+    "progTotalLvFmt": "累計 Lv.{lv}"
   },
   "catalog": {
     "實習醫生": "研修医",
