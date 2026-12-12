@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 15,
+  "version": 16,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.13<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.14<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/5",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -623,7 +623,7 @@
     "shopWearBtn": "👕 Equip",
     "shopAlertCoatWhite": "Switched back to Classic White Coat!",
     "shopSecCoats": "👔 Doctor Lab Coats (Live Preview)",
-    "shopSecSkills": "⚡ Master Surgeon Skills (Permanent)",
+    "shopSecSkills": "⚡ Surgery Skills (Single-Use · Button-Activated · Max 99)",
     "shopSecPerks": "🏥 Clinic Upgrades",
     "cashierRefDiscount20": ", Smart Glasses ref deduction only 20%",
     "surgDefibSavedTime": "⚡ Defibrillator activated! Fine waived & safe time extended!",
@@ -652,7 +652,20 @@
     "priceEdDefFmt": "Default ${price}",
     "priceEdCustomTag": "Custom",
     "priceEdResetOneTitle": "Reset to default",
-    "priceEdSaveBtn": "💾 Save Prices"
+    "priceEdSaveBtn": "💾 Save Prices",
+    "shopStockFmt": "Stock {cur} / {max}",
+    "shopConsSkillNote": "Single-use · Tap button in Surgery",
+    "shopConsDefibNote": "Single-use · Auto-rescue in crisis",
+    "shopMaxCapBtn": "✅ Max {max}",
+    "shopAlertMaxQty": "You have reached the carry limit ({max}) for this item!",
+    "surgSkillActiveTag": "✓ Active",
+    "surgSkillLaunchFmt": "Use ×{qty}",
+    "surgSkillHealthyNoCut": "Healthy patients need no cut — God Scalpel cannot be used!",
+    "surgSkillNoDecoys": "No decoy letters left in the letter bank!",
+    "surgSkillHourglassOn": "⏳ Hourglass activated! Surgery timer +20s!",
+    "surgSkillScalpelOn": "🔪 God Scalpel active! Next cut slices all seams!",
+    "surgSkillGlueOn": "🧪 Life Glue active! One touch seals each cut 100%!",
+    "surgSkillXrayOn": "🔬 X-Ray Vision activated! Removed {count} decoy letter(s)!"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

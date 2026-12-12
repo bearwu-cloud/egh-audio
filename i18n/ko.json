@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 15,
+  "version": 16,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -2018,7 +2018,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 148개와 생활 예문 1,480문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v0.9.13<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v0.9.14<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/5",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2104,7 +2104,7 @@
     "shopWearBtn": "👕 갈아입기",
     "shopAlertCoatWhite": "기본 흰색 가운으로 변경했습니다!",
     "shopSecCoats": "👔 의사 가운 컬렉션 (실시간 미리보기)",
-    "shopSecSkills": "⚡ 명의 수술 스킬 (영구 적용)",
+    "shopSecSkills": "⚡ 명의 수술 스킬 (1회용 · 버튼 발동 · 최대 99)",
     "shopSecPerks": "🏥 진료실 업그레이드",
     "cashierRefDiscount20": ", 스마트 안경으로 참고 차감 20%만 적용",
     "surgDefibSavedTime": "⚡ 응급 제세동기 작동! 벌금 면제 및 안전 시간 연장!",
@@ -2133,7 +2133,20 @@
     "priceEdDefFmt": "기본 ${price}",
     "priceEdCustomTag": "맞춤",
     "priceEdResetOneTitle": "기본값 복원",
-    "priceEdSaveBtn": "💾 가격 저장"
+    "priceEdSaveBtn": "💾 가격 저장",
+    "shopStockFmt": "보유 {cur} / {max}",
+    "shopConsSkillNote": "1회용 · 수술실 버튼으로 발동",
+    "shopConsDefibNote": "1회용 · 위기 시 자동 응급 처치",
+    "shopMaxCapBtn": "✅ 최대 {max}",
+    "shopAlertMaxQty": "보유 한도({max}개)에 도달했습니다!",
+    "surgSkillActiveTag": "✓ 발동 중",
+    "surgSkillLaunchFmt": "사용 ×{qty}",
+    "surgSkillHealthyNoCut": "건강한 환자는 절개가 필요 없어 사용할 수 없습니다!",
+    "surgSkillNoDecoys": "남은 오답 알파벳이 없습니다!",
+    "surgSkillHourglassOn": "⏳ 모래시계 발동! 수술 시간 +20초!",
+    "surgSkillScalpelOn": "🔪 신의 메스 발동! 한 번에 모든 이음새 절개!",
+    "surgSkillGlueOn": "🧪 생명 접착제 발동! 한 번만 발라도 100% 봉합!",
+    "surgSkillXrayOn": "🔬 명의 투시 발동! 방해 글자 {count}개 제거!"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

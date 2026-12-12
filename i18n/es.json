@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 15,
+  "version": 16,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2018,7 +2018,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 148 verbos esenciales en inglés y 1,480 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v0.9.13<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v0.9.14<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/5",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2104,7 +2104,7 @@
     "shopWearBtn": "👕 Ponerse",
     "shopAlertCoatWhite": "¡Volviste a la bata blanca clásica!",
     "shopSecCoats": "👔 Batas Médicas (Vista previa real)",
-    "shopSecSkills": "⚡ Habilidades Quirúrgicas (Permanentes)",
+    "shopSecSkills": "⚡ Habilidades quirúrgicas (1 uso · Botón · Máx. 99)",
     "shopSecPerks": "🏥 Mejoras de Clínica",
     "cashierRefDiscount20": ", Gafas Inteligentes solo descuentan 20%",
     "surgDefibSavedTime": "⚡ ¡Desfibrilador activado! ¡Multa anulada y tiempo seguro ampliado!",
@@ -2133,7 +2133,20 @@
     "priceEdDefFmt": "Base ${price}",
     "priceEdCustomTag": "Editado",
     "priceEdResetOneTitle": "Restaurar base",
-    "priceEdSaveBtn": "💾 Guardar precios"
+    "priceEdSaveBtn": "💾 Guardar precios",
+    "shopStockFmt": "Stock {cur} / {max}",
+    "shopConsSkillNote": "1 uso · Activar con botón en cirugía",
+    "shopConsDefibNote": "1 uso · Rescate automático en crisis",
+    "shopMaxCapBtn": "✅ Máx. {max}",
+    "shopAlertMaxQty": "¡Has alcanzado el límite ({max}) para este artículo!",
+    "surgSkillActiveTag": "✓ Activo",
+    "surgSkillLaunchFmt": "Usar ×{qty}",
+    "surgSkillHealthyNoCut": "¡Paciente sano: no puedes usar el Bisturí Divino!",
+    "surgSkillNoDecoys": "¡No quedan letras distractoras en el banco!",
+    "surgSkillHourglassOn": "⏳ ¡Reloj de arena activo! ¡Tiempo +20s!",
+    "surgSkillScalpelOn": "🔪 ¡Bisturí Divino activo! ¡Corta todas las uniones!",
+    "surgSkillGlueOn": "🧪 ¡Pegamento Vital activo! ¡Un toque sella al 100%!",
+    "surgSkillXrayOn": "🔬 ¡Visión Rayos X activa! ¡{count} distractor(es) eliminado(s)!"
   },
   "catalog": {
     "實習醫生": "Médico interno",

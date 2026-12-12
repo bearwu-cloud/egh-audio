@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 15,
+  "version": 16,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2018,7 +2018,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞148語と日常例文1,480文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v0.9.13<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v0.9.14<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/5",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2104,7 +2104,7 @@
     "shopWearBtn": "👕 着替える",
     "shopAlertCoatWhite": "クラシックな白衣に戻しました！",
     "shopSecCoats": "👔 白衣コレクション（リアルタイム試着）",
-    "shopSecSkills": "⚡ 名医手術スキル（永続効果）",
+    "shopSecSkills": "⚡ 神医手術スキル（使い切り・ボタン発動・最大99）",
     "shopSecPerks": "🏥 診察室アイテム",
     "cashierRefDiscount20": "（スマート眼鏡で減額を20%に軽減）",
     "surgDefibSavedTime": "⚡ 救急AED作動！罰金免除＆制限時間を延長！",
@@ -2133,7 +2133,20 @@
     "priceEdDefFmt": "標準 ${price}",
     "priceEdCustomTag": "カスタム",
     "priceEdResetOneTitle": "初期価格に戻す",
-    "priceEdSaveBtn": "💾 価格を保存"
+    "priceEdSaveBtn": "💾 価格を保存",
+    "shopStockFmt": "所持 {cur} / {max}",
+    "shopConsSkillNote": "使い切り・手術室でボタン発動",
+    "shopConsDefibNote": "使い切り・危機時に自動救護",
+    "shopMaxCapBtn": "✅ 上限 {max}",
+    "shopAlertMaxQty": "所持上限（{max}個）に達しています！",
+    "surgSkillActiveTag": "✓ 発動中",
+    "surgSkillLaunchFmt": "発動 ×{qty}",
+    "surgSkillHealthyNoCut": "健康な患者に切開は不要なため使用できません！",
+    "surgSkillNoDecoys": "候補にダミー文字が残っていません！",
+    "surgSkillHourglassOn": "⏳ 砂時計発動！制限時間 +20秒！",
+    "surgSkillScalpelOn": "🔪 神の一刀発動！一太刀で全継ぎ目を切開！",
+    "surgSkillGlueOn": "🧪 生命の接着剤発動！ひと塗りで100%癒合！",
+    "surgSkillXrayOn": "🔬 神医透視発動！ダミー文字を {count} 個除去しました！"
   },
   "catalog": {
     "實習醫生": "研修医",

@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 15,
+  "version": 16,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2018,7 +2018,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 148 động từ tiếng Anh thông dụng và 1,480 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v0.9.13<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v0.9.14<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/5",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2104,7 +2104,7 @@
     "shopWearBtn": "👕 Mặc vào",
     "shopAlertCoatWhite": "Đã đổi lại Áo Blouse Trắng!",
     "shopSecCoats": "👔 Áo Blouse Bác sĩ (Xem trước trực tiếp)",
-    "shopSecSkills": "⚡ Kỹ năng Phẫu thuật (Vĩnh viễn)",
+    "shopSecSkills": "⚡ Kỹ năng phẫu thuật (Dùng 1 lần · Bấm nút · Tối đa 99)",
     "shopSecPerks": "🏥 Trang bị Phòng khám",
     "cashierRefDiscount20": ", Kính thông minh chỉ trừ 20%",
     "surgDefibSavedTime": "⚡ Máy sốc tim đã kích hoạt! Miễn phạt & gia hạn thời gian an toàn!",
@@ -2133,7 +2133,20 @@
     "priceEdDefFmt": "Mặc định ${price}",
     "priceEdCustomTag": "Tùy chỉnh",
     "priceEdResetOneTitle": "Khôi phục mặc định",
-    "priceEdSaveBtn": "💾 Lưu giá"
+    "priceEdSaveBtn": "💾 Lưu giá",
+    "shopStockFmt": "Tồn kho {cur} / {max}",
+    "shopConsSkillNote": "Dùng 1 lần · Bấm nút kích hoạt trong phòng mổ",
+    "shopConsDefibNote": "Dùng 1 lần · Tự động cứu nguy khi gặp sự cố",
+    "shopMaxCapBtn": "✅ Tối đa {max}",
+    "shopAlertMaxQty": "Đã đạt giới hạn mang theo ({max}) cho vật phẩm này!",
+    "surgSkillActiveTag": "✓ Đang bật",
+    "surgSkillLaunchFmt": "Dùng ×{qty}",
+    "surgSkillHealthyNoCut": "Bệnh nhân khỏe mạnh không cần rạch dao!",
+    "surgSkillNoDecoys": "Không còn chữ cái gây nhiễu nào!",
+    "surgSkillHourglassOn": "⏳ Đồng hồ cát đã bật! Thời gian phẫu thuật +20 giây!",
+    "surgSkillScalpelOn": "🔪 Dao Thần đã bật! Một nhát cắt đứt mọi khe chữ!",
+    "surgSkillGlueOn": "🧪 Keo Sinh Học đã bật! Chạm nhẹ lành ngay 100%!",
+    "surgSkillXrayOn": "🔬 Thấu Thị đã bật! Đã loại bỏ {count} chữ cái nhiễu!"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
