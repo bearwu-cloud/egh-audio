@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 21,
+  "version": 22,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -1751,7 +1751,7 @@
     "mapToastBuiltQuotaOk": ", 목표 달성으로 새 땅 확장 가능!",
     "mapBldgSizeFmt": "차지 크기: {w} × {h}",
     "mapRecycleBtnFmt": "♻️ 이 건물 반값 회수 (+${refund} 환급)",
-    "mapToastRecycled": "♻️ 건물을 반값으로 회수하여 +${refund}가 환급되었습니다",
+    "mapToastRecycled": "회수됨",
     "mapHospTierFmt": "🏷️ 현재 등급: {tier} ({size})",
     "mapHospPreFmt": "🏥 병원 평판: {pre}% (10% 달성 및 자금 $20000 보유 시 업그레이드 가능)",
     "mapHospWordsFmt": "📖 전용 단어: {count}단어 잠금됨",
@@ -2018,7 +2018,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 148개와 생활 예문 1,480문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v0.9.20<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v0.9.21<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/5",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2156,7 +2156,8 @@
     "mapBuildToHammerBtn": "🔨 철거",
     "mapBackListBtn": "목록",
     "mapToastPickTrailBuild": "🪨 소로 건설 (${cost}): 빈 땅을 탭하거나 드래그하세요!",
-    "mapToastPickTrailErase": "🔨 망치 철거 (${cost}): 길을 탭하거나 드래그하세요!"
+    "mapToastPickTrailErase": "🔨 망치 철거 (${cost}): 길을 탭하거나 드래그하세요!",
+    "mapRecycleBtnLbl": "회수"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

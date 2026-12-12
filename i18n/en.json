@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 21,
+  "version": 22,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -270,7 +270,7 @@
     "mapToastBuiltQuotaOk": "—goal reached! Ready to expand new land!",
     "mapBldgSizeFmt": "Footprint: {w} × {h}",
     "mapRecycleBtnFmt": "♻️ Recycle Building at 50% (+${refund} refund)",
-    "mapToastRecycled": "♻️ Building recycled for 50% refund (+${refund})",
+    "mapToastRecycled": "Recycled",
     "mapHospTierFmt": "🏷️ Current Tier: {tier} ({size})",
     "mapHospPreFmt": "🏥 Hospital Reputation: {pre}% (Upgrade at 10% & $20,000)",
     "mapHospWordsFmt": "📖 Assigned Words: {count} locked",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.20<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.21<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/5",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -675,7 +675,8 @@
     "mapBuildToHammerBtn": "🔨 Remove",
     "mapBackListBtn": "List",
     "mapToastPickTrailBuild": "🪨 Build Trail (${cost}) selected: Tap or swipe empty land!",
-    "mapToastPickTrailErase": "🔨 Hammer (${cost}) selected: Tap or swipe trails to remove!"
+    "mapToastPickTrailErase": "🔨 Hammer (${cost}) selected: Tap or swipe trails to remove!",
+    "mapRecycleBtnLbl": "Recycle"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

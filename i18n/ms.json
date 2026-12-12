@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 21,
+  "version": 22,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -1751,7 +1751,7 @@
     "mapToastBuiltQuotaOk": ", sasaran dicapai untuk meluaskan tanah baharu!",
     "mapBldgSizeFmt": "Saiz tapak: {w} × {h}",
     "mapRecycleBtnFmt": "♻️ Kitar semula bangunan ini pada separuh harga (pulangan +${refund})",
-    "mapToastRecycled": "♻️ Bangunan dikitar semula pada separuh harga, pulangan +${refund}",
+    "mapToastRecycled": "Dikitar semula",
     "mapHospTierFmt": "🏷️ Peringkat semasa: {tier} ({size})",
     "mapHospPreFmt": "🏥 Reputasi hospital: {pre}% (capai 10% dan wang $20000 untuk naik taraf)",
     "mapHospWordsFmt": "📖 Kata kerja khusus: {count} perkataan dikunci",
@@ -2018,7 +2018,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 148 kata kerja Inggeris lazim dan 1,480 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v0.9.20<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v0.9.21<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/5",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2156,7 +2156,8 @@
     "mapBuildToHammerBtn": "🔨 Buang",
     "mapBackListBtn": "Senarai",
     "mapToastPickTrailBuild": "🪨 Bina Laluan (${cost}): Ketik atau leret pada tanah!",
-    "mapToastPickTrailErase": "🔨 Tukul (${cost}): Ketik atau leret pada laluan!"
+    "mapToastPickTrailErase": "🔨 Tukul (${cost}): Ketik atau leret pada laluan!",
+    "mapRecycleBtnLbl": "Kitar Semula"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

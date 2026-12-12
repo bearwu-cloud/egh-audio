@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 21,
+  "version": 22,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -1751,7 +1751,7 @@
     "mapToastBuiltQuotaOk": ", ¡ya puedes expandir un nuevo terreno!",
     "mapBldgSizeFmt": "Tamaño ocupado: {w} × {h}",
     "mapRecycleBtnFmt": "♻️ Reciclar edificio al 50% (reembolso +${refund})",
-    "mapToastRecycled": "♻️ Edificio reciclado al 50%; recibiste +${refund}",
+    "mapToastRecycled": "Reciclado",
     "mapHospTierFmt": "🏷️ Categoría actual: {tier} ({size})",
     "mapHospPreFmt": "🏥 Prestigio del hospital: {pre}% (mejorable con 10% y $20000)",
     "mapHospWordsFmt": "📖 Verbos exclusivos: {count} palabras asignadas",
@@ -2018,7 +2018,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 148 verbos esenciales en inglés y 1,480 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v0.9.20<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v0.9.21<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/5",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2156,7 +2156,8 @@
     "mapBuildToHammerBtn": "🔨 Quitar",
     "mapBackListBtn": "Lista",
     "mapToastPickTrailBuild": "🪨 Crear camino (${cost}): ¡Toca o desliza en el mapa!",
-    "mapToastPickTrailErase": "🔨 Martillo (${cost}): ¡Toca o desliza sobre caminos!"
+    "mapToastPickTrailErase": "🔨 Martillo (${cost}): ¡Toca o desliza sobre caminos!",
+    "mapRecycleBtnLbl": "Reciclar"
   },
   "catalog": {
     "實習醫生": "Médico interno",

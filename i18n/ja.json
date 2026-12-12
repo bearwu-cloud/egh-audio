@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 21,
+  "version": 22,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -1751,7 +1751,7 @@
     "mapToastBuiltQuotaOk": "・条件達成で新しい土地を拡張できます！",
     "mapBldgSizeFmt": "敷地サイズ：{w} × {h}",
     "mapRecycleBtnFmt": "♻️ この建物を半額回収（+${refund} 返金）",
-    "mapToastRecycled": "♻️ 建物を半額回収し、+${refund} が返金されました",
+    "mapToastRecycled": "回収済み",
     "mapHospTierFmt": "🏷️ 現在のグレード：{tier}（{size}）",
     "mapHospPreFmt": "🏥 病院評判：{pre}%（10%以上かつ資金 $20000 でアップグレード可能）",
     "mapHospWordsFmt": "📖 専属単語：{count} 語ロック済み",
@@ -2018,7 +2018,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞148語と日常例文1,480文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v0.9.20<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v0.9.21<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/5",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2156,7 +2156,8 @@
     "mapBuildToHammerBtn": "🔨 撤去",
     "mapBackListBtn": "一覧",
     "mapToastPickTrailBuild": "🪨 小道作成（${cost}）選択中：空き地をタップかスライド！",
-    "mapToastPickTrailErase": "🔨 ハンマー（${cost}）選択中：小道をタップかスライドで撤去！"
+    "mapToastPickTrailErase": "🔨 ハンマー（${cost}）選択中：小道をタップかスライドで撤去！",
+    "mapRecycleBtnLbl": "回収"
   },
   "catalog": {
     "實習醫生": "研修医",

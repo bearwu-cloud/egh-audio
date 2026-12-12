@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 21,
+  "version": 22,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -1751,7 +1751,7 @@
     "mapToastBuiltQuotaOk": ", đã đạt mốc mở rộng đất mới!",
     "mapBldgSizeFmt": "Diện tích chiếm đất: {w} × {h}",
     "mapRecycleBtnFmt": "♻️ Thu hồi công trình nửa giá (hoàn +${refund})",
-    "mapToastRecycled": "♻️ Đã thu hồi công trình nửa giá, hoàn +${refund}",
+    "mapToastRecycled": "Đã thu hồi",
     "mapHospTierFmt": "🏷️ Cấp hiện tại: {tier} ({size})",
     "mapHospPreFmt": "🏥 Danh tiếng bệnh viện: {pre}% (đạt 10% và $20000 để nâng cấp)",
     "mapHospWordsFmt": "📖 Từ vựng riêng: đã khóa {count} từ",
@@ -2018,7 +2018,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 148 động từ tiếng Anh thông dụng và 1,480 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v0.9.20<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v0.9.21<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/5",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2156,7 +2156,8 @@
     "mapBuildToHammerBtn": "🔨 Xóa",
     "mapBackListBtn": "Danh sách",
     "mapToastPickTrailBuild": "🪨 Xây lối đi (${cost}): Chạm hoặc vuốt trên bản đồ!",
-    "mapToastPickTrailErase": "🔨 Búa xóa lối (${cost}): Chạm hoặc vuốt qua lối đi!"
+    "mapToastPickTrailErase": "🔨 Búa xóa lối (${cost}): Chạm hoặc vuốt qua lối đi!",
+    "mapRecycleBtnLbl": "Thu hồi"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
