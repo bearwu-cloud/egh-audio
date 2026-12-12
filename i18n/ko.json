@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 22,
+  "version": 23,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -2018,8 +2018,8 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 148개와 생활 예문 1,480문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v0.9.21<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
-    "obStepFmt": "초보자 안내 {step}/5",
+    "aboutMetaHtml": "버전: v0.9.22<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "obStepFmt": "초보자 안내 {step}/6",
     "achCatAll": "전체",
     "achCatClinic": "진료",
     "achCatHospital": "병원",
@@ -2157,7 +2157,21 @@
     "mapBackListBtn": "목록",
     "mapToastPickTrailBuild": "🪨 소로 건설 (${cost}): 빈 땅을 탭하거나 드래그하세요!",
     "mapToastPickTrailErase": "🔨 망치 철거 (${cost}): 길을 탭하거나 드래그하세요!",
-    "mapRecycleBtnLbl": "회수"
+    "mapRecycleBtnLbl": "회수",
+    "ob4Title": "4단계: 의사의 집 무료로 짓기",
+    "ob4Desc": "지도의 빈 칸을 눌러 1×1「의사의 집」을 무료로 지어 보세요! (이후 무료 회수 후 $20,000 이사 비용으로 재건축 가능)",
+    "ob5Title": "5단계: 영어 동사 선택",
+    "ob5Desc": "이 병원에서 진료할 영어 동사를 고르고 확인을 누르세요.",
+    "ob6Title": "6단계: 환자 진료하기",
+    "ob6Desc": "예문을 듣고 건강함, 경증, 소수술, 대수술 중 알맞은 진단을 선택하세요!",
+    "obDoneDesc": "이제 땅 확장, 병원 및 의사의 집 배치, 단어 선택, 진료까지 모두 익혔습니다!",
+    "mapFreeLbl": "무료",
+    "mapBuiltTag": "건설됨",
+    "mapToastHospPlacedPickHome": "🏥 병원이 완공되었습니다! 빈 땅을 눌러「의사의 집」을 무료로 지으세요!",
+    "mapToastDoctorHomeBuiltFree": "🏠「의사의 집」이 무료로 지어졌습니다!",
+    "mapToastDoctorHomeRelocated": "🏠 이사 비용 ${cost}로「의사의 집」을 이전했습니다!",
+    "mapToastDoctorHomeExists": "지도에 이미「의사의 집」이 있습니다! 이사하려면 먼저 무료 회수 후 $20,000로 다시 지으세요.",
+    "mapToastNeedMoneyRelocate": "자금 부족! 의사의 집 이사에는 ${cost}가 필요합니다!"
   },
   "catalog": {
     "實習醫生": "인턴 의사",
@@ -2489,7 +2503,8 @@
     "星空銀河字型": "별빛 은하수 폰트",
     "解鎖「星空銀河」款式英文字母病人": "「별빛 은하수」 스타일 알파벳 환자 해금",
     "繽紛積木字型": "알록달록 블록 폰트",
-    "解鎖「繽紛積木」款式英文字母病人": "「알록달록 블록」 스타일 알파벳 환자 해금"
+    "解鎖「繽紛積木」款式英文字母病人": "「알록달록 블록」 스타일 알파벳 환자 해금",
+    "醫生的家": "의사의 집"
   },
   "cueWords": {
     "昨天": "어제",

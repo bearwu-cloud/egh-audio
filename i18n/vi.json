@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 22,
+  "version": 23,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2018,8 +2018,8 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 148 động từ tiếng Anh thông dụng và 1,480 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v0.9.21<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
-    "obStepFmt": "Hướng dẫn tân thủ {step}/5",
+    "aboutMetaHtml": "Phiên bản: v0.9.22<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
     "achCatHospital": "Bệnh viện",
@@ -2157,7 +2157,21 @@
     "mapBackListBtn": "Danh sách",
     "mapToastPickTrailBuild": "🪨 Xây lối đi (${cost}): Chạm hoặc vuốt trên bản đồ!",
     "mapToastPickTrailErase": "🔨 Búa xóa lối (${cost}): Chạm hoặc vuốt qua lối đi!",
-    "mapRecycleBtnLbl": "Thu hồi"
+    "mapRecycleBtnLbl": "Thu hồi",
+    "ob4Title": "Bước 4: Xây Nhà Bác Sĩ Miễn Phí",
+    "ob4Desc": "Chạm vào ô đất trống trên bản đồ để xây Nhà Bác Sĩ 1×1 miễn phí! (Sau này có thể thu hồi miễn phí và dời nhà với phí $20,000)",
+    "ob5Title": "Bước 5: Chọn Động từ Tiếng Anh",
+    "ob5Desc": "Chọn các động từ cho bệnh viện này và xác nhận để bắt đầu khám.",
+    "ob6Title": "Bước 6: Khám cho Bệnh nhân",
+    "ob6Desc": "Nghe câu gợi ý và chọn chẩn đoán đúng: Khỏe mạnh, Bệnh nhẹ, Tiểu phẫu hay Đại phẫu!",
+    "obDoneDesc": "Bạn đã biết cách mở rộng đất, đặt bệnh viện, xây Nhà Bác Sĩ, chọn từ vựng và khám bệnh!",
+    "mapFreeLbl": "Miễn phí",
+    "mapBuiltTag": "Đã xây",
+    "mapToastHospPlacedPickHome": "🏥 Bệnh viện đã xong! Hãy chạm ô trống để xây Nhà Bác Sĩ miễn phí!",
+    "mapToastDoctorHomeBuiltFree": "🏠 Đã xây Nhà Bác Sĩ miễn phí!",
+    "mapToastDoctorHomeRelocated": "🏠 Đã dời Nhà Bác Sĩ với chi phí ${cost}!",
+    "mapToastDoctorHomeExists": "Đã có Nhà Bác Sĩ trên bản đồ! Hãy thu hồi miễn phí trước khi dời sang vị trí mới ($20,000).",
+    "mapToastNeedMoneyRelocate": "Không đủ tiền! Chi phí dời Nhà Bác Sĩ là ${cost}."
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
@@ -2489,7 +2503,8 @@
     "星空銀河字型": "Kiểu Chữ Ngân Hà",
     "解鎖「星空銀河」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Ngân Hà\"",
     "繽紛積木字型": "Kiểu Chữ Xếp Hình Rực Rỡ",
-    "解鎖「繽紛積木」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Xếp Hình Rực Rỡ\""
+    "解鎖「繽紛積木」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Xếp Hình Rực Rỡ\"",
+    "醫生的家": "Nhà Bác Sĩ"
   },
   "cueWords": {
     "昨天": "hôm qua",

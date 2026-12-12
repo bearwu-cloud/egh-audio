@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 22,
+  "version": 23,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2018,8 +2018,8 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 148 verbos esenciales en inglés y 1,480 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v0.9.21<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
-    "obStepFmt": "Guía inicial {step}/5",
+    "aboutMetaHtml": "Versión: v0.9.22<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
     "achCatHospital": "Hospital",
@@ -2157,7 +2157,21 @@
     "mapBackListBtn": "Lista",
     "mapToastPickTrailBuild": "🪨 Crear camino (${cost}): ¡Toca o desliza en el mapa!",
     "mapToastPickTrailErase": "🔨 Martillo (${cost}): ¡Toca o desliza sobre caminos!",
-    "mapRecycleBtnLbl": "Reciclar"
+    "mapRecycleBtnLbl": "Reciclar",
+    "ob4Title": "Paso 4: Construye la Casa del Doctor (Gratis)",
+    "ob4Desc": "Toca una casilla vacía del mapa para construir tu Casa del Doctor 1×1 gratis. Luego podrás reciclarla gratis y reubicarla por $20,000.",
+    "ob5Title": "Paso 5: Elige Verbos en Inglés",
+    "ob5Desc": "Selecciona verbos para este hospital y confirma para comenzar.",
+    "ob6Title": "Paso 6: Diagnostica al Paciente",
+    "ob6Desc": "Escucha la frase y elige: Sano, Leve, Cirugía Menor o Cirugía Mayor.",
+    "obDoneDesc": "Ya sabes expandir terrenos, ubicar hospitales, construir tu Casa del Doctor, elegir verbos y diagnosticar pacientes.",
+    "mapFreeLbl": "Gratis",
+    "mapBuiltTag": "Construida",
+    "mapToastHospPlacedPickHome": "🏥 ¡Hospital construido! Toca una casilla vacía para construir la Casa del Doctor gratis.",
+    "mapToastDoctorHomeBuiltFree": "🏠 ¡Casa del Doctor construida gratis!",
+    "mapToastDoctorHomeRelocated": "🏠 ¡Casa del Doctor reubicada por ${cost}!",
+    "mapToastDoctorHomeExists": "¡Ya tienes una Casa del Doctor en el mapa! Recíclala gratis primero para reubicarla por $20,000.",
+    "mapToastNeedMoneyRelocate": "¡Fondos insuficientes! Reubicar la Casa del Doctor cuesta ${cost}."
   },
   "catalog": {
     "實習醫生": "Médico interno",
@@ -2489,7 +2503,8 @@
     "星空銀河字型": "Fuente Galaxia Estelar",
     "解鎖「星空銀河」款式英文字母病人": "Desbloquea el estilo de letra \"Galaxia Estelar\"",
     "繽紛積木字型": "Fuente Bloques de Colores",
-    "解鎖「繽紛積木」款式英文字母病人": "Desbloquea el estilo de letra \"Bloques de Colores\""
+    "解鎖「繽紛積木」款式英文字母病人": "Desbloquea el estilo de letra \"Bloques de Colores\"",
+    "醫生的家": "Casa del Doctor"
   },
   "cueWords": {
     "昨天": "ayer",

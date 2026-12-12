@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 22,
+  "version": 23,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1634,7 +1634,7 @@
     "Yesterday, we went to slide down the slide.": "昨天，我们去玩滑梯。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v0.9.21<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v0.9.22<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 148 个常用英语动词与 1,480 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -1843,7 +1843,7 @@
     "mapToastPickEmpty": "🏥 已选「{label}」，请点击地图空地放置！",
     "mapToastRecycled": "已回收",
     "mapToastRemovedHosp": "♻️ 已移除分院并释放其单字，退还 +${refund}",
-    "obStepFmt": "新手引导 {step}/5",
+    "obStepFmt": "新手引导 {step}/6",
     "pgAnsPh": "答案",
     "pgDefaultReason": "请由家长解答以下算式后继续操作：",
     "pgExternalFmt": "即将开启外部网页「{label}」，请由家长验证后继续：",
@@ -2157,7 +2157,21 @@
     "mapBackListBtn": "列表",
     "mapToastPickTrailBuild": "🪨 已选建造小路（${cost}）：请在地图空地点击或滑动铺设！",
     "mapToastPickTrailErase": "🔨 已选锤子消除小路（${cost}）：请点选或滑动小路移除！",
-    "mapRecycleBtnLbl": "回收"
+    "mapRecycleBtnLbl": "回收",
+    "ob4Title": "第 4 步：免费建立「医生的家」",
+    "ob4Desc": "请在地图上的空地点击安放 1×1「医生的家」（首次免费！日后如需搬迁，可免费回收再付 $20,000 搬迁费重建）。",
+    "ob5Title": "第 5 步：挑选英文单词",
+    "ob5Desc": "为新医院挑选要诊治的英文动词（可直接点「✨ 一键选满 50 字」），再按「确认并开始看诊」。",
+    "ob6Title": "第 6 步：为病人诊症",
+    "ob6Desc": "听听英文句子与提示，判断动词变化：不变选「身体健康」、加 will/ed 选「轻症」、小修改选「小手术」、不规则变化选「大手术」！",
+    "obDoneDesc": "你已经学会选择土地、安放医院、建立医生的家、挑选英文单词与看诊了，祝你在动词医院顺利成为名医！",
+    "mapFreeLbl": "免费",
+    "mapBuiltTag": "已建造",
+    "mapToastHospPlacedPickHome": "🏥 医院已落成！请点选地图空地免费建立「医生的家」！",
+    "mapToastDoctorHomeBuiltFree": "🏠 「医生的家」已免费落成！",
+    "mapToastDoctorHomeRelocated": "🏠 已支付 ${cost} 搬迁费重建「医生的家」！",
+    "mapToastDoctorHomeExists": "地图上已有「医生的家」！如需搬迁，请先点选原屋免费回收，再支付 $20,000 搬迁费重建。",
+    "mapToastNeedMoneyRelocate": "资金不足！搬迁医生的家需要 ${cost} 搬迁费！"
   },
   "catalog": {
     "♨️ 迷你小溫泉 (1×1)": "♨️ 迷你小温泉 (1×1)",
@@ -2489,7 +2503,8 @@
     "星空銀河字型": "星空银河字型",
     "解鎖「星空銀河」款式英文字母病人": "解锁「星空银河」款式英文字母病人",
     "繽紛積木字型": "缤纷积木字型",
-    "解鎖「繽紛積木」款式英文字母病人": "解锁「缤纷积木」款式英文字母病人"
+    "解鎖「繽紛積木」款式英文字母病人": "解锁「缤纷积木」款式英文字母病人",
+    "醫生的家": "医生的家"
   },
   "cueWords": {
     "dragEd": "dragEd",

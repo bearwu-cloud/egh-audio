@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 22,
+  "version": 23,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2018,8 +2018,8 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 148 kata kerja Inggeris lazim dan 1,480 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v0.9.21<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
-    "obStepFmt": "Panduan Permulaan {step}/5",
+    "aboutMetaHtml": "Versi: v0.9.22<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
     "achCatHospital": "Hospital",
@@ -2157,7 +2157,21 @@
     "mapBackListBtn": "Senarai",
     "mapToastPickTrailBuild": "🪨 Bina Laluan (${cost}): Ketik atau leret pada tanah!",
     "mapToastPickTrailErase": "🔨 Tukul (${cost}): Ketik atau leret pada laluan!",
-    "mapRecycleBtnLbl": "Kitar Semula"
+    "mapRecycleBtnLbl": "Kitar Semula",
+    "ob4Title": "Langkah 4: Bina Rumah Doktor Percuma",
+    "ob4Desc": "Ketik petak kosong pada peta untuk membina Rumah Doktor 1×1 secara percuma! (Boleh dikitar semula percuma & berpindah semula dengan $20,000)",
+    "ob5Title": "Langkah 5: Pilih Kata Kerja Inggeris",
+    "ob5Desc": "Pilih kata kerja untuk hospital ini dan tekan sahkan untuk mula merawat.",
+    "ob6Title": "Langkah 6: Diagnosis Pesakit",
+    "ob6Desc": "Dengar ayat dan pilih diagnosis yang betul: Sihat, Ringan, Pembedahan Kecil atau Besar!",
+    "obDoneDesc": "Anda telah menguasai cara meluaskan tanah, membina hospital dan Rumah Doktor, memilih perkataan dan merawat pesakit!",
+    "mapFreeLbl": "Percuma",
+    "mapBuiltTag": "Dibina",
+    "mapToastHospPlacedPickHome": "🏥 Hospital siap dibina! Ketik petak kosong untuk bina Rumah Doktor secara percuma!",
+    "mapToastDoctorHomeBuiltFree": "🏠 Rumah Doktor berjaya dibina secara percuma!",
+    "mapToastDoctorHomeRelocated": "🏠 Rumah Doktor dipindahkan dengan kos ${cost}!",
+    "mapToastDoctorHomeExists": "Rumah Doktor sudah ada di peta! Kitar semula secara percuma dahulu, kemudian pindah dengan $20,000.",
+    "mapToastNeedMoneyRelocate": "Dana tidak mencukupi! Kos pindah Rumah Doktor ialah ${cost}."
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",
@@ -2489,7 +2503,8 @@
     "星空銀河字型": "Fon Galaksi Berbintang",
     "解鎖「星空銀河」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Galaksi Berbintang\"",
     "繽紛積木字型": "Fon Blok Warna-warni",
-    "解鎖「繽紛積木」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Blok Warna-warni\""
+    "解鎖「繽紛積木」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Blok Warna-warni\"",
+    "醫生的家": "Rumah Doktor"
   },
   "cueWords": {
     "昨天": "semalam",

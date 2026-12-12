@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 22,
+  "version": 23,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,8 +537,8 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.21<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
-    "obStepFmt": "Tutorial {step}/5",
+    "aboutMetaHtml": "Version: v0.9.22<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
     "achCatHospital": "Hospital",
@@ -676,7 +676,21 @@
     "mapBackListBtn": "List",
     "mapToastPickTrailBuild": "🪨 Build Trail (${cost}) selected: Tap or swipe empty land!",
     "mapToastPickTrailErase": "🔨 Hammer (${cost}) selected: Tap or swipe trails to remove!",
-    "mapRecycleBtnLbl": "Recycle"
+    "mapRecycleBtnLbl": "Recycle",
+    "ob4Title": "Step 4: Build Doctor's Home (Free)",
+    "ob4Desc": "Tap an empty tile on the map to build your 1×1 Doctor's Home for free! Later you can recycle it for free and relocate for $20,000.",
+    "ob5Title": "Step 5: Pick English Verbs",
+    "ob5Desc": "Select verbs for this hospital (or tap Auto-Pick 50), then tap Confirm to start clinic.",
+    "ob6Title": "Step 6: Diagnose Patient",
+    "ob6Desc": "Listen to the cue and choose: Healthy (no change), Mild (will/-ed), Minor Surgery, or Major Surgery!",
+    "obDoneDesc": "You have learned how to expand land, place a hospital, build your Doctor's Home, pick verbs, and diagnose patients!",
+    "mapFreeLbl": "Free",
+    "mapBuiltTag": "Built",
+    "mapToastHospPlacedPickHome": "🏥 Hospital built! Now tap an empty tile to build your free Doctor's Home!",
+    "mapToastDoctorHomeBuiltFree": "🏠 Doctor's Home built for free!",
+    "mapToastDoctorHomeRelocated": "🏠 Relocated Doctor's Home for ${cost}!",
+    "mapToastDoctorHomeExists": "You already have a Doctor's Home on the map! Recycle it for free first, then relocate for $20,000.",
+    "mapToastNeedMoneyRelocate": "Not enough funds! Relocating Doctor's Home costs ${cost}."
   },
   "catalog": {
     "實習醫生": "Intern Doctor",
@@ -1008,7 +1022,8 @@
     "星空銀河字型": "Starry Galaxy Font",
     "解鎖「星空銀河」款式英文字母病人": "Unlock the \"Starry Galaxy\" letter patient style",
     "繽紛積木字型": "Colorful Blocks Font",
-    "解鎖「繽紛積木」款式英文字母病人": "Unlock the \"Colorful Blocks\" letter patient style"
+    "解鎖「繽紛積木」款式英文字母病人": "Unlock the \"Colorful Blocks\" letter patient style",
+    "醫生的家": "Doctor's Home"
   },
   "cueWords": {
     "昨天": "Yesterday",
