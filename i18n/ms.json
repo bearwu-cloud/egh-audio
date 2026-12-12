@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 17,
+  "version": 18,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2018,7 +2018,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 148 kata kerja Inggeris lazim dan 1,480 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v0.9.16<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v0.9.17<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/5",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2148,9 +2148,15 @@
     "surgSkillGlueOn": "🧪 Gam Hayat aktif! Sekali sapu sembuh 100%!",
     "surgSkillXrayOn": "🔬 Imbasan X-Ray aktif! {count} huruf pengganggu dibuang!",
     "catHammer": "Buang Jalan",
-    "mapHammerActiveTitle": "🔨 Mod Tukul Buang Jalan",
+    "mapHammerActiveTitle": "🔨 Buang Laluan (${cost})",
     "mapHammerActiveSub": "Ketik atau leret pada jalan untuk membuangnya. Bangunan tidak terjejas.",
-    "mapHammerToBuildBtn": "🪨 Bina Jalan"
+    "mapHammerToBuildBtn": "🪨 Bina Jalan",
+    "mapTrailBuildActiveTitle": "🪨 Bina Laluan (${cost})",
+    "mapTrailBuildActiveSub": "Ketik atau leret tanah kosong untuk membina laluan 0.1 petak",
+    "mapBuildToHammerBtn": "🔨 Buang",
+    "mapBackListBtn": "Senarai",
+    "mapToastPickTrailBuild": "🪨 Bina Laluan (${cost}): Ketik atau leret pada tanah!",
+    "mapToastPickTrailErase": "🔨 Tukul (${cost}): Ketik atau leret pada laluan!"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

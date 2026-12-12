@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 17,
+  "version": 18,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1634,7 +1634,7 @@
     "Yesterday, we went to slide down the slide.": "昨天，我们去玩滑梯。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v0.9.16<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v0.9.17<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 148 个常用英语动词与 1,480 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -2148,9 +2148,15 @@
     "surgSkillGlueOn": "🧪 生命胶水已启动！轻涂切口立即 100% 愈合！",
     "surgSkillXrayOn": "🔬 神医透视启动！已消除 {count} 个干扰字母！",
     "catHammer": "除路",
-    "mapHammerActiveTitle": "🔨 锤子除路模式（已启用）",
+    "mapHammerActiveTitle": "🔨 锤子消除小路（${cost}）",
     "mapHammerActiveSub": "在地图上点选或滑动即可铲除道路，对其他建筑物没有效果",
-    "mapHammerToBuildBtn": "🪨 铺路"
+    "mapHammerToBuildBtn": "🪨 铺路",
+    "mapTrailBuildActiveTitle": "🪨 建造小路模式（${cost}）",
+    "mapTrailBuildActiveSub": "在地图空地点击或滑动即可铺设 0.1 格小路",
+    "mapBuildToHammerBtn": "🔨 除路",
+    "mapBackListBtn": "列表",
+    "mapToastPickTrailBuild": "🪨 已选建造小路（${cost}）：请在地图空地点击或滑动铺设！",
+    "mapToastPickTrailErase": "🔨 已选锤子消除小路（${cost}）：请点选或滑动小路移除！"
   },
   "catalog": {
     "♨️ 迷你小溫泉 (1×1)": "♨️ 迷你小温泉 (1×1)",

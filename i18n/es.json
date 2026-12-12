@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 17,
+  "version": 18,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2018,7 +2018,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 148 verbos esenciales en inglés y 1,480 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v0.9.16<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v0.9.17<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/5",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2148,9 +2148,15 @@
     "surgSkillGlueOn": "🧪 ¡Pegamento Vital activo! ¡Un toque sella al 100%!",
     "surgSkillXrayOn": "🔬 ¡Visión Rayos X activa! ¡{count} distractor(es) eliminado(s)!",
     "catHammer": "Quitar camino",
-    "mapHammerActiveTitle": "🔨 Martillo quita-caminos activo",
+    "mapHammerActiveTitle": "🔨 Quitar camino (${cost})",
     "mapHammerActiveSub": "Toca o desliza sobre caminos para quitarlos. No afecta edificios.",
-    "mapHammerToBuildBtn": "🪨 Crear camino"
+    "mapHammerToBuildBtn": "🪨 Crear camino",
+    "mapTrailBuildActiveTitle": "🪨 Crear camino (${cost})",
+    "mapTrailBuildActiveSub": "Toca o desliza sobre tierra libre para trazar caminos de 0.1",
+    "mapBuildToHammerBtn": "🔨 Quitar",
+    "mapBackListBtn": "Lista",
+    "mapToastPickTrailBuild": "🪨 Crear camino (${cost}): ¡Toca o desliza en el mapa!",
+    "mapToastPickTrailErase": "🔨 Martillo (${cost}): ¡Toca o desliza sobre caminos!"
   },
   "catalog": {
     "實習醫生": "Médico interno",
