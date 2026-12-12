@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 14,
+  "version": 15,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2018,7 +2018,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞148語と日常例文1,480文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v0.9.5<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v0.9.13<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/5",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2116,7 +2116,24 @@
     "surgDefibErrMsg": "スペルに誤りがありますが、AEDが$150の罰金を免除し連勝記録を守りました。手術をやり直してください！",
     "shopSecLetterStyles": "🔤 アルファベット患者フォント（初期2種・各$1,000）",
     "surgBtnExitTip": "診察室に戻る",
-    "surgExitShort": "戻る"
+    "surgExitShort": "戻る",
+    "shopCustomPriceBtn": "🏷️ 価格設定",
+    "menuCustomPrices": "商品価格のカスタム",
+    "priceEdTitle": "🏷️ 商品価格のカスタマイズ",
+    "priceEdNoneMod": "すべてデフォルト価格です",
+    "priceEdModFmt": "{mod} / {total} 件の価格をカスタム中",
+    "priceEdHalfBtn": "半額 ×0.5",
+    "priceEdDoubleBtn": "2倍 ×2",
+    "priceEdResetAllBtn": "↺ すべてリセット",
+    "priceEdCatAll": "すべて",
+    "priceEdCatCoat": "白衣",
+    "priceEdCatLetter": "文字フォント",
+    "priceEdCatSkill": "手術スキル",
+    "priceEdCatPerk": "診察室装備",
+    "priceEdDefFmt": "標準 ${price}",
+    "priceEdCustomTag": "カスタム",
+    "priceEdResetOneTitle": "初期価格に戻す",
+    "priceEdSaveBtn": "💾 価格を保存"
   },
   "catalog": {
     "實習醫生": "研修医",

@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 14,
+  "version": 15,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1634,7 +1634,7 @@
     "Yesterday, we went to slide down the slide.": "昨天，我们去玩滑梯。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v0.9.5<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v0.9.13<br>储存模式：本机 + Google Apps Script 云端同步<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 148 个常用英语动词与 1,480 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -2116,7 +2116,24 @@
     "surgDefibErrMsg": "拼写仍有偏差，但除颤仪已免除 $150 赔偿并保护连胜纪录，请重新进行修复手术！",
     "shopSecLetterStyles": "🔤 英文字母病人字型（默认 2 套，每套 $1,000）",
     "surgBtnExitTip": "返回诊症室",
-    "surgExitShort": "返回"
+    "surgExitShort": "返回",
+    "shopCustomPriceBtn": "🏷️ 自定义价格",
+    "menuCustomPrices": "自定义商品价格",
+    "priceEdTitle": "🏷️ 自定义商品价格",
+    "priceEdNoneMod": "当前全部为默认价格",
+    "priceEdModFmt": "已自定义 {mod} / {total} 项商品价格",
+    "priceEdHalfBtn": "全部半价 ×0.5",
+    "priceEdDoubleBtn": "全部加倍 ×2",
+    "priceEdResetAllBtn": "↺ 全部重置",
+    "priceEdCatAll": "全部",
+    "priceEdCatCoat": "医生袍",
+    "priceEdCatLetter": "字母字体",
+    "priceEdCatSkill": "手术技能",
+    "priceEdCatPerk": "诊室装备",
+    "priceEdDefFmt": "默认 ${price}",
+    "priceEdCustomTag": "已自定义",
+    "priceEdResetOneTitle": "恢复默认",
+    "priceEdSaveBtn": "💾 保存价格"
   },
   "catalog": {
     "♨️ 迷你小溫泉 (1×1)": "♨️ 迷你小温泉 (1×1)",

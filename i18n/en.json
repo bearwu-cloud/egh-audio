@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 14,
+  "version": 15,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.5<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.13<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/5",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -635,7 +635,24 @@
     "surgDefibErrMsg": "Spelling is still off, but the defibrillator waived the $150 fine and protected your streak. Please retry the repair surgery!",
     "shopSecLetterStyles": "🔤 Letter Patient Fonts (2 default, $1,000 each)",
     "surgBtnExitTip": "Return to Clinic",
-    "surgExitShort": "Back"
+    "surgExitShort": "Back",
+    "shopCustomPriceBtn": "🏷️ Custom Prices",
+    "menuCustomPrices": "Custom Item Prices",
+    "priceEdTitle": "🏷️ Customize Shop Prices",
+    "priceEdNoneMod": "All items using default prices",
+    "priceEdModFmt": "Customized {mod} / {total} item prices",
+    "priceEdHalfBtn": "Half Price ×0.5",
+    "priceEdDoubleBtn": "Double ×2",
+    "priceEdResetAllBtn": "↺ Reset All",
+    "priceEdCatAll": "All",
+    "priceEdCatCoat": "Lab Coats",
+    "priceEdCatLetter": "Letter Fonts",
+    "priceEdCatSkill": "Surgery Skills",
+    "priceEdCatPerk": "Clinic Perks",
+    "priceEdDefFmt": "Default ${price}",
+    "priceEdCustomTag": "Custom",
+    "priceEdResetOneTitle": "Reset to default",
+    "priceEdSaveBtn": "💾 Save Prices"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

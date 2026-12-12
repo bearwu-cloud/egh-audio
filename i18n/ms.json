@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 14,
+  "version": 15,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2018,7 +2018,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 148 kata kerja Inggeris lazim dan 1,480 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v0.9.5<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v0.9.13<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/5",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2116,7 +2116,24 @@
     "surgDefibErrMsg": "Ejaan masih kurang tepat, tetapi defibrilator mengecualikan denda $150 dan melindungi rekod berturut-turut anda. Sila cuba pembedahan pembaikan semula!",
     "shopSecLetterStyles": "🔤 Fon Pesakit Huruf (2 lalai, $1,000 setiap satu)",
     "surgBtnExitTip": "Kembali ke Klinik",
-    "surgExitShort": "Kembali"
+    "surgExitShort": "Kembali",
+    "shopCustomPriceBtn": "🏷️ Ubah Harga",
+    "menuCustomPrices": "Harga Item Tersuai",
+    "priceEdTitle": "🏷️ Laraskan Harga Kedai",
+    "priceEdNoneMod": "Semua item guna harga asal",
+    "priceEdModFmt": "{mod} / {total} harga item diubah suai",
+    "priceEdHalfBtn": "Separuh ×0.5",
+    "priceEdDoubleBtn": "Ganda ×2",
+    "priceEdResetAllBtn": "↺ Set Semula",
+    "priceEdCatAll": "Semua",
+    "priceEdCatCoat": "Kot Doktor",
+    "priceEdCatLetter": "Fon Huruf",
+    "priceEdCatSkill": "Kemahiran Bedah",
+    "priceEdCatPerk": "Kelengkapan Klinik",
+    "priceEdDefFmt": "Asal ${price}",
+    "priceEdCustomTag": "Tersuai",
+    "priceEdResetOneTitle": "Pulih harga asal",
+    "priceEdSaveBtn": "💾 Simpan Harga"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

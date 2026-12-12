@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 14,
+  "version": 15,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -2018,7 +2018,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 148개와 생활 예문 1,480문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v0.9.5<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v0.9.13<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/5",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2116,7 +2116,24 @@
     "surgDefibErrMsg": "철자가 아직 정확하지 않지만 제세동기가 $150 벌금을 면제하고 연승 기록을 지켰습니다. 복구 수술을 다시 진행하세요!",
     "shopSecLetterStyles": "🔤 알파벳 환자 폰트 (기본 2종, 각 $1,000)",
     "surgBtnExitTip": "진료실로 돌아가기",
-    "surgExitShort": "나가기"
+    "surgExitShort": "나가기",
+    "shopCustomPriceBtn": "🏷️ 가격 설정",
+    "menuCustomPrices": "상품 가격 맞춤 설정",
+    "priceEdTitle": "🏷️ 상점 상품 가격 설정",
+    "priceEdNoneMod": "모두 기본 가격 사용 중",
+    "priceEdModFmt": "{mod} / {total}개 상품 가격 변경됨",
+    "priceEdHalfBtn": "반값 ×0.5",
+    "priceEdDoubleBtn": "두 배 ×2",
+    "priceEdResetAllBtn": "↺ 모두 초기화",
+    "priceEdCatAll": "전체",
+    "priceEdCatCoat": "의사 가운",
+    "priceEdCatLetter": "글자 폰트",
+    "priceEdCatSkill": "수술 스킬",
+    "priceEdCatPerk": "진료실 장비",
+    "priceEdDefFmt": "기본 ${price}",
+    "priceEdCustomTag": "맞춤",
+    "priceEdResetOneTitle": "기본값 복원",
+    "priceEdSaveBtn": "💾 가격 저장"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 14,
+  "version": 15,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2018,7 +2018,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 148 động từ tiếng Anh thông dụng và 1,480 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v0.9.5<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v0.9.13<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/5",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2116,7 +2116,24 @@
     "surgDefibErrMsg": "Chính tả vẫn chưa chuẩn, nhưng máy sốc tim đã miễn khoản phạt $150 và bảo vệ chuỗi thắng của bạn. Vui lòng thử phẫu thuật lại!",
     "shopSecLetterStyles": "🔤 Kiểu Chữ Bệnh Nhân (Mặc định 2 kiểu, $1,000/kiểu)",
     "surgBtnExitTip": "Quay lại phòng khám",
-    "surgExitShort": "Thoát"
+    "surgExitShort": "Thoát",
+    "shopCustomPriceBtn": "🏷️ Tùy chỉnh giá",
+    "menuCustomPrices": "Tùy chỉnh giá vật phẩm",
+    "priceEdTitle": "🏷️ Tùy chỉnh giá cửa hàng",
+    "priceEdNoneMod": "Tất cả đang dùng giá mặc định",
+    "priceEdModFmt": "Đã tùy chỉnh {mod} / {total} vật phẩm",
+    "priceEdHalfBtn": "Giảm nửa ×0.5",
+    "priceEdDoubleBtn": "Gấp đôi ×2",
+    "priceEdResetAllBtn": "↺ Đặt lại hết",
+    "priceEdCatAll": "Tất cả",
+    "priceEdCatCoat": "Áo bác sĩ",
+    "priceEdCatLetter": "Phông chữ",
+    "priceEdCatSkill": "Kỹ năng phẫu thuật",
+    "priceEdCatPerk": "Trang bị phòng khám",
+    "priceEdDefFmt": "Mặc định ${price}",
+    "priceEdCustomTag": "Tùy chỉnh",
+    "priceEdResetOneTitle": "Khôi phục mặc định",
+    "priceEdSaveBtn": "💾 Lưu giá"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
