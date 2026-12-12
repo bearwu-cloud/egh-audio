@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 33,
+  "version": 34,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.32<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.33<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -864,7 +864,15 @@
     "patABA": "ABA Boomerang",
     "patABC": "ABC All New",
     "progTabOverview": "Progress",
-    "bcBackBtn": "Back"
+    "bcBackBtn": "Back",
+    "progModalRankTitle": "Doctor Promotion Ladder",
+    "progRankPassed": "Completed",
+    "progRankCurrentFmt": "Current · Lv.{sub}/10",
+    "progRankLocked": "Locked",
+    "progRankRangeFmt": "Lv.{start}–{end}",
+    "progRankSummaryFmt": "Total Lv.{lv} / 100",
+    "progRankMaxed": "Highest Rank Reached (Lv.100)",
+    "progRankNextPtsFmt": "Upgrade Pts: {pts} ({nextPts} pts to next level)"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

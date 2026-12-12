@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 33,
+  "version": 34,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2018,7 +2018,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞148語と日常例文1,480文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v0.9.32<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v0.9.33<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2345,7 +2345,15 @@
     "patABA": "ABA 前後同じ",
     "patABC": "ABC 全変化",
     "progTabOverview": "医療進捗",
-    "bcBackBtn": "戻る"
+    "bcBackBtn": "戻る",
+    "progModalRankTitle": "医師昇進ランク一覧",
+    "progRankPassed": "昇進済",
+    "progRankCurrentFmt": "現在 · Lv.{sub}/10",
+    "progRankLocked": "未開放",
+    "progRankRangeFmt": "累計 Lv.{start}–{end}",
+    "progRankSummaryFmt": "累計 Lv.{lv} / 100",
+    "progRankMaxed": "最高ランク到達（Lv.100）",
+    "progRankNextPtsFmt": "昇進Pt: {pts}（次のレベルまであと {nextPts} Pt）"
   },
   "catalog": {
     "實習醫生": "研修医",
