@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 13,
+  "version": 14,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -2114,7 +2114,9 @@
     "surgDefibSavedErrShort": "⚡ 急救除颤仪生效！免罚款及保留连胜！",
     "surgDefibErrTitle": "⚡ 除颤仪紧急护航成功！",
     "surgDefibErrMsg": "拼写仍有偏差，但除颤仪已免除 $150 赔偿并保护连胜纪录，请重新进行修复手术！",
-    "shopSecLetterStyles": "🔤 英文字母病人字型（默认 2 套，每套 $1,000）"
+    "shopSecLetterStyles": "🔤 英文字母病人字型（默认 2 套，每套 $1,000）",
+    "surgBtnExitTip": "返回诊症室",
+    "surgExitShort": "返回"
   },
   "catalog": {
     "♨️ 迷你小溫泉 (1×1)": "♨️ 迷你小温泉 (1×1)",

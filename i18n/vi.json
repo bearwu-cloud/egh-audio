@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 13,
+  "version": 14,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2114,7 +2114,9 @@
     "surgDefibSavedErrShort": "⚡ Máy sốc tim hoạt động! Miễn phạt & giữ nguyên chuỗi thắng!",
     "surgDefibErrTitle": "⚡ Bảo Vệ Khẩn Cấp Thành Công!",
     "surgDefibErrMsg": "Chính tả vẫn chưa chuẩn, nhưng máy sốc tim đã miễn khoản phạt $150 và bảo vệ chuỗi thắng của bạn. Vui lòng thử phẫu thuật lại!",
-    "shopSecLetterStyles": "🔤 Kiểu Chữ Bệnh Nhân (Mặc định 2 kiểu, $1,000/kiểu)"
+    "shopSecLetterStyles": "🔤 Kiểu Chữ Bệnh Nhân (Mặc định 2 kiểu, $1,000/kiểu)",
+    "surgBtnExitTip": "Quay lại phòng khám",
+    "surgExitShort": "Thoát"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",

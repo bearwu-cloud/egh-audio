@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 13,
+  "version": 14,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -633,7 +633,9 @@
     "surgDefibSavedErrShort": "⚡ Defibrillator active! Fine waived & streak kept!",
     "surgDefibErrTitle": "⚡ Defibrillator Emergency Save!",
     "surgDefibErrMsg": "Spelling is still off, but the defibrillator waived the $150 fine and protected your streak. Please retry the repair surgery!",
-    "shopSecLetterStyles": "🔤 Letter Patient Fonts (2 default, $1,000 each)"
+    "shopSecLetterStyles": "🔤 Letter Patient Fonts (2 default, $1,000 each)",
+    "surgBtnExitTip": "Return to Clinic",
+    "surgExitShort": "Back"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

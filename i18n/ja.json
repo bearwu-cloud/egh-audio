@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 13,
+  "version": 14,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2114,7 +2114,9 @@
     "surgDefibSavedErrShort": "⚡ 救急AED作動！罰金免除＆連勝記録を保護！",
     "surgDefibErrTitle": "⚡ AED緊急サポート成功！",
     "surgDefibErrMsg": "スペルに誤りがありますが、AEDが$150の罰金を免除し連勝記録を守りました。手術をやり直してください！",
-    "shopSecLetterStyles": "🔤 アルファベット患者フォント（初期2種・各$1,000）"
+    "shopSecLetterStyles": "🔤 アルファベット患者フォント（初期2種・各$1,000）",
+    "surgBtnExitTip": "診察室に戻る",
+    "surgExitShort": "戻る"
   },
   "catalog": {
     "實習醫生": "研修医",

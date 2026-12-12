@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 13,
+  "version": 14,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -2114,7 +2114,9 @@
     "surgDefibSavedErrShort": "⚡ 응급 제세동기 작동! 벌금 면제 및 연승 유지!",
     "surgDefibErrTitle": "⚡ 제세동기 긴급 보호 성공!",
     "surgDefibErrMsg": "철자가 아직 정확하지 않지만 제세동기가 $150 벌금을 면제하고 연승 기록을 지켰습니다. 복구 수술을 다시 진행하세요!",
-    "shopSecLetterStyles": "🔤 알파벳 환자 폰트 (기본 2종, 각 $1,000)"
+    "shopSecLetterStyles": "🔤 알파벳 환자 폰트 (기본 2종, 각 $1,000)",
+    "surgBtnExitTip": "진료실로 돌아가기",
+    "surgExitShort": "나가기"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

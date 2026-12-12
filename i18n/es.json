@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 13,
+  "version": 14,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2114,7 +2114,9 @@
     "surgDefibSavedErrShort": "⚡ ¡Desfibrilador activo! ¡Multa anulada y racha protegida!",
     "surgDefibErrTitle": "⚡ ¡Protección de Emergencia Exitosa!",
     "surgDefibErrMsg": "La ortografía aún tiene errores, pero el desfibrilador anuló la multa de $150 y protegió tu racha. ¡Vuelve a intentar la cirugía!",
-    "shopSecLetterStyles": "🔤 Fuentes de Letras (2 por defecto, $1,000 c/u)"
+    "shopSecLetterStyles": "🔤 Fuentes de Letras (2 por defecto, $1,000 c/u)",
+    "surgBtnExitTip": "Volver a consulta",
+    "surgExitShort": "Salir"
   },
   "catalog": {
     "實習醫生": "Médico interno",

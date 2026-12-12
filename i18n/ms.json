@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 13,
+  "version": 14,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2114,7 +2114,9 @@
     "surgDefibSavedErrShort": "⚡ Defibrilator aktif! Denda dikecualikan & rekod berturut-turut dikekalkan!",
     "surgDefibErrTitle": "⚡ Penyelamatan Kecemasan Defibrilator!",
     "surgDefibErrMsg": "Ejaan masih kurang tepat, tetapi defibrilator mengecualikan denda $150 dan melindungi rekod berturut-turut anda. Sila cuba pembedahan pembaikan semula!",
-    "shopSecLetterStyles": "🔤 Fon Pesakit Huruf (2 lalai, $1,000 setiap satu)"
+    "shopSecLetterStyles": "🔤 Fon Pesakit Huruf (2 lalai, $1,000 setiap satu)",
+    "surgBtnExitTip": "Kembali ke Klinik",
+    "surgExitShort": "Kembali"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",
