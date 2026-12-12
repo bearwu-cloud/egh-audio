@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 27,
+  "version": 28,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2018,7 +2018,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 148 kata kerja Inggeris lazim dan 1,480 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v0.9.26<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v0.9.27<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2177,7 +2177,9 @@
     "mapToastNoDoctorHome": "Rumah Doktor belum dibina — kembali ke paparan asal",
     "achCelebrateTag": "🎉 Pencapaian Dibuka!",
     "achCelebrateNextBtn": "Lihat Sijil →",
-    "achCelebrateRewardFmt": "Bonus +${reward}"
+    "achCelebrateRewardFmt": "Bonus +${reward}",
+    "emergSurgTitle": "Jenis Pembedahan Salah! Pesakit di luar bilik konsultasi!",
+    "diagWrongSurgMsg": "\"{base} ({mean})\" memerlukan jenis pembedahan yang berbeza—pesakit masih menunggu di luar bilik konsultasi. Sila diagnosis semula!"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",
