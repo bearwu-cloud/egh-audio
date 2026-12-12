@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 12,
+  "version": 13,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2113,7 +2113,8 @@
     "surgDefibAngelMsg": "¡El desfibrilador actuó de inmediato y anuló la multa de $500! Envía al paciente de vuelta a consulta para diagnosticarlo de nuevo.",
     "surgDefibSavedErrShort": "⚡ ¡Desfibrilador activo! ¡Multa anulada y racha protegida!",
     "surgDefibErrTitle": "⚡ ¡Protección de Emergencia Exitosa!",
-    "surgDefibErrMsg": "La ortografía aún tiene errores, pero el desfibrilador anuló la multa de $150 y protegió tu racha. ¡Vuelve a intentar la cirugía!"
+    "surgDefibErrMsg": "La ortografía aún tiene errores, pero el desfibrilador anuló la multa de $150 y protegió tu racha. ¡Vuelve a intentar la cirugía!",
+    "shopSecLetterStyles": "🔤 Fuentes de Letras (2 por defecto, $1,000 c/u)"
   },
   "catalog": {
     "實習醫生": "Médico interno",
@@ -2429,7 +2430,23 @@
     "每次成功治癒病人時，醫院與醫生聲望額外獲得 +50% 漲幅": "Otorga un +50% adicional de prestigio para el médico y el hospital cada vez que curas a un paciente",
     "急救電擊器": "Desfibrilador de Emergencia",
     "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Salva automáticamente al paciente 1 vez por caso ante una crisis en quirófano sin penalización",
-    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 estilos disponibles por defecto; cómpralo para desbloquear los otros 8 diseños"
+    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 estilos disponibles por defecto; cómpralo para desbloquear los otros 8 diseños",
+    "可愛蘿蔔字型": "Fuente Zanahoria Linda",
+    "解鎖「可愛蘿蔔」款式英文字母病人": "Desbloquea el estilo de letra \"Zanahoria Linda\"",
+    "卡通精靈字型": "Fuente Duende Cartoon",
+    "解鎖「卡通精靈」款式英文字母病人": "Desbloquea el estilo de letra \"Duende Cartoon\"",
+    "趣怪怪獸字型": "Fuente Monstruo Simpático",
+    "解鎖「趣怪怪獸」款式英文字母病人": "Desbloquea el estilo de letra \"Monstruo Simpático\"",
+    "雲朵棉花字型": "Fuente Algodón de Nube",
+    "解鎖「雲朵棉花」款式英文字母病人": "Desbloquea el estilo de letra \"Algodón de Nube\"",
+    "果凍泡泡字型": "Fuente Burbuja Gelatina",
+    "解鎖「果凍泡泡」款式英文字母病人": "Desbloquea el estilo de letra \"Burbuja Gelatina\"",
+    "條紋糖果字型": "Fuente Caramelo Rayado",
+    "解鎖「條紋糖果」款式英文字母病人": "Desbloquea el estilo de letra \"Caramelo Rayado\"",
+    "星空銀河字型": "Fuente Galaxia Estelar",
+    "解鎖「星空銀河」款式英文字母病人": "Desbloquea el estilo de letra \"Galaxia Estelar\"",
+    "繽紛積木字型": "Fuente Bloques de Colores",
+    "解鎖「繽紛積木」款式英文字母病人": "Desbloquea el estilo de letra \"Bloques de Colores\""
   },
   "cueWords": {
     "昨天": "ayer",

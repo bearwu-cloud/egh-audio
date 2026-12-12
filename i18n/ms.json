@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 12,
+  "version": 13,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2113,7 +2113,8 @@
     "surgDefibAngelMsg": "Defibrilator bertindak serta-merta, mengecualikan denda $500! Hantar pesakit kembali ke klinik untuk diagnosis semula.",
     "surgDefibSavedErrShort": "⚡ Defibrilator aktif! Denda dikecualikan & rekod berturut-turut dikekalkan!",
     "surgDefibErrTitle": "⚡ Penyelamatan Kecemasan Defibrilator!",
-    "surgDefibErrMsg": "Ejaan masih kurang tepat, tetapi defibrilator mengecualikan denda $150 dan melindungi rekod berturut-turut anda. Sila cuba pembedahan pembaikan semula!"
+    "surgDefibErrMsg": "Ejaan masih kurang tepat, tetapi defibrilator mengecualikan denda $150 dan melindungi rekod berturut-turut anda. Sila cuba pembedahan pembaikan semula!",
+    "shopSecLetterStyles": "🔤 Fon Pesakit Huruf (2 lalai, $1,000 setiap satu)"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",
@@ -2429,7 +2430,23 @@
     "每次成功治癒病人時，醫院與醫生聲望額外獲得 +50% 漲幅": "Memberikan tambahan +50% peningkatan reputasi doktor dan hospital setiap kali pesakit disembuhkan",
     "急救電擊器": "Defibrilator Kecemasan",
     "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Menyelamatkan pesakit secara automatik sekali bagi setiap kes semasa krisis bilik bedah tanpa penalti",
-    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 gaya dibuka secara lalai; beli untuk membuka baki 8 gaya pesakit lain"
+    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 gaya dibuka secara lalai; beli untuk membuka baki 8 gaya pesakit lain",
+    "可愛蘿蔔字型": "Fon Lobak Comel",
+    "解鎖「可愛蘿蔔」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Lobak Comel\"",
+    "卡通精靈字型": "Fon Pari Kartun",
+    "解鎖「卡通精靈」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Pari Kartun\"",
+    "趣怪怪獸字型": "Fon Raksasa Unik",
+    "解鎖「趣怪怪獸」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Raksasa Unik\"",
+    "雲朵棉花字型": "Fon Kapas Awan",
+    "解鎖「雲朵棉花」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Kapas Awan\"",
+    "果凍泡泡字型": "Fon Buih Jeli",
+    "解鎖「果凍泡泡」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Buih Jeli\"",
+    "條紋糖果字型": "Fon Gula Belang",
+    "解鎖「條紋糖果」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Gula Belang\"",
+    "星空銀河字型": "Fon Galaksi Berbintang",
+    "解鎖「星空銀河」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Galaksi Berbintang\"",
+    "繽紛積木字型": "Fon Blok Warna-warni",
+    "解鎖「繽紛積木」款式英文字母病人": "Buka kunci gaya pesakit huruf \"Blok Warna-warni\""
   },
   "cueWords": {
     "昨天": "semalam",

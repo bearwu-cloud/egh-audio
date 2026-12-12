@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 12,
+  "version": 13,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2113,7 +2113,8 @@
     "surgDefibAngelMsg": "Máy sốc tim can thiệp kịp thời, miễn khoản phạt $500! Hãy đưa bệnh nhân về phòng khám để chẩn đoán lại.",
     "surgDefibSavedErrShort": "⚡ Máy sốc tim hoạt động! Miễn phạt & giữ nguyên chuỗi thắng!",
     "surgDefibErrTitle": "⚡ Bảo Vệ Khẩn Cấp Thành Công!",
-    "surgDefibErrMsg": "Chính tả vẫn chưa chuẩn, nhưng máy sốc tim đã miễn khoản phạt $150 và bảo vệ chuỗi thắng của bạn. Vui lòng thử phẫu thuật lại!"
+    "surgDefibErrMsg": "Chính tả vẫn chưa chuẩn, nhưng máy sốc tim đã miễn khoản phạt $150 và bảo vệ chuỗi thắng của bạn. Vui lòng thử phẫu thuật lại!",
+    "shopSecLetterStyles": "🔤 Kiểu Chữ Bệnh Nhân (Mặc định 2 kiểu, $1,000/kiểu)"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
@@ -2429,7 +2430,23 @@
     "每次成功治癒病人時，醫院與醫生聲望額外獲得 +50% 漲幅": "Tăng thêm +50% danh tiếng cho bác sĩ và bệnh viện mỗi khi chữa khỏi một bệnh nhân",
     "急救電擊器": "Máy Sốc Tim Cấp Cứu",
     "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Tự động cứu nguy miễn phí 1 lần cho mỗi bệnh nhân khi gặp sự cố trong phòng mổ (không bị phạt)",
-    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "Mặc định mở 2 kiểu; mua để mở khóa ngay 8 kiểu bệnh nhân chữ cái còn lại"
+    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "Mặc định mở 2 kiểu; mua để mở khóa ngay 8 kiểu bệnh nhân chữ cái còn lại",
+    "可愛蘿蔔字型": "Kiểu Chữ Cà Rốt Dễ Thương",
+    "解鎖「可愛蘿蔔」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Cà Rốt Dễ Thương\"",
+    "卡通精靈字型": "Kiểu Chữ Tinh Linh Hoạt Hình",
+    "解鎖「卡通精靈」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Tinh Linh Hoạt Hình\"",
+    "趣怪怪獸字型": "Kiểu Chữ Quái Vật Vui Nhộn",
+    "解鎖「趣怪怪獸」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Quái Vật Vui Nhộn\"",
+    "雲朵棉花字型": "Kiểu Chữ Bông Mây",
+    "解鎖「雲朵棉花」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Bông Mây\"",
+    "果凍泡泡字型": "Kiểu Chữ Bong Bóng Thạch",
+    "解鎖「果凍泡泡」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Bong Bóng Thạch\"",
+    "條紋糖果字型": "Kiểu Chữ Kẹo Sọc",
+    "解鎖「條紋糖果」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Kẹo Sọc\"",
+    "星空銀河字型": "Kiểu Chữ Ngân Hà",
+    "解鎖「星空銀河」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Ngân Hà\"",
+    "繽紛積木字型": "Kiểu Chữ Xếp Hình Rực Rỡ",
+    "解鎖「繽紛積木」款式英文字母病人": "Mở khóa kiểu bệnh nhân chữ cái \"Xếp Hình Rực Rỡ\""
   },
   "cueWords": {
     "昨天": "hôm qua",

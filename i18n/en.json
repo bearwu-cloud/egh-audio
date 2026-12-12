@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 12,
+  "version": 13,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -632,7 +632,8 @@
     "surgDefibAngelMsg": "Defibrillator intervened immediately, waiving the $500 fine! Send the patient back to the clinic to re-diagnose.",
     "surgDefibSavedErrShort": "⚡ Defibrillator active! Fine waived & streak kept!",
     "surgDefibErrTitle": "⚡ Defibrillator Emergency Save!",
-    "surgDefibErrMsg": "Spelling is still off, but the defibrillator waived the $150 fine and protected your streak. Please retry the repair surgery!"
+    "surgDefibErrMsg": "Spelling is still off, but the defibrillator waived the $150 fine and protected your streak. Please retry the repair surgery!",
+    "shopSecLetterStyles": "🔤 Letter Patient Fonts (2 default, $1,000 each)"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",
@@ -948,7 +949,23 @@
     "每次成功治癒病人時，醫院與醫生聲望額外獲得 +50% 漲幅": "Grants an extra +50% doctor and hospital prestige gain each time a patient is cured",
     "急救電擊器": "Emergency Defibrillator",
     "每名病人於手術室發生危機時自動免費搶救 1 次（免罰款）": "Automatically saves a patient once per case during a surgery crisis with zero penalty",
-    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 styles unlocked by default; buy to unlock all remaining 8 patient styles"
+    "預設開放 2 套，購買後立即解鎖其餘 8 套造型病人": "2 styles unlocked by default; buy to unlock all remaining 8 patient styles",
+    "可愛蘿蔔字型": "Cute Carrot Font",
+    "解鎖「可愛蘿蔔」款式英文字母病人": "Unlock the \"Cute Carrot\" letter patient style",
+    "卡通精靈字型": "Cartoon Genie Font",
+    "解鎖「卡通精靈」款式英文字母病人": "Unlock the \"Cartoon Genie\" letter patient style",
+    "趣怪怪獸字型": "Quirky Monster Font",
+    "解鎖「趣怪怪獸」款式英文字母病人": "Unlock the \"Quirky Monster\" letter patient style",
+    "雲朵棉花字型": "Cloud Cotton Font",
+    "解鎖「雲朵棉花」款式英文字母病人": "Unlock the \"Cloud Cotton\" letter patient style",
+    "果凍泡泡字型": "Jelly Bubble Font",
+    "解鎖「果凍泡泡」款式英文字母病人": "Unlock the \"Jelly Bubble\" letter patient style",
+    "條紋糖果字型": "Striped Candy Font",
+    "解鎖「條紋糖果」款式英文字母病人": "Unlock the \"Striped Candy\" letter patient style",
+    "星空銀河字型": "Starry Galaxy Font",
+    "解鎖「星空銀河」款式英文字母病人": "Unlock the \"Starry Galaxy\" letter patient style",
+    "繽紛積木字型": "Colorful Blocks Font",
+    "解鎖「繽紛積木」款式英文字母病人": "Unlock the \"Colorful Blocks\" letter patient style"
   },
   "cueWords": {
     "昨天": "Yesterday",
