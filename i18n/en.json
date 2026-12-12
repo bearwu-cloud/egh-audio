@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 16,
+  "version": 17,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.14<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.16<br>Storage: Local + Google Apps Script Cloud Sync<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/5",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -665,7 +665,11 @@
     "surgSkillHourglassOn": "⏳ Hourglass activated! Surgery timer +20s!",
     "surgSkillScalpelOn": "🔪 God Scalpel active! Next cut slices all seams!",
     "surgSkillGlueOn": "🧪 Life Glue active! One touch seals each cut 100%!",
-    "surgSkillXrayOn": "🔬 X-Ray Vision activated! Removed {count} decoy letter(s)!"
+    "surgSkillXrayOn": "🔬 X-Ray Vision activated! Removed {count} decoy letter(s)!",
+    "catHammer": "Remove Road",
+    "mapHammerActiveTitle": "🔨 Road Hammer Active",
+    "mapHammerActiveSub": "Tap or swipe over roads to remove them. Buildings are unaffected.",
+    "mapHammerToBuildBtn": "🪨 Build Road"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

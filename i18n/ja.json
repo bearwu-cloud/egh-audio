@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 16,
+  "version": 17,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2018,7 +2018,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞148語と日常例文1,480文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v0.9.14<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v0.9.16<br>保存方式：ローカル + Google Apps Script クラウド同期<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/5",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2146,7 +2146,11 @@
     "surgSkillHourglassOn": "⏳ 砂時計発動！制限時間 +20秒！",
     "surgSkillScalpelOn": "🔪 神の一刀発動！一太刀で全継ぎ目を切開！",
     "surgSkillGlueOn": "🧪 生命の接着剤発動！ひと塗りで100%癒合！",
-    "surgSkillXrayOn": "🔬 神医透視発動！ダミー文字を {count} 個除去しました！"
+    "surgSkillXrayOn": "🔬 神医透視発動！ダミー文字を {count} 個除去しました！",
+    "catHammer": "道路撤去",
+    "mapHammerActiveTitle": "🔨 ハンマー撤去モード",
+    "mapHammerActiveSub": "道路をタップまたはなぞって撤去します（建物には影響しません）",
+    "mapHammerToBuildBtn": "🪨 道を作る"
   },
   "catalog": {
     "實習醫生": "研修医",

@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 16,
+  "version": 17,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2018,7 +2018,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 148 động từ tiếng Anh thông dụng và 1,480 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v0.9.14<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v0.9.16<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/5",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2146,7 +2146,11 @@
     "surgSkillHourglassOn": "⏳ Đồng hồ cát đã bật! Thời gian phẫu thuật +20 giây!",
     "surgSkillScalpelOn": "🔪 Dao Thần đã bật! Một nhát cắt đứt mọi khe chữ!",
     "surgSkillGlueOn": "🧪 Keo Sinh Học đã bật! Chạm nhẹ lành ngay 100%!",
-    "surgSkillXrayOn": "🔬 Thấu Thị đã bật! Đã loại bỏ {count} chữ cái nhiễu!"
+    "surgSkillXrayOn": "🔬 Thấu Thị đã bật! Đã loại bỏ {count} chữ cái nhiễu!",
+    "catHammer": "Xóa đường",
+    "mapHammerActiveTitle": "🔨 Chế độ Búa xóa đường",
+    "mapHammerActiveSub": "Chạm hoặc vuốt qua đường để xóa. Không ảnh hưởng công trình.",
+    "mapHammerToBuildBtn": "🪨 Làm đường"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
