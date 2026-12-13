@@ -1634,7 +1634,7 @@
     "Yesterday, we went to slide down the slide.": "昨天，我们去玩滑梯。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v0.9.52<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v0.9.53<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 148 个常用英语动词与 1,480 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
