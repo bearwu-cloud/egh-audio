@@ -2018,7 +2018,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 148 động từ tiếng Anh thông dụng và 1,480 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v0.9.80<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v0.9.81<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2967,5 +2967,10 @@
     "將來": "tương lai",
     "稍後": "lát nữa",
     "dragEd": "dragEd"
-  }
+  },
+  "🗼 內陸湖燈塔 (2×2)": "🗼 Hải Đăng Hồ Nội Địa (2×2)",
+  "🌊 森林大瀑布 (3×2)": "🌊 Thác Nước Lớn (3×2)",
+  "🔺 沙漠大金字塔 (3×2)": "🔺 Đại Kim Tự Tháp (3×2)",
+  "🔭 星空天文台 (3×2)": "🔭 Đài Thiên Văn (3×2)",
+  "🚀 太空火箭發射場 (3×2)": "🚀 Bãi Phóng Tên Lửa (3×2)"
 }

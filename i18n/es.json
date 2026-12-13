@@ -2018,7 +2018,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 148 verbos esenciales en inglés y 1,480 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v0.9.80<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v0.9.81<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2966,5 +2966,10 @@
     "將來": "en el futuro",
     "稍後": "más tarde",
     "dragEd": "dragEd"
-  }
+  },
+  "🗼 內陸湖燈塔 (2×2)": "🗼 Faro del Lago (2×2)",
+  "🌊 森林大瀑布 (3×2)": "🌊 Gran Cascada (3×2)",
+  "🔺 沙漠大金字塔 (3×2)": "🔺 Gran Pirámide (3×2)",
+  "🔭 星空天文台 (3×2)": "🔭 Observatorio (3×2)",
+  "🚀 太空火箭發射場 (3×2)": "🚀 Plataforma Espacial (3×2)"
 }
