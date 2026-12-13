@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.83<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.84<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -987,8 +987,7 @@
     "mapFreeGraceHospTitle": "⏱️ Free Remove & Rebuild ({sec}s left)",
     "mapFreeGraceHospDesc": "Built under 1 min ago. Removing refunds full ${refund} to rebuild free!",
     "mapToastFreeRemovedHospRefund": "♻️ Hospital removed within 1 min — full refund +${refund}!",
-    "mapBgmTitle": "🎵 Cheerful Map Music",
-    "mapBgmSub": "Play lighthearted background music on the city map",
+    "mapBgmTitle": "🎵 Music",
     "tipMapSettings": "Settings & Music"
   },
   "catalog": {
