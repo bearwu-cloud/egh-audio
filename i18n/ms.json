@@ -2018,7 +2018,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 148 kata kerja Inggeris lazim dan 1,480 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v0.9.81<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v0.9.82<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2822,7 +2822,9 @@
     "🛹 街頭滑板公園 (2×1)": "🛹 Taman Papan Selaju (2×1)",
     "⚽ 草地足球場 (2×2)": "⚽ Padang Bola Sepak (2×2)",
     "🎶 露天音樂廣場 (2×2)": "🎶 Amfiteater (2×2)",
-    "🏟️ 田徑運動場 (3×2)": "🏟️ Stadium Olahraga (3×2)"
+    "🏟️ 田徑運動場 (3×2)": "🏟️ Stadium Olahraga (3×2)",
+    "🔺 迷你金字塔 (1×1)": "🔺 Piramid Mini (1×1)",
+    "🦁 獅身人面像 (2×1)": "🦁 Sfinks Agung (2×1)"
   },
   "cueWords": {
     "昨天": "semalam",

@@ -537,7 +537,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 148 essential English verbs and 1,480 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v0.9.81<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v0.9.82<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -1341,7 +1341,9 @@
     "🛹 街頭滑板公園 (2×1)": "🛹 Skate Park (2×1)",
     "⚽ 草地足球場 (2×2)": "⚽ Soccer Pitch (2×2)",
     "🎶 露天音樂廣場 (2×2)": "🎶 Amphitheater (2×2)",
-    "🏟️ 田徑運動場 (3×2)": "🏟️ Athletics Stadium (3×2)"
+    "🏟️ 田徑運動場 (3×2)": "🏟️ Athletics Stadium (3×2)",
+    "🔺 迷你金字塔 (1×1)": "🔺 Mini Pyramid (1×1)",
+    "🦁 獅身人面像 (2×1)": "🦁 Great Sphinx (2×1)"
   },
   "cueWords": {
     "昨天": "Yesterday",
