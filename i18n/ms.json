@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 56,
+  "version": 57,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.62<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.63<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2318,8 +2318,8 @@
     "delCancel": "Batal",
     "delConfirm": "Padam Kekal",
     "obSkip": "Langkau",
-    "ob1Title": "Langkah 1: Pilih Jenis Tanah",
-    "ob1Desc": "Pilih tema plat darat daripada menu Bina di bawah (seperti Padang, Sakura atau Pantai; Plat Lautan tidak boleh dipilih untuk tanah pertama).",
+    "ob1Title": "Langkah 1: Buka Bina -> Plat",
+    "ob1Desc": "Pilih satu tema plat darat yang anda suka di Bina -> Plat (seperti Padang, Sakura atau Pantai; Lautan dibuka selepas tanah pertama).",
     "ob2Title": "Langkah 2: Pilih Saiz Tanah",
     "ob2Desc": "Pilih nisbah tanah 90 petak (seperti 9×10 atau 6×15).",
     "ob3aTitle": "Langkah 3: Pilih Ruang & Letak Plat",
@@ -2612,7 +2612,10 @@
     "progPlotOceanExempt": "Plat Lautan tiada bangunan (dikecualikan daripada nisbah)",
     "progChartOceanExemptNote": "{count} Plat Lautan dikecualikan daripada pengiraan nisbah bangunan",
     "clinicPrestigeHintToast": "Reputasi hospital {pres}% (1 pusingan = 10%; naik taraf seterusnya perlukan {req}%)",
-    "clinicPrestigeMaxHintToast": "Reputasi hospital {pres}% (Tahap maksimum Lv.10 dicapai!)"
+    "clinicPrestigeMaxHintToast": "Reputasi hospital {pres}% (Tahap maksimum Lv.10 dicapai!)",
+    "obClickTag": "Tekan",
+    "ob1ClickBuildDesc": "Ketik butang Bina yang bertanda di bawah untuk membuka menu Bina.",
+    "ob1ClickPlateDesc": "Ketik butang Plat yang bertanda dalam menu Bina untuk memilih tanah."
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

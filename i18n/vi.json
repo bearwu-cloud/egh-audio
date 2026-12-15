@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 56,
+  "version": 57,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2050,7 +2050,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 180 động từ tiếng Anh thông dụng và 1.800 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v1.0.62<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v1.0.63<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2318,8 +2318,8 @@
     "delCancel": "Hủy",
     "delConfirm": "Xóa Vĩnh viễn",
     "obSkip": "Bỏ qua",
-    "ob1Title": "Bước 1: Chọn Loại Đất",
-    "ob1Desc": "Chọn một loại mảng đất liền từ menu Xây dựng bên dưới (ví dụ Đồng cỏ, Anh đào, Bãi biển; lần mở rộng đầu tiên không được chọn Mảng Đại Dương).",
+    "ob1Title": "Bước 1: Mở Xây dựng -> Mảng",
+    "ob1Desc": "Trong mục Mảng, hãy chọn một loại mảng đất liền bạn thích (Đồng cỏ, Anh đào, Bãi biển...; lần đầu chưa chọn Mảng Đại Dương).",
     "ob2Title": "Bước 2: Chọn Kích thước Đất",
     "ob2Desc": "Chọn tỉ lệ lô đất 90 ô (ví dụ 9×10 hoặc 6×15).",
     "ob3aTitle": "Bước 3: Chọn Chỗ & Đặt Mảng",
@@ -2612,7 +2612,10 @@
     "progPlotOceanExempt": "Mảng Đại Dương không có công trình (miễn tính tỷ lệ)",
     "progChartOceanExemptNote": "Đã miễn tính {count} Mảng Đại Dương khỏi tỷ lệ xây dựng",
     "clinicPrestigeHintToast": "Uy tín bệnh viện {pres}% (mỗi vòng = 10%; lần nâng cấp tới cần {req}%)",
-    "clinicPrestigeMaxHintToast": "Uy tín bệnh viện {pres}% (Đã đạt cấp tối đa Lv.10!)"
+    "clinicPrestigeMaxHintToast": "Uy tín bệnh viện {pres}% (Đã đạt cấp tối đa Lv.10!)",
+    "obClickTag": "Nhấn",
+    "ob1ClickBuildDesc": "Nhấn nút Xây dựng có đánh dấu bên dưới để mở trang Xây dựng.",
+    "ob1ClickPlateDesc": "Trong trang Xây dựng, nhấn nút Mảng có đánh dấu để chọn đất yêu thích."
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
