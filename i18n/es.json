@@ -1,5 +1,5 @@
 {
-  "version": 74,
+  "version": 75,
   "start": "Jugar",
   "broadcast": "Sala de Audio",
   "review": "Repaso",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "¡Logro Desbloqueado!",
   "achCelebrateNextBtn": "Ver Certificado →",
   "achCelebrateRewardFmt": "Bono +${reward}",
-  "aboutMetaHtml": "Versión: v1.0.80<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+  "aboutMetaHtml": "Versión: v1.0.81<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
   "emergSurgTitle": "¡Cirugía incorrecta! ¡El paciente está fuera del consultorio!",
   "diagWrongSurgMsg": "«{base} ({mean})» requiere otro tipo de cirugía; el paciente sigue esperando fuera del consultorio. ¡Vuelve a diagnosticar!",
   "progTapViewHint": "Ver",
@@ -522,5 +522,6 @@
   "ob1ClickPlateDesc": "Toca el botón Placas resaltado en el menú Construir para elegir terreno.",
   "ob7Title": "Paso 7: Atiende a Tu Primer Paciente",
   "ob7Desc": "Lee la oración y pista del paciente arriba y toca la tarjeta de síntoma correcta abajo.",
-  "mapDraftFirstOk": "Listo para colocar tu primera placa de tierra"
+  "mapDraftFirstOk": "Listo para colocar tu primera placa de tierra",
+  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">Planes Futuros</strong><ul style=\"margin:0; padding-left:16px;\"><li><strong>7 Hospitales de Especialidad</strong>: Próximas clínicas para traducción, orden de letras y oraciones, conjunciones, comparativos y superlativos, corrección de textos y retos mixtos de urgencias.</li><li><strong>Contenido Ampliado</strong>: Más temas esenciales de gramática y oraciones cotidianas para estudiantes.</li><li><strong>Ciudad Más Viva</strong>: Nuevos vehículos, monumentos animados y mejoras continuas en escucha y análisis de progreso.</li></ul>"
 }

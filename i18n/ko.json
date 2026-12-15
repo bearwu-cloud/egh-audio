@@ -1,5 +1,5 @@
 {
-  "version": 74,
+  "version": 75,
   "start": "게임 시작",
   "broadcast": "듣기실",
   "review": "재진실",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "업적 달성!",
   "achCelebrateNextBtn": "상장 보기 →",
   "achCelebrateRewardFmt": "보너스 +${reward}",
-  "aboutMetaHtml": "버전: v1.0.80<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+  "aboutMetaHtml": "버전: v1.0.81<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
   "emergSurgTitle": "진단 오류! 환자가 진료실 밖에 있습니다!",
   "diagWrongSurgMsg": "방금 「{base}({mean})」 환자는 다른 수술 유형이 필요합니다. 진료실 밖에서 대기 중이니 다시 진단해 주세요!",
   "progTapViewHint": "자세히",
@@ -523,5 +523,6 @@
   "ob1ClickPlateDesc": "건설 메뉴 안에서 '여기'가 표시된 '판' 버튼을 눌러 땅을 선택하세요.",
   "ob7Title": "7단계: 첫 번째 환자 진료하기",
   "ob7Desc": "위 환자의 예문과 힌트를 읽고 아래에서 알맞은 증상 카드를 탭하세요.",
-  "mapDraftFirstOk": "첫 번째 육지 판을 배치할 수 있습니다"
+  "mapDraftFirstOk": "첫 번째 육지 판을 배치할 수 있습니다",
+  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">향후 발전 계획</strong><ul style=\"margin:0; padding-left:16px;\"><li><strong>7대 전문 문법 병원</strong>: 영작 판별, 철자 조합, 접속사 빈칸, 문장 배열, 비교급·최상급, 문장 교정, 종합 응급실 챌린지를 순차 개원할 예정입니다.</li><li><strong>학습 콘텐츠 확장</strong>: 초·중등 핵심 문법과 생활 예문을 지속 추가해 더욱 폭넓은 훈련을 제공합니다.</li><li><strong>풍부한 도시 상호작용</strong>: 새로운 육·해·공 탈것과 동적 랜드마크를 늘리고 듣기 및 학습 리포트를 고도화합니다.</li></ul>"
 }
