@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "start": "Start Game",
   "broadcast": "Audio Room",
   "review": "Review Room",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Achievement Unlocked!",
   "achCelebrateNextBtn": "View Certificate →",
   "achCelebrateRewardFmt": "Bonus +${reward}",
-  "aboutMetaHtml": "Version: v1.0.73<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+  "aboutMetaHtml": "Version: v1.0.74<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
   "emergSurgTitle": "Wrong Surgery Type! Patient is outside the clinic room!",
   "diagWrongSurgMsg": "\"{base} ({mean})\" needs a different surgery type—the patient is waiting right outside the clinic room. Please re-diagnose!",
   "progTapViewHint": "View",

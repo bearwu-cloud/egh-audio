@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "start": "게임 시작",
   "broadcast": "듣기실",
   "review": "재진실",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "업적 달성!",
   "achCelebrateNextBtn": "상장 보기 →",
   "achCelebrateRewardFmt": "보너스 +${reward}",
-  "aboutMetaHtml": "버전: v1.0.73<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+  "aboutMetaHtml": "버전: v1.0.74<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
   "emergSurgTitle": "진단 오류! 환자가 진료실 밖에 있습니다!",
   "diagWrongSurgMsg": "방금 「{base}({mean})」 환자는 다른 수술 유형이 필요합니다. 진료실 밖에서 대기 중이니 다시 진단해 주세요!",
   "progTapViewHint": "자세히",
