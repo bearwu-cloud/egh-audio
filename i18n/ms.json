@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 59,
+  "version": 60,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.65<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.66<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2615,7 +2615,12 @@
     "clinicPrestigeMaxHintToast": "Reputasi hospital {pres}% (Tahap maksimum Lv.10 dicapai!)",
     "obClickTag": "Tekan",
     "ob1ClickBuildDesc": "Ketik butang Bina yang bertanda di bawah untuk membuka menu Bina.",
-    "ob1ClickPlateDesc": "Ketik butang Plat yang bertanda dalam menu Bina untuk memilih tanah."
+    "ob1ClickPlateDesc": "Ketik butang Plat yang bertanda dalam menu Bina untuk memilih tanah.",
+    "mapToastShipNeedWater": "Tiada lautan atau sungai di peta lagi, jadi kapal tidak boleh dibeli! Bina Plat Lautan di \"Bina -> Plat\" atau gali sungai di \"Bina -> Petak Kecil\" dahulu.",
+    "mapBuildShipNeedWater": "Tiada lautan atau sungai lagi. Bina Plat Lautan atau sungai dahulu untuk membeli kapal!",
+    "mapShipNeedWaterTag": "Perlu laut/sungai",
+    "mapGoBuildOceanBtn": "Bina Lautan",
+    "mapGoBuildRiverBtn": "Bina Sungai"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

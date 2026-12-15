@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 59,
+  "version": 60,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2050,7 +2050,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 180 verbos esenciales en inglés y 1,800 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v1.0.65<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v1.0.66<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2614,7 +2614,12 @@
     "clinicPrestigeMaxHintToast": "Prestigio del hospital: {pres}% (Nivel máximo Lv.10 alcanzado)",
     "obClickTag": "Toca",
     "ob1ClickBuildDesc": "Toca el botón Construir resaltado abajo para abrir el menú de construcción.",
-    "ob1ClickPlateDesc": "Toca el botón Placas resaltado en el menú Construir para elegir terreno."
+    "ob1ClickPlateDesc": "Toca el botón Placas resaltado en el menú Construir para elegir terreno.",
+    "mapToastShipNeedWater": "Aún no hay océano ni río en el mapa, así que no puedes comprar barcos. Construye una Placa Oceánica en «Construir -> Placas» o crea un río en «Construir -> Casillas» primero.",
+    "mapBuildShipNeedWater": "Aún no hay océano ni río en el mapa. Construye primero una Placa Oceánica o un río para comprar barcos.",
+    "mapShipNeedWaterTag": "Requiere mar/río",
+    "mapGoBuildOceanBtn": "Crear océano",
+    "mapGoBuildRiverBtn": "Crear río"
   },
   "catalog": {
     "實習醫生": "Médico interno",

@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 59,
+  "version": 60,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -569,7 +569,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 180 essential English verbs and 1,800 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v1.0.65<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v1.0.66<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -1134,7 +1134,12 @@
     "clinicPrestigeMaxHintToast": "Hospital prestige: {pres}% (Max Lv.10 reached!)",
     "obClickTag": "Tap here",
     "ob1ClickBuildDesc": "Tap the highlighted Build button below to open the Build menu.",
-    "ob1ClickPlateDesc": "Tap the highlighted Plates button in the Build menu to choose a land plate."
+    "ob1ClickPlateDesc": "Tap the highlighted Plates button in the Build menu to choose a land plate.",
+    "mapToastShipNeedWater": "No ocean or river on the map yet, so boats cannot be purchased! Build an Ocean Plate in \"Build -> Plates\" or dig a river in \"Build -> Small Tiles\" first.",
+    "mapBuildShipNeedWater": "No ocean or river on the map yet — build an Ocean Plate or dig river tiles before buying boats!",
+    "mapShipNeedWaterTag": "Need ocean/river",
+    "mapGoBuildOceanBtn": "Build Ocean",
+    "mapGoBuildRiverBtn": "Build River"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

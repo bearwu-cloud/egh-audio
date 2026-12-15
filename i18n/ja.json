@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 59,
+  "version": 60,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2050,7 +2050,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞180語と日常例文1,800文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v1.0.65<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v1.0.66<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2615,7 +2615,12 @@
     "clinicPrestigeMaxHintToast": "この病院の名声：{pres}%（最高 Lv.10 に到達済み）",
     "obClickTag": "ここ",
     "ob1ClickBuildDesc": "下の「ここ」が付いた「建設」ボタンを押して建設メニューを開いてください。",
-    "ob1ClickPlateDesc": "建設メニュー内の「ここ」が付いた「プレート」ボタンを押してください。"
+    "ob1ClickPlateDesc": "建設メニュー内の「ここ」が付いた「プレート」ボタンを押してください。",
+    "mapToastShipNeedWater": "マップに海や川がまだないため、船を購入できません！先に「建設 → プレート」で海プレートを作るか、「建設 → 小タイル」で川を作ってください。",
+    "mapBuildShipNeedWater": "マップに海や川がないため船を購入できません。先に海プレートまたは川を作成してください！",
+    "mapShipNeedWaterTag": "海・川が必要",
+    "mapGoBuildOceanBtn": "海プレート",
+    "mapGoBuildRiverBtn": "川を作る"
   },
   "catalog": {
     "實習醫生": "研修医",
