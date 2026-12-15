@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 45,
+  "version": 46,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -1703,7 +1703,7 @@
     "mapHospBtnTipFmt": "Senarai Hospital ({count})",
     "mapCovTitleFmt": "Maklumat Liputan Binaan Tanah ({maxCov} / {minCov})",
     "mapCovDesc1": "Setiap tanah kini mempunyai binaan tertinggi sebanyak {maxCov} petak (setiap tanah baharu mempunyai 90 petak).",
-    "mapCovDesc2": "Apabila liputan melebihi 45 petak (mencapai {minCov} petak), ketik \"Bina → Plat\" di bawah untuk meluaskan plat bersebelahan!",
+    "mapCovDesc2": "Setelah binaan melebihi 45 petak ({minCov} petak), ketik \"Bina → Plat\" di bawah untuk luas tanah bersebelahan!",
     "mapCovTip": "Petua: Ketik butang \"Bina\"di bawah untuk mula membina ($2,000 setiap satu).",
     "mapMoneyTitleFmt": "Wang Hospital: ${money}",
     "mapMoneyRow1": "Pendapatan rawatan: $100 / $150 / $200 / $250 (mengikut tahap kesukaran kata kerja)",
@@ -1751,7 +1751,7 @@
     "mapRatio18x5": "90 petak · Jalur Melintang",
     "mapRatio3x30": "90 petak · Menegak Halus",
     "mapRatio30x3": "90 petak · Melintang Halus",
-    "mapDraftConfirmMove": "✓ Sahkan Kedudukan, Letak Hospital",
+    "mapDraftConfirmMove": "Sahkan Kedudukan & Letak Plat",
     "mapDraftRoadOk": "✓ Seret plat baharu untuk laraskan kedudukan (jalan bersambung)",
     "mapDraftNoDraft": "Tiada draf",
     "mapDraftOverlap": "Bertindih dengan plat sedia ada",
@@ -1760,7 +1760,7 @@
     "mapDraftPickHospHint": "Sila ketik terus petak pada tanah baharu di skrin untuk memilih lokasi hospital (siap sebaik dipilih)",
     "mapDraftReDragBtn": "← Laraskan Semula Tanah",
     "btnCancel": "Batal",
-    "mapToastClickAdj": "Sila ketik petak garis putus bersebelahan untuk meluaskan tanah dan hospital baharu!",
+    "mapToastClickAdj": "Ketik slot putus-putus bersebelahan untuk meluaskan tanah baharu!",
     "mapToastNoQuota": "Syarat peluasan belum dipenuhi atau had tanah telah dicapai!",
     "mapToastDragLand": "Seret plat baharu di skrin dan tindihkan dengan jalan sedia ada untuk menempatkannya",
     "mapToastClickHosp": "Ketik petak dalam plat baharu untuk meletakkan hospital!",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.51<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.52<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2600,7 +2600,8 @@
     "mapToastTileSame": "Petak ini sudah menggunakan tetapan yang sama",
     "mapToastPickLandSpot": "Gerak atau zum peta untuk lihat ruang dahulu, kemudian ketik tempat kosong untuk letak plat",
     "mapDraftPanPickHint": "Gerak & zum peta secara bebas, kemudian ketik ruang kosong untuk letak \"{size}\"",
-    "mapDraftRepickBtn": "Pilih Semula"
+    "mapDraftRepickBtn": "Pilih Semula",
+    "mapToastLandOnlyDone": "Plat baharu {label} \"{theme}\" siap dibina!"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

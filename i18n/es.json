@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 45,
+  "version": 46,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -1703,7 +1703,7 @@
     "mapHospBtnTipFmt": "Lista de hospitales ({count})",
     "mapCovTitleFmt": "Nivel de desarrollo del terreno ({maxCov} / {minCov})",
     "mapCovDesc1": "El terreno más desarrollado tiene actualmente {maxCov} casillas construidas (cada terreno nuevo tiene 90 casillas en total).",
-    "mapCovDesc2": "Cuando superes las 45 casillas construidas (alcanza {minCov}), toca abajo «Construir → Placas» para expandir nuevas placas adyacentes.",
+    "mapCovDesc2": "Al superar 45 casillas construidas ({minCov}), toca «Construir → Placas» abajo para expandir nuevo terreno.",
     "mapCovTip": "Consejo: toca el botón «Construir» abajo para empezar a construir ($2,000 cada uno).",
     "mapMoneyTitleFmt": "Fondos del hospital: ${money}",
     "mapMoneyRow1": "Ingresos por consulta: $100 / $150 / $200 / $250 (según la dificultad del verbo)",
@@ -1751,7 +1751,7 @@
     "mapRatio18x5": "90 casillas · Franja horizontal",
     "mapRatio3x30": "90 casillas · Muy estrecho vertical",
     "mapRatio30x3": "90 casillas · Muy estrecho horizontal",
-    "mapDraftConfirmMove": "✓ Confirmar posición y ubicar hospital",
+    "mapDraftConfirmMove": "Confirmar Posición y Colocar Placa",
     "mapDraftRoadOk": "✓ Arrastra la nueva placa para ajustar su posición (calles conectadas)",
     "mapDraftNoDraft": "Sin borrador",
     "mapDraftOverlap": "Se superpone con una placa existente",
@@ -1760,7 +1760,7 @@
     "mapDraftPickHospHint": "Toca directamente una casilla del nuevo terreno en pantalla para elegir dónde colocar el hospital",
     "mapDraftReDragBtn": "← Reajustar posición del terreno",
     "btnCancel": "Cancelar",
-    "mapToastClickAdj": "¡Toca una parcela punteada adyacente para expandir un nuevo terreno y hospital!",
+    "mapToastClickAdj": "¡Toca una parcela discontinua adyacente para expandir terreno!",
     "mapToastNoQuota": "¡Aún no cumples los requisitos de expansión o ya alcanzaste el límite de terrenos!",
     "mapToastDragLand": "Arrastra la nueva placa y superpón su calle con una existente para colocarla",
     "mapToastClickHosp": "¡Toca una casilla dentro de la nueva placa para colocar el hospital!",
@@ -2050,7 +2050,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 180 verbos esenciales en inglés y 1,800 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v1.0.51<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v1.0.52<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2599,7 +2599,8 @@
     "mapToastTileSame": "Esta casilla ya tiene esa configuración",
     "mapToastPickLandSpot": "Mueve o haz zoom para ver el espacio primero y luego toca un hueco para colocar la placa",
     "mapDraftPanPickHint": "Mueve y haz zoom libremente para ver espacio, luego toca donde colocar «{size}»",
-    "mapDraftRepickBtn": "Elegir Otro Sitio"
+    "mapDraftRepickBtn": "Elegir Otro Sitio",
+    "mapToastLandOnlyDone": "¡Nueva placa {label} \"{theme}\" lista!"
   },
   "catalog": {
     "實習醫生": "Médico interno",

@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 45,
+  "version": 46,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -1703,7 +1703,7 @@
     "mapHospBtnTipFmt": "Danh sách bệnh viện ({count} cơ sở)",
     "mapCovTitleFmt": "Hướng dẫn Mức xây dựng Đất ({maxCov} / {minCov})",
     "mapCovDesc1": "Hiện tại khu đất có nhiều công trình nhất đã xây {maxCov} ô (mỗi khu đất mới có tổng cộng 90 ô).",
-    "mapCovDesc2": "Khi xây vượt 45 ô (đạt {minCov} ô), nhấn \"Xây dựng → Mảng\" bên dưới để mở rộng mảng bản đồ mới!",
+    "mapCovDesc2": "Khi xây vượt quá 45 ô ({minCov} ô), hãy nhấn \"Xây dựng → Mảng\" bên dưới để mở rộng vùng đất mới!",
     "mapCovTip": "Mẹo: Nhấn nút \"Xây dựng\"bên dưới để bắt đầu xây (mỗi công trình $2,000).",
     "mapMoneyTitleFmt": "Quỹ bệnh viện: ${money}",
     "mapMoneyRow1": "Thu nhập khám bệnh: $100 / $150 / $200 / $250 (tùy độ khó động từ)",
@@ -1751,7 +1751,7 @@
     "mapRatio18x5": "90 ô · Dải ngang",
     "mapRatio3x30": "90 ô · Dọc mảnh",
     "mapRatio30x3": "90 ô · Ngang mảnh",
-    "mapDraftConfirmMove": "✓ Xác nhận vị trí, đặt bệnh viện",
+    "mapDraftConfirmMove": "Xác Nhận Vị Trí & Đặt Mảng",
     "mapDraftRoadOk": "✓ Kéo mảng mới để tinh chỉnh vị trí (đã nối đường)",
     "mapDraftNoDraft": "Chưa có bản nháp",
     "mapDraftOverlap": "Bị chồng lấn lên mảng hiện có",
@@ -1760,7 +1760,7 @@
     "mapDraftPickHospHint": "Hãy nhấn trực tiếp vào ô trên khu đất mới để chọn vị trí đặt bệnh viện (chọn xong là hoàn tất)",
     "mapDraftReDragBtn": "← Chỉnh lại vị trí đất",
     "btnCancel": "Hủy",
-    "mapToastClickAdj": "Hãy nhấn vào ô nét đứt liền kề để mở rộng đất mới và bệnh viện mới!",
+    "mapToastClickAdj": "Hãy chạm vào ô nét đứt kế bên để mở rộng đất mới!",
     "mapToastNoQuota": "Hiện chưa đủ điều kiện mở rộng hoặc đã đạt giới hạn khu đất!",
     "mapToastDragLand": "Hãy kéo mảng mới trên màn hình và đặt trùng với đường hiện có",
     "mapToastClickHosp": "Chạm một ô trong mảng mới để đặt bệnh viện!",
@@ -2050,7 +2050,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 180 động từ tiếng Anh thông dụng và 1.800 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v1.0.51<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v1.0.52<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2600,7 +2600,8 @@
     "mapToastTileSame": "Ô này đã dùng thiết lập giống vậy rồi",
     "mapToastPickLandSpot": "Di chuyển hoặc thu phóng để xem không gian trước, rồi chạm khoảng trống để đặt mảng",
     "mapDraftPanPickHint": "Di chuyển & thu phóng tự do để xem chỗ trống, rồi chạm nơi muốn đặt \"{size}\"",
-    "mapDraftRepickBtn": "Chọn Lại Vị Trí"
+    "mapDraftRepickBtn": "Chọn Lại Vị Trí",
+    "mapToastLandOnlyDone": "Mảng mới {label} \"{theme}\" đã hoàn tất!"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",

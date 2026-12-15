@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 45,
+  "version": 46,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -1703,7 +1703,7 @@
     "mapHospBtnTipFmt": "病院リスト（{count}軒）",
     "mapCovTitleFmt": "土地開発度の説明 ({maxCov} / {minCov})",
     "mapCovDesc1": "各土地の現在の最大建設数は {maxCov} マスです（新しい土地は1区画90マス）。",
-    "mapCovDesc2": "建設度が45マスを超えたら（{minCov}マス達成）、下の「建設 → プレート」から隣接する新プレートを拡張できます！",
+    "mapCovDesc2": "開発数が45マス超（{minCov}マス）になると、下の「建設 → プレート」から隣接土地を拡張できます！",
     "mapCovTip": "ヒント：下の「建設」ボタンをタップすると建設を始められます（1軒 $2,000）。",
     "mapMoneyTitleFmt": "病院資金：${money}",
     "mapMoneyRow1": "診察収入：$100 / $150 / $200 / $250（動詞の難易度に応じて）",
@@ -1751,7 +1751,7 @@
     "mapRatio18x5": "90マス・スリム横",
     "mapRatio3x30": "90マス・超細縦",
     "mapRatio30x3": "90マス・超細横",
-    "mapDraftConfirmMove": "✓ 位置を確定して病院を配置",
+    "mapDraftConfirmMove": "位置を確定してプレートを配置",
     "mapDraftRoadOk": "✓ ドラッグして位置を微調整できます（道路接続済み）",
     "mapDraftNoDraft": "下書きなし",
     "mapDraftOverlap": "既存のプレートと重なっています",
@@ -1760,7 +1760,7 @@
     "mapDraftPickHospHint": "画面上の新しい土地のマスを直接タップして、病院の場所を選んでください（選ぶと完了します）",
     "mapDraftReDragBtn": "← 土地の位置を再調整",
     "btnCancel": "キャンセル",
-    "mapToastClickAdj": "点線で表示された隣接マスをタップして、新しい土地と病院を拡張してください！",
+    "mapToastClickAdj": "隣接する点線枠をタップして新しい土地を拡張してください！",
     "mapToastNoQuota": "まだ拡張条件を満たしていないか、土地の上限に達しています！",
     "mapToastDragLand": "画面上で新しいプレートをドラッグし、既存の道路と重ねて配置してください",
     "mapToastClickHosp": "新しいプレート内のマスをタップして病院を配置してください！",
@@ -2050,7 +2050,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞180語と日常例文1,800文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v1.0.51<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v1.0.52<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2600,7 +2600,8 @@
     "mapToastTileSame": "このマスはすでに同じ設定です",
     "mapToastPickLandSpot": "先に地図を移動・拡大縮小して空きを確認し、置きたい場所をタップしてください",
     "mapDraftPanPickHint": "自由に地図を動かして場所を確認し、空き場所をタップして「{size}」を仮置き",
-    "mapDraftRepickBtn": "場所を選び直す"
+    "mapDraftRepickBtn": "場所を選び直す",
+    "mapToastLandOnlyDone": "{label}「{theme}」プレートが完成しました！"
   },
   "catalog": {
     "實習醫生": "研修医",
