@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 49,
+  "version": 50,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -1709,7 +1709,7 @@
     "mapMoneyRow1": "診察収入：$100 / $150 / $200 / $250（動詞の難易度に応じて）",
     "mapMoneyRow2": "患者さんの名前を読み上げる：成功で診察料と評判が ×1.5 倍！",
     "mapMoneyRow3": "建物／地形の建設：1件 $2,000（半額回収で $1,000 返金）",
-    "mapMoneyRow4": "病院のアップグレード：病院評判 10% 以上と $20,000 が必要",
+    "mapMoneyRow4": "病院アップグレード：病院名声 10%〜（段階ごとに +10%）＆ $20,000",
     "mapRankTitle": "医師ランク進捗",
     "mapRankRow1": "医師総合レベル：Lv.{lv} / 100（10称号 × 各10段階）",
     "mapRankRow2": "医師評判：{pre}%",
@@ -1796,7 +1796,7 @@
     "mapHospRemoveBtn": "この分院を撤去（+$1000 返金）",
     "mapToastRemovedHosp": "分院を撤去し、単語の割り当てを解除しました（+${refund} 返金）",
     "mapAlertMaxHospLv": "この病院はすでに最高レベル Lv.10 です！",
-    "mapAlertNeedHospPre": "アップグレードするには病院評判が 10% 以上必要です（現在 {pre}%）",
+    "mapAlertNeedHospPre": "アップグレードには病院名声 {req}% が必要です（現在 {pre}%）",
     "mapAlertNeed20k": "資金が $20,000 不足しています！",
     "mapToastHospUpgraded": "病院が Lv.{lv} にアップグレードしました（周囲の空きスペース不足のため、敷地サイズはそのままです）",
     "mapToastDispatchCar": "「{name}」を道路に走らせました！",
@@ -2050,7 +2050,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞180語と日常例文1,800文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v1.0.55<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v1.0.56<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2467,7 +2467,7 @@
     "mapHospUpgChoiceTitle": "{name} · アップグレード",
     "mapHospSharedVocabHint": "同シリーズ病院で単語を共有",
     "mapHospOptUpgradeOld": "1. 既存建物をアップグレード",
-    "mapHospPreCheckFmt": "病院名声 {pre}% / 10% · 費用 ${cost}",
+    "mapHospPreCheckFmt": "病院名声 {pre}% / {req}% · 費用 ${cost}",
     "mapHospDoUpgradeOldBtn": "既存建物を強化（${cost}）",
     "mapHospOptNewBuild": "2. 同シリーズの最低ランク病院を新設",
     "mapHospNewBuildDesc": "既存の病院を残し、空き地に最低ランク（1×1）の病院を新設します。上位ランクはアップグレードで獲得でき、同系列で単語を共有します！",
@@ -2610,7 +2610,9 @@
     "mapLandNeed50Tag": "50%超で開放",
     "mapToastOceanNoBuild": "海洋プレートの上には陸上の建物や施設を建設できません！",
     "progPlotOceanExempt": "海洋プレートは建物なし（比率計算から除外）",
-    "progChartOceanExemptNote": "海洋プレート {count} 枚は建物がないため比率計算から除外されています"
+    "progChartOceanExemptNote": "海洋プレート {count} 枚は建物がないため比率計算から除外されています",
+    "clinicPrestigeHintToast": "この病院の名声：{pres}%（1周で10%・次のアップグレードには {req}% 必要です）",
+    "clinicPrestigeMaxHintToast": "この病院の名声：{pres}%（最高 Lv.10 に到達済み）"
   },
   "catalog": {
     "實習醫生": "研修医",

@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 49,
+  "version": 50,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -1709,7 +1709,7 @@
     "mapMoneyRow1": "Pendapatan rawatan: $100 / $150 / $200 / $250 (mengikut tahap kesukaran kata kerja)",
     "mapMoneyRow2": "Sebut nama pesakit: berjaya menikmati ×1.5 yuran rawatan & reputasi!",
     "mapMoneyRow3": "Bina bangunan / landskap: $2,000 setiap satu (kitar semula separuh harga pulangan $1,000)",
-    "mapMoneyRow4": "Naik taraf hospital: memerlukan reputasi hospital ≥ 10% dan $20,000",
+    "mapMoneyRow4": "Naik taraf hospital: Bermula 10% reputasi (+10% setiap tahap) & $20,000",
     "mapRankTitle": "Kemajuan Pangkat Doktor",
     "mapRankRow1": "Tahap keseluruhan doktor: Lv.{lv} / 100 (10 gelaran × 10 tahap)",
     "mapRankRow2": "Reputasi doktor: {pre}%",
@@ -1796,7 +1796,7 @@
     "mapHospRemoveBtn": "Alih Keluar Cawangan Ini (Pulangan +$1000)",
     "mapToastRemovedHosp": "Cawangan dialih keluar dan kata kerjanya dilepaskan, pulangan +${refund}",
     "mapAlertMaxHospLv": "Hospital ini telah mencapai tahap maksimum Lv.10!",
-    "mapAlertNeedHospPre": "Reputasi hospital perlu mencapai 10% untuk naik taraf (semasa {pre}%)",
+    "mapAlertNeedHospPre": "Reputasi hospital perlu mencapai {req}% untuk naik taraf (kini {pre}%)",
     "mapAlertNeed20k": "Wang tidak mencukupi $20,000!",
     "mapToastHospUpgraded": "Hospital dinaik taraf ke Lv.{lv} (ruang bangunan di sebelah tidak mencukupi, saiz tapak asal dikekalkan buat sementara)",
     "mapToastDispatchCar": "\"{name}\"telah dihantar ke jalan raya!",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.55<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.56<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2467,7 +2467,7 @@
     "mapHospUpgChoiceTitle": "{name} · Naik Taraf",
     "mapHospSharedVocabHint": "Perkataan dikongsi dalam siri sama",
     "mapHospOptUpgradeOld": "1. Naik Taraf Bangunan Sedia Ada",
-    "mapHospPreCheckFmt": "Reputasi {pre}% / 10% · Kos ${cost}",
+    "mapHospPreCheckFmt": "Reputasi {pre}% / {req}% · Kos ${cost}",
     "mapHospDoUpgradeOldBtn": "Naik Taraf Sedia Ada (${cost})",
     "mapHospOptNewBuild": "2. Bina Hospital Siri Peringkat Terendah",
     "mapHospNewBuildDesc": "Kekalkan bangunan lama dan bina hospital peringkat terendah (1x1) yang baharu. Naik taraf hospital untuk peringkat lebih tinggi; kata siri sama dikongsi!",
@@ -2610,7 +2610,9 @@
     "mapLandNeed50Tag": "Perlu >50% binaan",
     "mapToastOceanNoBuild": "Bangunan atau kemudahan darat tidak boleh dibina di atas Plat Lautan!",
     "progPlotOceanExempt": "Plat Lautan tiada bangunan (dikecualikan daripada nisbah)",
-    "progChartOceanExemptNote": "{count} Plat Lautan dikecualikan daripada pengiraan nisbah bangunan"
+    "progChartOceanExemptNote": "{count} Plat Lautan dikecualikan daripada pengiraan nisbah bangunan",
+    "clinicPrestigeHintToast": "Reputasi hospital {pres}% (1 pusingan = 10%; naik taraf seterusnya perlukan {req}%)",
+    "clinicPrestigeMaxHintToast": "Reputasi hospital {pres}% (Tahap maksimum Lv.10 dicapai!)"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

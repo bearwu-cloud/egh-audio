@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 49,
+  "version": 50,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -228,7 +228,7 @@
     "mapMoneyRow1": "Consultation Income: $100 / $150 / $200 / $250 (by verb difficulty)",
     "mapMoneyRow2": "Speak Patient's Name: Earn ×1.5 fees and reputation when correct!",
     "mapMoneyRow3": "Build Structures / Scenery: $2,000 each (50% refund of $1,000 if recycled)",
-    "mapMoneyRow4": "Hospital Upgrade: Requires ≥ 10% hospital reputation & $20,000",
+    "mapMoneyRow4": "Hospital upgrade: Starts at 10% prestige (+10% per tier) & $20,000",
     "mapRankTitle": "Doctor Rank Progress",
     "mapRankRow1": "Overall Doctor Level: Lv.{lv} / 100 (10 Titles × 10 Levels)",
     "mapRankRow2": "Doctor Reputation: {pre}%",
@@ -315,7 +315,7 @@
     "mapHospRemoveBtn": "Remove Branch (+$1,000 refund)",
     "mapToastRemovedHosp": "Branch removed and words released (+${refund} refund)",
     "mapAlertMaxHospLv": "This hospital is already at max Lv.10!",
-    "mapAlertNeedHospPre": "Hospital reputation must reach 10% to upgrade (currently {pre}%)",
+    "mapAlertNeedHospPre": "Hospital prestige must reach {req}% to upgrade (currently {pre}%)",
     "mapAlertNeed20k": "Not enough funds ($20,000 required)!",
     "mapToastHospUpgraded": "Hospital upgraded to Lv.{lv} (keeping current footprint due to nearby buildings)",
     "mapToastDispatchCar": "Dispatched \"{name}\"onto the roads!",
@@ -569,7 +569,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 180 essential English verbs and 1,800 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v1.0.55<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v1.0.56<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -986,7 +986,7 @@
     "mapHospUpgChoiceTitle": "{name} · Upgrade",
     "mapHospSharedVocabHint": "Words are shared within same series",
     "mapHospOptUpgradeOld": "1. Upgrade Existing Building",
-    "mapHospPreCheckFmt": "Prestige {pre}% / 10% · Cost ${cost}",
+    "mapHospPreCheckFmt": "Prestige {pre}% / {req}% · Cost ${cost}",
     "mapHospDoUpgradeOldBtn": "Upgrade Existing (${cost})",
     "mapHospOptNewBuild": "2. Build New Lowest-Tier Series Hospital",
     "mapHospNewBuildDesc": "Keep your existing building and place a new lowest-tier (1x1) hospital. Upgrade existing hospitals to reach higher tiers; same-series words are shared!",
@@ -1129,7 +1129,9 @@
     "mapLandNeed50Tag": "Needs >50% built",
     "mapToastOceanNoBuild": "Land buildings and facilities cannot be placed on Ocean Plates!",
     "progPlotOceanExempt": "Ocean Plate has no buildings (exempt from ratios)",
-    "progChartOceanExemptNote": "Excluded {count} Ocean Plate(s) from building ratio calculation (no buildings on ocean)"
+    "progChartOceanExemptNote": "Excluded {count} Ocean Plate(s) from building ratio calculation (no buildings on ocean)",
+    "clinicPrestigeHintToast": "Hospital prestige: {pres}% (each full ring = 10%; next upgrade requires {req}%)",
+    "clinicPrestigeMaxHintToast": "Hospital prestige: {pres}% (Max Lv.10 reached!)"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

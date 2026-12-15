@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 49,
+  "version": 50,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1986,7 +1986,7 @@
     "Soon, the garden plants will need warm morning sunlight.": "很快，花园里的植物就会需要温暖的晨光。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v1.0.55<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v1.0.56<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 180 个常用英语动词与 1,800 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -2098,7 +2098,7 @@
     "logReadSuccess": "(读名×1.5)",
     "mapAlertMaxHospLv": "此医院已达最高 Lv.10！",
     "mapAlertNeed20k": "资金不足 $20,000！",
-    "mapAlertNeedHospPre": "医院声望需达 10% 才可升级（目前 {pre}%）",
+    "mapAlertNeedHospPre": "医院声望需达 {req}% 才可升级（目前 {pre}%）",
     "mapBackCatBtn": "← 分类",
     "mapBldgSizeFmt": "占地尺寸：{w} × {h}",
     "mapBuildBldgSub": "{catTitle} · 职级 Lv.{lv} · 每座 $2,000（点选后再点空地建造）",
@@ -2140,7 +2140,7 @@
     "mapMoneyRow1": "诊症收入：$100 / $150 / $200 / $250（依动词难度）",
     "mapMoneyRow2": "读出病人名字：成功可享 ×1.5 倍诊金与声望！",
     "mapMoneyRow3": "建造建筑／地貌：每座 $2,000（半价回收退 $1,000）",
-    "mapMoneyRow4": "医院升级：需医院声望 ≥ 10% 及 $20,000",
+    "mapMoneyRow4": "医院升级：需医院声望 10% 起（每阶 +10%）及 $20,000",
     "mapMoneyTitleFmt": "医院资金：${money}",
     "mapNewHospDefault": "新医院",
     "mapNotReady": "地图尚未准备就绪，请稍后再试",
@@ -2787,7 +2787,7 @@
     "mapHospUpgChoiceTitle": "{name} · 升级选择",
     "mapHospSharedVocabHint": "同系列各级医院共用单词",
     "mapHospOptUpgradeOld": "1. 升级原有建筑",
-    "mapHospPreCheckFmt": "医院声望 {pre}% / 10% · 费用 ${cost}",
+    "mapHospPreCheckFmt": "医院声望 {pre}% / {req}% · 费用 ${cost}",
     "mapHospDoUpgradeOldBtn": "升级原有建筑（${cost}）",
     "mapHospOptNewBuild": "2. 新建同系列最低级医院",
     "mapHospNewBuildDesc": "保留原有医院并在空地新建最低级（1×1）医院，更高阶级须通过升级获得；相同种类医院单词完全共用！",
@@ -2930,7 +2930,9 @@
     "mapLandNeed50Tag": "须超50%建筑",
     "mapToastOceanNoBuild": "海洋板块上方无法建造陆地建筑或设施！",
     "progPlotOceanExempt": "海洋板块无建筑（豁免计算比率）",
-    "progChartOceanExemptNote": "已豁免计算 {count} 块海洋板块（海洋无建筑）"
+    "progChartOceanExemptNote": "已豁免计算 {count} 块海洋板块（海洋无建筑）",
+    "clinicPrestigeHintToast": "本院声望 {pres}%（圆盘每满一圈代表 10%，本次升级需达 {req}% 声望！）",
+    "clinicPrestigeMaxHintToast": "本院声望 {pres}%（此医院已达最高 Lv.10！）"
   },
   "catalog": {
     "迷你小溫泉 (1×1)": "迷你小温泉 (1×1)",

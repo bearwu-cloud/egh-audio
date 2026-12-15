@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 49,
+  "version": 50,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -1709,7 +1709,7 @@
     "mapMoneyRow1": "Ingresos por consulta: $100 / $150 / $200 / $250 (según la dificultad del verbo)",
     "mapMoneyRow2": "Leer el nombre del paciente: ¡si aciertas, obtienes ×1.5 en honorarios y prestigio!",
     "mapMoneyRow3": "Construir edificios o paisajes: $2,000 cada uno (reembolso del 50%: $1,000 al reciclar)",
-    "mapMoneyRow4": "Mejorar hospital: requiere prestigio del hospital ≥ 10% y $20,000",
+    "mapMoneyRow4": "Mejora de hospital: Desde 10% de prestigio (+10% por nivel) y $20,000",
     "mapRankTitle": "Progreso de rango médico",
     "mapRankRow1": "Nivel total de médico: Nv.{lv} / 100 (10 títulos principales × 10 niveles)",
     "mapRankRow2": "Prestigio médico: {pre}%",
@@ -1796,7 +1796,7 @@
     "mapHospRemoveBtn": "Eliminar esta sucursal (reembolso +$1000)",
     "mapToastRemovedHosp": "Sucursal eliminada y sus verbos liberados; recibiste +${refund}",
     "mapAlertMaxHospLv": "¡Este hospital ya alcanzó el nivel máximo Nv.10!",
-    "mapAlertNeedHospPre": "El prestigio del hospital debe ser al menos 10% para mejorar (actualmente {pre}%)",
+    "mapAlertNeedHospPre": "El prestigio del hospital debe llegar a {req}% para mejorar (actual {pre}%)",
     "mapAlertNeed20k": "¡No tienes suficientes fondos ($20,000 requeridos)!",
     "mapToastHospUpgraded": "El hospital subió a Nv.{lv} (no hay espacio lateral suficiente; mantiene temporalmente su tamaño original)",
     "mapToastDispatchCar": "¡Enviaste «{name}» a circular por la ciudad!",
@@ -2050,7 +2050,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 180 verbos esenciales en inglés y 1,800 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v1.0.55<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v1.0.56<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2466,7 +2466,7 @@
     "mapHospUpgChoiceTitle": "{name} · Mejora",
     "mapHospSharedVocabHint": "Misma serie comparte vocabulario",
     "mapHospOptUpgradeOld": "1. Mejorar edificio actual",
-    "mapHospPreCheckFmt": "Prestigio {pre}% / 10% · Costo ${cost}",
+    "mapHospPreCheckFmt": "Prestigio {pre}% / {req}% · Costo ${cost}",
     "mapHospDoUpgradeOldBtn": "Mejorar actual (${cost})",
     "mapHospOptNewBuild": "2. Construir Nuevo Hospital Básico de la Serie",
     "mapHospNewBuildDesc": "Conserva tu edificio actual y construye uno básico (1x1). Mejora tus hospitales para obtener niveles altos; la misma serie comparte palabras.",
@@ -2609,7 +2609,9 @@
     "mapLandNeed50Tag": "Requiere >50%",
     "mapToastOceanNoBuild": "No se pueden colocar edificios terrestres sobre placas oceánicas.",
     "progPlotOceanExempt": "Placa oceánica sin edificios (exenta de porcentajes)",
-    "progChartOceanExemptNote": "Se omitieron {count} placa(s) oceánica(s) del cálculo de porcentaje"
+    "progChartOceanExemptNote": "Se omitieron {count} placa(s) oceánica(s) del cálculo de porcentaje",
+    "clinicPrestigeHintToast": "Prestigio del hospital: {pres}% (cada vuelta = 10%; la siguiente mejora requiere {req}%)",
+    "clinicPrestigeMaxHintToast": "Prestigio del hospital: {pres}% (Nivel máximo Lv.10 alcanzado)"
   },
   "catalog": {
     "實習醫生": "Médico interno",

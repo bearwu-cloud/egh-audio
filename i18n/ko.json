@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 49,
+  "version": 50,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -1709,7 +1709,7 @@
     "mapMoneyRow1": "진료 수입: $100 / $150 / $200 / $250 (동사 난이도에 따라 다름)",
     "mapMoneyRow2": "환자 이름 읽기: 성공 시 진료비와 평판 ×1.5배 보너스!",
     "mapMoneyRow3": "건물·지형 건설: 개당 $2,000 (반값 회수 시 $1,000 환급)",
-    "mapMoneyRow4": "병원 업그레이드: 병원 평판 ≥ 10% 및 $20,000 필요",
+    "mapMoneyRow4": "병원 업그레이드: 병원 명성 10%부터 (단계마다 +10%) 및 $20,000",
     "mapRankTitle": "의사 직급 진행도",
     "mapRankRow1": "의사 총 레벨: Lv.{lv} / 100 (10개 칭호 × 10레벨)",
     "mapRankRow2": "의사 평판: {pre}%",
@@ -1796,7 +1796,7 @@
     "mapHospRemoveBtn": "이 분원 철거 (+$1000 환급)",
     "mapToastRemovedHosp": "분원을 철거하고 단어를 해제하여 +${refund}가 환급되었습니다",
     "mapAlertMaxHospLv": "이 병원은 이미 최고 레벨 Lv.10에 도달했습니다!",
-    "mapAlertNeedHospPre": "업그레이드하려면 병원 평판이 10% 이상이어야 합니다 (현재 {pre}%)",
+    "mapAlertNeedHospPre": "업그레이드하려면 병원 명성 {req}% 이상 필요합니다 (현재 {pre}%)",
     "mapAlertNeed20k": "자금이 $20,000 미만입니다!",
     "mapToastHospUpgraded": "병원이 Lv.{lv}(으)로 업그레이드되었습니다 (주변 건물 공간 부족으로 기존 크기 유지)",
     "mapToastDispatchCar": "「{name}」을(를) 도로에 출동시켰습니다!",
@@ -2050,7 +2050,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 180개와 생활 예문 1,800문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v1.0.55<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v1.0.56<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/6",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2467,7 +2467,7 @@
     "mapHospUpgChoiceTitle": "{name} · 업그레이드",
     "mapHospSharedVocabHint": "같은 시리즈 병원은 단어를 공유합니다",
     "mapHospOptUpgradeOld": "1. 기존 건물 업그레이드",
-    "mapHospPreCheckFmt": "병원 명성 {pre}% / 10% · 비용 ${cost}",
+    "mapHospPreCheckFmt": "병원 명성 {pre}% / {req}% · 비용 ${cost}",
     "mapHospDoUpgradeOldBtn": "기존 건물 업그레이드 (${cost})",
     "mapHospOptNewBuild": "2. 같은 시리즈 최저 등급 병원 신축",
     "mapHospNewBuildDesc": "기존 병원을 유지하고 빈 땅에 최저 등급(1×1) 병원을 새로 짓습니다. 상위 등급은 업그레이드로 얻을 수 있으며 같은 시리즈끼리 단어를 공유합니다!",
@@ -2610,7 +2610,9 @@
     "mapLandNeed50Tag": "건축 50% 초과 필요",
     "mapToastOceanNoBuild": "해양 판 위에는 육지 건물이나 시설을 지을 수 없습니다!",
     "progPlotOceanExempt": "해양 판은 건물 없음 (비율 계산 제외)",
-    "progChartOceanExemptNote": "건물이 없는 해양 판 {count}개는 비율 계산에서 제외되었습니다"
+    "progChartOceanExemptNote": "건물이 없는 해양 판 {count}개는 비율 계산에서 제외되었습니다",
+    "clinicPrestigeHintToast": "병원 명성 {pres}% (원반 1바퀴=10%, 다음 업그레이드는 {req}% 필요!)",
+    "clinicPrestigeMaxHintToast": "병원 명성 {pres}% (최고 Lv.10 달성!)"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

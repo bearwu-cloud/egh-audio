@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 49,
+  "version": 50,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -1709,7 +1709,7 @@
     "mapMoneyRow1": "Thu nhập khám bệnh: $100 / $150 / $200 / $250 (tùy độ khó động từ)",
     "mapMoneyRow2": "Đọc tên bệnh nhân: đọc đúng được thưởng ×1.5 phí khám và danh tiếng!",
     "mapMoneyRow3": "Xây công trình / cảnh quan: $2,000 mỗi cái (thu hồi hoàn nửa giá $1,000)",
-    "mapMoneyRow4": "Nâng cấp bệnh viện: cần danh tiếng bệnh viện ≥ 10% và $20,000",
+    "mapMoneyRow4": "Nâng cấp bệnh viện: Từ 10% uy tín (+10% mỗi cấp) & $20,000",
     "mapRankTitle": "Tiến độ Cấp bậc Bác sĩ",
     "mapRankRow1": "Tổng cấp độ bác sĩ: Lv.{lv} / 100 (10 danh hiệu × 10 cấp)",
     "mapRankRow2": "Danh tiếng bác sĩ: {pre}%",
@@ -1796,7 +1796,7 @@
     "mapHospRemoveBtn": "Gỡ bỏ chi nhánh này (hoàn +$1000)",
     "mapToastRemovedHosp": "Đã gỡ bỏ chi nhánh và giải phóng các từ vựng, hoàn +${refund}",
     "mapAlertMaxHospLv": "Bệnh viện này đã đạt cấp tối đa Lv.10!",
-    "mapAlertNeedHospPre": "Danh tiếng bệnh viện cần đạt 10% mới có thể nâng cấp (hiện tại {pre}%)",
+    "mapAlertNeedHospPre": "Uy tín bệnh viện cần đạt {req}% để nâng cấp (hiện tại {pre}%)",
     "mapAlertNeed20k": "Không đủ $20,000!",
     "mapToastHospUpgraded": "Bệnh viện đã lên Lv.{lv} (không đủ chỗ xung quanh nên tạm giữ nguyên kích thước cũ)",
     "mapToastDispatchCar": "Đã cho \"{name}\"lăn bánh trên đường!",
@@ -2050,7 +2050,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 180 động từ tiếng Anh thông dụng và 1.800 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v1.0.55<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v1.0.56<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2467,7 +2467,7 @@
     "mapHospUpgChoiceTitle": "{name} · Nâng cấp",
     "mapHospSharedVocabHint": "Cùng dòng bệnh viện dùng chung từ vựng",
     "mapHospOptUpgradeOld": "1. Nâng cấp tòa nhà hiện tại",
-    "mapHospPreCheckFmt": "Uy tín {pre}% / 10% · Chi phí ${cost}",
+    "mapHospPreCheckFmt": "Uy tín {pre}% / {req}% · Chi phí ${cost}",
     "mapHospDoUpgradeOldBtn": "Nâng cấp hiện tại (${cost})",
     "mapHospOptNewBuild": "2. Xây Mới Bệnh Viện Cấp Thấp Nhất",
     "mapHospNewBuildDesc": "Giữ nguyên bệnh viện cũ và xây thêm bệnh viện cấp thấp nhất (1x1). Nâng cấp để đạt cấp cao hơn; bệnh viện cùng loại dùng chung từ vựng!",
@@ -2610,7 +2610,9 @@
     "mapLandNeed50Tag": "Cần >50% xây dựng",
     "mapToastOceanNoBuild": "Không thể đặt công trình đất liền lên trên Mảng Đại Dương!",
     "progPlotOceanExempt": "Mảng Đại Dương không có công trình (miễn tính tỷ lệ)",
-    "progChartOceanExemptNote": "Đã miễn tính {count} Mảng Đại Dương khỏi tỷ lệ xây dựng"
+    "progChartOceanExemptNote": "Đã miễn tính {count} Mảng Đại Dương khỏi tỷ lệ xây dựng",
+    "clinicPrestigeHintToast": "Uy tín bệnh viện {pres}% (mỗi vòng = 10%; lần nâng cấp tới cần {req}%)",
+    "clinicPrestigeMaxHintToast": "Uy tín bệnh viện {pres}% (Đã đạt cấp tối đa Lv.10!)"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",
