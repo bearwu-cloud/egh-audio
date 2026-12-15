@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 44,
+  "version": 45,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2050,7 +2050,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 180 động từ tiếng Anh thông dụng và 1.800 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v1.0.50<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v1.0.51<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2557,7 +2557,7 @@
     "mapToastTileNothingErase": "Ô này đang là nền gốc sẵn có",
     "mapToastThemeOverWaterBlocked": "Ô này đang là nước; hãy dùng \"Khôi Phục / Xóa Nước\" trước!",
     "mapToastWaterOccupied": "Ô đã có công trình hoặc đường, không thể đặt nước!",
-    "mapToastWaterBlocked": "Trong vùng có ô nước sông, vui lòng xóa ở \"Xây dựng → Mảng\" trước!",
+    "mapToastWaterBlocked": "Trong vùng có ô nước sông, vui lòng xóa ở \"Xây dựng → Ô Nhỏ\" trước!",
     "mapWaterModalTitle": "Sông Tự Tạo (Ô Nước 1×1)",
     "mapEraseOneWaterBtn": "Xóa Ô Nước Này (+${refund})",
     "mapEraseChainWaterBtn": "Xóa Cả Dòng Sông Nối Liền (Hoàn 50%)",
@@ -2586,7 +2586,21 @@
     "catShip": "Tàu Thuyền",
     "mapBuildShipSub": "Gồm {count} loại tàu thuyền · Chạm để mua và hạ thủy xuống kênh sông ($2.000 mỗi chiếc)",
     "mapToastDispatchShip": "Đã hạ thủy \"{name}\" ra đường thủy!",
-    "mapToastDispatchShipNoWater": "Đã mua \"{name}\"! Hãy đào ô nước 1×1 trong \"Xây dựng → Mảng\" để tàu chạy!"
+    "mapToastDispatchShipNoWater": "Đã mua \"{name}\"! Hãy đào ô nước 1×1 trong \"Xây dựng → Mảng\" để tàu chạy!",
+    "catTile": "Ô Nhỏ",
+    "mapBuildRoadSubTap": "Chọn công cụ đường hoặc lối đi, di chuyển bản đồ xem chỗ rồi chạm để xem trước",
+    "mapBrushTapPreviewSub": "Kéo 1 ngón để di chuyển bản đồ; chạm ô để xem trước rồi xác nhận đặt",
+    "mapBrushContActiveSub": "Chế độ tô liên tục BẬT: kéo qua các ô để đặt hoặc xóa liên tiếp",
+    "mapBrushPreviewPosHint": "Đang xem trước tại {pos} — nhấn Xác nhận để hoàn tất",
+    "mapBrushConfirmBuildCost": "Xác nhận (${cost})",
+    "mapBrushConfirmErase": "Xác nhận Khôi phục",
+    "mapBrushConfirmEraseRefund": "Xác nhận Xóa (+${refund})",
+    "mapBrushContOn": "Tô liên tục: BẬT",
+    "mapBrushContOff": "Tô liên tục: TẮT",
+    "mapToastTileSame": "Ô này đã dùng thiết lập giống vậy rồi",
+    "mapToastPickLandSpot": "Di chuyển hoặc thu phóng để xem không gian trước, rồi chạm khoảng trống để đặt mảng",
+    "mapDraftPanPickHint": "Di chuyển & thu phóng tự do để xem chỗ trống, rồi chạm nơi muốn đặt \"{size}\"",
+    "mapDraftRepickBtn": "Chọn Lại Vị Trí"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",

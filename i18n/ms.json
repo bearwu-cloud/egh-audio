@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 44,
+  "version": 45,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.50<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.51<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2557,7 +2557,7 @@
     "mapToastTileNothingErase": "Petak ini sudah menggunakan tanah asal",
     "mapToastThemeOverWaterBlocked": "Petak ini ialah air; guna \"Pulih / Buang Air\" dahulu!",
     "mapToastWaterOccupied": "Ada bangunan atau jalan; tidak boleh letak air!",
-    "mapToastWaterBlocked": "Ada sungai air dalam kawasan; buang dahulu di \"Bina → Plat\"!",
+    "mapToastWaterBlocked": "Ada sungai air dalam kawasan; buang dahulu di \"Bina → Jubin Kecil\"!",
     "mapWaterModalTitle": "Sungai Buatan (Petak Air 1×1)",
     "mapEraseOneWaterBtn": "Buang Petak Air Ini (+${refund})",
     "mapEraseChainWaterBtn": "Buang Sungai Bersambung (Pulangan 50%)",
@@ -2586,7 +2586,21 @@
     "catShip": "Kapal",
     "mapBuildShipSub": "{count} kapal tersedia · Ketik untuk beli dan belayar di laluan air ($2,000 setiap satu)",
     "mapToastDispatchShip": "\"{name}\" telah dilancarkan ke laluan air!",
-    "mapToastDispatchShipNoWater": "\"{name}\" dibeli! Gali petak air 1×1 dalam \"Bina → Plat\" untuk membolehkannya belayar!"
+    "mapToastDispatchShipNoWater": "\"{name}\" dibeli! Gali petak air 1×1 dalam \"Bina → Plat\" untuk membolehkannya belayar!",
+    "catTile": "Jubin Kecil",
+    "mapBuildRoadSubTap": "Pilih alat laluan atau jalan, gerakkan peta dahulu kemudian ketik untuk pratonton",
+    "mapBrushTapPreviewSub": "Seret 1 jari untuk gerak peta bebas; ketik petak untuk pratonton sebelum bina",
+    "mapBrushContActiveSub": "Mod Berus AKTIF: seret merentasi petak untuk bina atau padam berterusan",
+    "mapBrushPreviewPosHint": "Pratonton di {pos} — tekan Sahkan untuk bina",
+    "mapBrushConfirmBuildCost": "Sahkan (${cost})",
+    "mapBrushConfirmErase": "Sahkan Pulih",
+    "mapBrushConfirmEraseRefund": "Sahkan Buang (+${refund})",
+    "mapBrushContOn": "Berus: ON",
+    "mapBrushContOff": "Berus: OFF",
+    "mapToastTileSame": "Petak ini sudah menggunakan tetapan yang sama",
+    "mapToastPickLandSpot": "Gerak atau zum peta untuk lihat ruang dahulu, kemudian ketik tempat kosong untuk letak plat",
+    "mapDraftPanPickHint": "Gerak & zum peta secara bebas, kemudian ketik ruang kosong untuk letak \"{size}\"",
+    "mapDraftRepickBtn": "Pilih Semula"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 44,
+  "version": 45,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -2050,7 +2050,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 180개와 생활 예문 1,800문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v1.0.50<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v1.0.51<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/6",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2557,7 +2557,7 @@
     "mapToastTileNothingErase": "이 칸은 이미 기본 지형입니다",
     "mapToastThemeOverWaterBlocked": "물 칸입니다. 먼저 '복원 / 물 제거'로 물을 지우세요!",
     "mapToastWaterOccupied": "건물이나 도로가 있어 물 칸을 놓을 수 없습니다!",
-    "mapToastWaterBlocked": "범위 안에 강(물 칸)이 있습니다. 「건설 → 구역 판」에서 먼저 지우세요!",
+    "mapToastWaterBlocked": "범위 안에 강(물 칸)이 있습니다. 「건설 → 작은 타일」에서 먼저 지우세요!",
     "mapWaterModalTitle": "자작 강 (1×1 물 칸)",
     "mapEraseOneWaterBtn": "이 물 칸 제거 (+${refund})",
     "mapEraseChainWaterBtn": "이어진 강 모두 제거 (반값 환급)",
@@ -2586,7 +2586,21 @@
     "catShip": "선박",
     "mapBuildShipSub": "총 {count}종의 선박 · 터치하여 구매 후 수로나 바다로 출항시키세요 (각 $2,000)",
     "mapToastDispatchShip": "'{name}'이(가) 수로로 출항했습니다!",
-    "mapToastDispatchShipNoWater": "'{name}'을(를) 구매했습니다! '건설 → 판'에서 1×1 물 타일 강을 만들면 항해할 수 있습니다!"
+    "mapToastDispatchShipNoWater": "'{name}'을(를) 구매했습니다! '건설 → 판'에서 1×1 물 타일 강을 만들면 항해할 수 있습니다!",
+    "catTile": "작은 타일",
+    "mapBuildRoadSubTap": "오솔길이나 도로 도구를 선택한 뒤 지도를 움직여 위치를 확인하고 탭해 미리보세요",
+    "mapBrushTapPreviewSub": "한 손가락으로 지도를 자유롭게 이동하고 칸을 탭해 미리본 뒤 확정해 건설하세요",
+    "mapBrushContActiveSub": "연속 칠하기 켜짐: 드래그하여 연속으로 설치하거나 제거합니다",
+    "mapBrushPreviewPosHint": "{pos} 위치 미리보기 중 · 확인을 누르면 적용됩니다",
+    "mapBrushConfirmBuildCost": "설치 확정 (${cost})",
+    "mapBrushConfirmErase": "복원 확정",
+    "mapBrushConfirmEraseRefund": "제거 확정 (+${refund})",
+    "mapBrushContOn": "연속: ON",
+    "mapBrushContOff": "연속: OFF",
+    "mapToastTileSame": "이 칸은 이미 같은 설정입니다",
+    "mapToastPickLandSpot": "먼저 한 손가락 이동·두 손가락 확대로 공간을 살핀 뒤 빈 곳을 탭해 구역을 놓으세요",
+    "mapDraftPanPickHint": "지도를 자유롭게 이동·확대해 공간을 확인한 뒤 빈 곳을 탭해 '{size}' 판을 놓으세요",
+    "mapDraftRepickBtn": "위치 다시 고르기"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

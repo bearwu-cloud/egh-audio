@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 44,
+  "version": 45,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2050,7 +2050,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞180語と日常例文1,800文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v1.0.50<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v1.0.51<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2557,7 +2557,7 @@
     "mapToastTileNothingErase": "このマスはすでに元の地面です",
     "mapToastThemeOverWaterBlocked": "水マスです。先に「元に戻す／排水」で水を消してください！",
     "mapToastWaterOccupied": "建物や道路があるため水マスを置けません！",
-    "mapToastWaterBlocked": "範囲内に水マスがあります。「建設 → プレート」で先に消してください！",
+    "mapToastWaterBlocked": "範囲内に水マスがあります。「建設 → 小タイル」で先に消してください！",
     "mapWaterModalTitle": "自作の川（1×1 水マス）",
     "mapEraseOneWaterBtn": "この水マスを消す（+${refund}）",
     "mapEraseChainWaterBtn": "つながった川をすべて消す（半額返金）",
@@ -2586,7 +2586,21 @@
     "catShip": "船・ボート",
     "mapBuildShipSub": "全 {count} 隻 · タップで購入して水路や海域に出航させます（各 $2,000）",
     "mapToastDispatchShip": "「{name}」が水路へ出航しました！",
-    "mapToastDispatchShipNoWater": "「{name}」を購入しました！「建設 → プレート」で1×1の水マスを作って川を流しましょう！"
+    "mapToastDispatchShipNoWater": "「{name}」を購入しました！「建設 → プレート」で1×1の水マスを作って川を流しましょう！",
+    "catTile": "小タイル",
+    "mapBuildRoadSubTap": "小道・道路ツールを選んだ後、地図を動かして場所を確認しタップでプレビューできます",
+    "mapBrushTapPreviewSub": "1本指で地図を自由に移動・タップでマスをプレビューして確定後に建設します",
+    "mapBrushContActiveSub": "連続ブラシON：画面をなぞって連続で配置・撤去します",
+    "mapBrushPreviewPosHint": "位置 {pos} を選択中 · 「確定」で実行します",
+    "mapBrushConfirmBuildCost": "確定して配置 (${cost})",
+    "mapBrushConfirmErase": "元に戻す確定",
+    "mapBrushConfirmEraseRefund": "撤去を確定 (+${refund})",
+    "mapBrushContOn": "連塗：ON",
+    "mapBrushContOff": "連塗：OFF",
+    "mapToastTileSame": "このマスはすでに同じ設定です",
+    "mapToastPickLandSpot": "先に地図を移動・拡大縮小して空きを確認し、置きたい場所をタップしてください",
+    "mapDraftPanPickHint": "自由に地図を動かして場所を確認し、空き場所をタップして「{size}」を仮置き",
+    "mapDraftRepickBtn": "場所を選び直す"
   },
   "catalog": {
     "實習醫生": "研修医",

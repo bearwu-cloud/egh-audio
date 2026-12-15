@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 44,
+  "version": 45,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2050,7 +2050,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 180 verbos esenciales en inglés y 1,800 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v1.0.50<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v1.0.51<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2556,7 +2556,7 @@
     "mapToastTileNothingErase": "Esta casilla ya tiene el terreno predeterminado",
     "mapToastThemeOverWaterBlocked": "¡Es una casilla de agua; usa \"Restaurar / Drenar\" primero!",
     "mapToastWaterOccupied": "La casilla tiene un edificio o calle; no se puede poner agua.",
-    "mapToastWaterBlocked": "Hay un río de agua aquí; quítalo primero en «Construir → Placas».",
+    "mapToastWaterBlocked": "Hay un río de agua aquí; quítalo primero en «Construir → Casillas».",
     "mapWaterModalTitle": "Río Propio (Casilla Agua 1×1)",
     "mapEraseOneWaterBtn": "Quitar Esta Casilla de Agua (+${refund})",
     "mapEraseChainWaterBtn": "Quitar Río Conectado (Reembolso 50%)",
@@ -2585,7 +2585,21 @@
     "catShip": "Barcos",
     "mapBuildShipSub": "{count} barcos disponibles · Toca para comprar y navegar por ríos y mares ($2,000 c/u)",
     "mapToastDispatchShip": "¡\"{name}\" zarpó por la vía fluvial!",
-    "mapToastDispatchShipNoWater": "¡Compraste \"{name}\"! Crea casillas de agua 1×1 en «Construir → Placas» para que navegue."
+    "mapToastDispatchShipNoWater": "¡Compraste \"{name}\"! Crea casillas de agua 1×1 en «Construir → Placas» para que navegue.",
+    "catTile": "Casillas",
+    "mapBuildRoadSubTap": "Elige herramienta de calle o sendero, mueve el mapa y toca para previsualizar",
+    "mapBrushTapPreviewSub": "1 dedo mueve el mapa libremente; toca una casilla para previsualizar antes de construir",
+    "mapBrushContActiveSub": "Brocha continua ACTIVA: desliza sobre casillas para colocar o quitar seguido",
+    "mapBrushPreviewPosHint": "Vista previa en {pos} — pulsa Confirmar para aplicar",
+    "mapBrushConfirmBuildCost": "Confirmar (${cost})",
+    "mapBrushConfirmErase": "Confirmar Restauración",
+    "mapBrushConfirmEraseRefund": "Confirmar Quitar (+${refund})",
+    "mapBrushContOn": "Brocha: SÍ",
+    "mapBrushContOff": "Brocha: NO",
+    "mapToastTileSame": "Esta casilla ya tiene esa configuración",
+    "mapToastPickLandSpot": "Mueve o haz zoom para ver el espacio primero y luego toca un hueco para colocar la placa",
+    "mapDraftPanPickHint": "Mueve y haz zoom libremente para ver espacio, luego toca donde colocar «{size}»",
+    "mapDraftRepickBtn": "Elegir Otro Sitio"
   },
   "catalog": {
     "實習醫生": "Médico interno",

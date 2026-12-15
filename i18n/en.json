@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 44,
+  "version": 45,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -569,7 +569,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 180 essential English verbs and 1,800 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v1.0.50<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v1.0.51<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -1076,7 +1076,7 @@
     "mapToastTileNothingErase": "This tile already uses the default plate terrain",
     "mapToastThemeOverWaterBlocked": "This tile is water; use \"Restore / Drain\" first!",
     "mapToastWaterOccupied": "Tile has a building or road; cannot place water!",
-    "mapToastWaterBlocked": "Tile contains river water; remove it first via \"Build → Plates\"!",
+    "mapToastWaterBlocked": "Tile contains river water; remove it first via \"Build → Small Tiles\"!",
     "mapWaterModalTitle": "Custom River (1×1 Water Tile)",
     "mapEraseOneWaterBtn": "Remove This Water Tile (+${refund})",
     "mapEraseChainWaterBtn": "Remove Connected River (50% Refund)",
@@ -1105,7 +1105,21 @@
     "catShip": "Boats",
     "mapBuildShipSub": "{count} boats available · Tap to buy and launch onto your waterways ($2,000 each)",
     "mapToastDispatchShip": "Launched \"{name}\" onto the waterway!",
-    "mapToastDispatchShipNoWater": "Purchased \"{name}\"! Dig 1×1 water tiles in \"Build → Plates\" so it can sail!"
+    "mapToastDispatchShipNoWater": "Purchased \"{name}\"! Dig 1×1 water tiles in \"Build → Plates\" so it can sail!",
+    "catTile": "Small Tiles",
+    "mapBuildRoadSubTap": "Pick a path or road tool, pan the map to find space, then tap to preview",
+    "mapBrushTapPreviewSub": "1-finger drag pans the map freely; tap a tile to preview before building",
+    "mapBrushContActiveSub": "Brush mode ON: drag across tiles to build or erase continuously",
+    "mapBrushPreviewPosHint": "Preview at {pos} — tap Confirm to apply",
+    "mapBrushConfirmBuildCost": "Confirm (${cost})",
+    "mapBrushConfirmErase": "Confirm Restore",
+    "mapBrushConfirmEraseRefund": "Confirm Remove (+${refund})",
+    "mapBrushContOn": "Brush: ON",
+    "mapBrushContOff": "Brush: OFF",
+    "mapToastTileSame": "This tile already uses that setting",
+    "mapToastPickLandSpot": "Pan or zoom to inspect space first, then tap empty space to place the plate",
+    "mapDraftPanPickHint": "Pan & zoom freely to check space, then tap an open spot to place \"{size}\"",
+    "mapDraftRepickBtn": "Re-pick Spot"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",
