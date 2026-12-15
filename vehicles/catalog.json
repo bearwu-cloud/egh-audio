@@ -198,5 +198,225 @@
     "id": "plane_01",
     "kind": "plane",
     "name": "UFO"
+  },
+  {
+    "id": "ship_01",
+    "kind": "ship",
+    "name": "渡輪"
+  },
+  {
+    "id": "ship_02",
+    "kind": "ship",
+    "name": "雙層觀光渡輪"
+  },
+  {
+    "id": "ship_03",
+    "kind": "ship",
+    "name": "快艇"
+  },
+  {
+    "id": "ship_04",
+    "kind": "ship",
+    "name": "水上的士"
+  },
+  {
+    "id": "ship_05",
+    "kind": "ship",
+    "name": "獨木舟"
+  },
+  {
+    "id": "ship_06",
+    "kind": "ship",
+    "name": "木頭小漁船"
+  },
+  {
+    "id": "ship_07",
+    "kind": "ship",
+    "name": "舢舨"
+  },
+  {
+    "id": "ship_08",
+    "kind": "ship",
+    "name": "雙體帆船"
+  },
+  {
+    "id": "ship_09",
+    "kind": "ship",
+    "name": "古典海盜帆船"
+  },
+  {
+    "id": "ship_10",
+    "kind": "ship",
+    "name": "明輪蒸氣船"
+  },
+  {
+    "id": "ship_11",
+    "kind": "ship",
+    "name": "中式紅帆帆船"
+  },
+  {
+    "id": "ship_12",
+    "kind": "ship",
+    "name": "豪華郵輪"
+  },
+  {
+    "id": "ship_13",
+    "kind": "ship",
+    "name": "遊艇"
+  },
+  {
+    "id": "ship_14",
+    "kind": "ship",
+    "name": "威尼斯貢多拉鳳尾船"
+  },
+  {
+    "id": "ship_15",
+    "kind": "ship",
+    "name": "海上醫療救援船"
+  },
+  {
+    "id": "ship_16",
+    "kind": "ship",
+    "name": "海上消防滅火船"
+  },
+  {
+    "id": "ship_17",
+    "kind": "ship",
+    "name": "拖船"
+  },
+  {
+    "id": "ship_18",
+    "kind": "ship",
+    "name": "貨櫃輪"
+  },
+  {
+    "id": "ship_19",
+    "kind": "ship",
+    "name": "科考破冰船"
+  },
+  {
+    "id": "ship_20",
+    "kind": "ship",
+    "name": "浮出水面潛水艇"
+  },
+  {
+    "id": "ship_21",
+    "kind": "ship",
+    "name": "維京龍頭長船"
+  },
+  {
+    "id": "ship_22",
+    "kind": "ship",
+    "name": "傳統競速龍舟"
+  },
+  {
+    "id": "ship_23",
+    "kind": "ship",
+    "name": "古埃及紙莎草彎船"
+  },
+  {
+    "id": "ship_24",
+    "kind": "ship",
+    "name": "日式燈籠屋形船"
+  },
+  {
+    "id": "ship_25",
+    "kind": "ship",
+    "name": "荷蘭風車運河屋船"
+  },
+  {
+    "id": "ship_26",
+    "kind": "ship",
+    "name": "蒸氣龐克齒輪船"
+  },
+  {
+    "id": "ship_27",
+    "kind": "ship",
+    "name": "巨型摺紙船"
+  },
+  {
+    "id": "ship_28",
+    "kind": "ship",
+    "name": "大黃鴨觀光浮船"
+  },
+  {
+    "id": "ship_29",
+    "kind": "ship",
+    "name": "粉紅火鶴造型船"
+  },
+  {
+    "id": "ship_30",
+    "kind": "ship",
+    "name": "半透明玻璃底觀光船"
+  },
+  {
+    "id": "ship_31",
+    "kind": "ship",
+    "name": "雙層水上巴士餐廳船"
+  },
+  {
+    "id": "ship_32",
+    "kind": "ship",
+    "name": "水上飄浮咖啡座小船"
+  },
+  {
+    "id": "ship_33",
+    "kind": "ship",
+    "name": "木桶造型水上漂流艇"
+  },
+  {
+    "id": "ship_34",
+    "kind": "ship",
+    "name": "水陸兩棲鴨子觀光車船"
+  },
+  {
+    "id": "ship_35",
+    "kind": "ship",
+    "name": "圓柱轉子風力船"
+  },
+  {
+    "id": "ship_36",
+    "kind": "ship",
+    "name": "太陽能藍翼雙體船"
+  },
+  {
+    "id": "ship_37",
+    "kind": "ship",
+    "name": "三體穿浪未來快艇"
+  },
+  {
+    "id": "ship_38",
+    "kind": "ship",
+    "name": "氣墊船"
+  },
+  {
+    "id": "ship_39",
+    "kind": "ship",
+    "name": "水翼飛翔快艇"
+  },
+  {
+    "id": "ship_40",
+    "kind": "ship",
+    "name": "雙體明輪雙煙囪觀光船"
+  },
+  {
+    "id": "ship_41",
+    "kind": "ship",
+    "name": "深海球形透明觀光潛艇"
+  },
+  {
+    "id": "ship_42",
+    "kind": "ship",
+    "name": "巨型海上起重機工程船"
+  },
+  {
+    "id": "ship_43",
+    "kind": "ship",
+    "name": "圓盤形科研探測母船"
+  },
+  {
+    "id": "ship_44",
+    "kind": "ship",
+    "name": "醫療方舟雙體醫院船"
   }
 ]
