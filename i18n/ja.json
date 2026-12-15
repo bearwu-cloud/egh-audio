@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "start": "ゲーム開始",
   "broadcast": "リスニング室",
   "review": "再診室",
@@ -237,7 +237,7 @@
   "bldgCelebrateLvFmt": "ドクター Lv.{lv}",
   "bldgCelebrateGoBtn": "建てに行く →",
   "bldgCelebrateOkBtn": "やったね！",
-  "aboutMetaHtml": "バージョン：v1.0.84<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+  "aboutMetaHtml": "バージョン：v1.0.85<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
   "emergSurgTitle": "診断違い！患者は診察室の外にいます！",
   "diagWrongSurgMsg": "さきほどの「{base}（{mean}）」は手術の種類が異なります。患者はまだ診察室の外で待っていますので、再診断してください！",
   "progTapViewHint": "詳細",

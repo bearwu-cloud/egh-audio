@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "start": "Jugar",
   "broadcast": "Sala de Audio",
   "review": "Repaso",
@@ -237,7 +237,7 @@
   "bldgCelebrateLvFmt": "Doctor Nv.{lv}",
   "bldgCelebrateGoBtn": "Construir →",
   "bldgCelebrateOkBtn": "¡Genial!",
-  "aboutMetaHtml": "Versión: v1.0.84<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+  "aboutMetaHtml": "Versión: v1.0.85<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
   "emergSurgTitle": "¡Cirugía incorrecta! ¡El paciente está fuera del consultorio!",
   "diagWrongSurgMsg": "«{base} ({mean})» requiere otro tipo de cirugía; el paciente sigue esperando fuera del consultorio. ¡Vuelve a diagnosticar!",
   "progTapViewHint": "Ver",
