@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "start": "开始游戏",
   "broadcast": "播放室",
   "review": "复诊室",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "荣誉成就达成！",
   "achCelebrateNextBtn": "查看荣誉奖状 →",
   "achCelebrateRewardFmt": "奖励奖金 +${reward}",
-  "aboutMetaHtml": "版本：v1.0.82<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+  "aboutMetaHtml": "版本：v1.0.83<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
   "emergSurgTitle": "诊断有误！病人在诊疗室外！",
   "diagWrongSurgMsg": "刚才的「{base}（{mean}）」并不是你诊断的手术类别，病人仍在诊疗室外等候，请重新安排诊断！",
   "progTapViewHint": "点击查看",
@@ -525,5 +525,5 @@
   "ob7Title": "第 7 步：为第一位病人看诊",
   "ob7Desc": "阅读上方病人的例句与提示，点击下方对应的症状类别进行诊症。",
   "mapDraftFirstOk": "可放置第一块陆地板块",
-  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">未来发展蓝图</strong><ul style=\"margin:0; padding-left:16px;\"><li><strong>7 大专科语法医院</strong>：陆续开放精神病院（中翻英干扰辨析）、毒理化验室（字母重组拼写）、神经接枝中心（连接词填空）、骨科医院（句子重组）、内科病院（比较级与最高级）、微创医院（文章校对 Proofreading）及急症室（综合语法挑战）。</li><li><strong>扩充学习内容</strong>：新增更多中小学核心语法主题与生活例句，让单词与句型训练更全面。</li><li><strong>丰富城市互动</strong>：持续加入海陆空交通载具、动态景观地标与游乐设施，并优化听力广播与学习进度分析。</li></ul>"
+  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">未来发展蓝图</strong><div style=\"margin:0;\"><strong>7 大专科语法医院</strong>：陆续开放精神病院（中翻英干扰辨析）、毒理化验室（字母重组拼写）、神经接枝中心（连接词填空）、骨科医院（句子重组）、内科病院（比较级与最高级）、微创医院（文章校对 Proofreading）及急症室（综合语法挑战）。</div>"
 }

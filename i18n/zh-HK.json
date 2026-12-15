@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "start": "開始遊戲",
   "broadcast": "播放室",
   "review": "覆診室",
@@ -561,7 +561,7 @@
   "delLi4": "本機儲存與已綁定雲端試算表之同步資料",
   "aboutP1": "English Grammar Hospital 是一款透過醫院看診、手術改造與藥房配藥，幫助學生掌握英文動詞過去式與將來式的互動學習遊戲。",
   "aboutP2": "收錄 180 個常用英語動詞與 1,800 句生活例句，結合 2.5D 城市醫院經營與語音朗讀練習。",
-  "aboutMetaHtml": "版本：v1.0.82<br>儲存模式：本機 + Google Apps Script 雲端同步<br>語音合成：預錄神經網路英語與粵語語音<br>兒童隱私保護：無第三方廣告、無跨 App 追蹤",
+  "aboutMetaHtml": "版本：v1.0.83<br>儲存模式：本機 + Google Apps Script 雲端同步<br>語音合成：預錄神經網路英語與粵語語音<br>兒童隱私保護：無第三方廣告、無跨 App 追蹤",
   "obStepFmt": "新手引導 {step}/7",
   "toolBuildTrailName": "建造小路",
   "toolEraseTrailName": "消除小路",
@@ -977,5 +977,5 @@
   "ob7Title": "第 7 步：為第一位病人看診",
   "ob7Desc": "閱讀上方病人的例句與提示，點擊下方對應的症狀類別進行診症。",
   "mapDraftFirstOk": "可放置第一塊陸地板塊",
-  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">未來發展藍圖</strong><ul style=\"margin:0; padding-left:16px;\"><li><strong>7 大專科文法醫院</strong>：陸續開放精神病院（中翻英干擾辨析）、毒理化驗室（字母重組拼寫）、神經接枝中心（連接詞填空）、骨科醫院（句子重組）、內科病院（比較級與最高級）、微創醫院（文章校對 Proofreading）及急症室（綜合文法挑戰）。</li><li><strong>擴充學習內容</strong>：新增更多中小學核心文法主題與生活例句，讓單字與句型訓練更全面。</li><li><strong>豐富城市互動</strong>：持續加入海陸空交通載具、動態景觀地標與節慶遊樂設施，並優化聽力廣播與學習進度分析。</li></ul>"
+  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">未來發展藍圖</strong><div style=\"margin:0;\"><strong>7 大專科文法醫院</strong>：陸續開放精神病院（中翻英干擾辨析）、毒理化驗室（字母重組拼寫）、神經接枝中心（連接詞填空）、骨科醫院（句子重組）、內科病院（比較級與最高級）、微創醫院（文章校對 Proofreading）及急症室（綜合文法挑戰）。</div>"
 }

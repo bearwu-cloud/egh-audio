@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "start": "ゲーム開始",
   "broadcast": "リスニング室",
   "review": "再診室",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "実績解除！",
   "achCelebrateNextBtn": "賞状を見る →",
   "achCelebrateRewardFmt": "ボーナス +${reward}",
-  "aboutMetaHtml": "バージョン：v1.0.82<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+  "aboutMetaHtml": "バージョン：v1.0.83<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
   "emergSurgTitle": "診断違い！患者は診察室の外にいます！",
   "diagWrongSurgMsg": "さきほどの「{base}（{mean}）」は手術の種類が異なります。患者はまだ診察室の外で待っていますので、再診断してください！",
   "progTapViewHint": "詳細",
@@ -524,5 +524,5 @@
   "ob7Title": "ステップ 7：最初の患者を診察する",
   "ob7Desc": "上の患者の例文とヒントを読み、下の対応する症状カードをタップしてください。",
   "mapDraftFirstOk": "最初の陸地プレートを配置できます",
-  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">今後の開発予定</strong><ul style=\"margin:0; padding-left:16px;\"><li><strong>7つの専門文法病院</strong>：英訳問題、スペル並び替え、接続詞、語順整序、比較級・最上級、英文校正、総合チャレンジ病院を順次公開予定です。</li><li><strong>学習コンテンツ拡充</strong>：小中学生向けの重要文法テーマや実用例文をさらに追加します。</li><li><strong>街づくりの進化</strong>：新しい乗り物や動くランドマークを増やし、リスニングや学習分析も強化します。</li></ul>"
+  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">今後の開発予定</strong><div style=\"margin:0;\"><strong>7つの専門文法病院</strong>：英訳問題、スペル並び替え、接続詞、語順整序、比較級・最上級、英文校正、総合チャレンジ病院を順次公開予定です。</div>"
 }
