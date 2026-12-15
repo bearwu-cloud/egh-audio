@@ -1,5 +1,5 @@
 {
-  "version": 75,
+  "version": 76,
   "start": "Jugar",
   "broadcast": "Sala de Audio",
   "review": "Repaso",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "¡Logro Desbloqueado!",
   "achCelebrateNextBtn": "Ver Certificado →",
   "achCelebrateRewardFmt": "Bono +${reward}",
-  "aboutMetaHtml": "Versión: v1.0.81<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+  "aboutMetaHtml": "Versión: v1.0.82<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
   "emergSurgTitle": "¡Cirugía incorrecta! ¡El paciente está fuera del consultorio!",
   "diagWrongSurgMsg": "«{base} ({mean})» requiere otro tipo de cirugía; el paciente sigue esperando fuera del consultorio. ¡Vuelve a diagnosticar!",
   "progTapViewHint": "Ver",

@@ -1,5 +1,5 @@
 {
-  "version": 75,
+  "version": 76,
   "start": "Bắt đầu",
   "broadcast": "Phòng Nghe",
   "review": "Phòng Tái Khám",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Đạt Thành Tựu Mới!",
   "achCelebrateNextBtn": "Xem Chứng Nhận →",
   "achCelebrateRewardFmt": "Thưởng +${reward}",
-  "aboutMetaHtml": "Phiên bản: v1.0.81<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+  "aboutMetaHtml": "Phiên bản: v1.0.82<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
   "emergSurgTitle": "Nhầm loại phẫu thuật! Bệnh nhân đang ở ngoài phòng khám!",
   "diagWrongSurgMsg": "Từ \"{base} ({mean})\" thuộc loại phẫu thuật khác—bệnh nhân vẫn đang chờ ngoài phòng khám. Vui lòng chẩn đoán lại!",
   "progTapViewHint": "Xem",
