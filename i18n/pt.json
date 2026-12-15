@@ -1,5 +1,5 @@
 {
-  "version": 84,
+  "version": 85,
   "start": "Iniciar Jogo",
   "broadcast": "Sala de Áudio",
   "review": "Sala de Revisão",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Conquista Desbloqueada!",
   "achCelebrateNextBtn": "Ver Certificado →",
   "achCelebrateRewardFmt": "Bônus +${reward}",
-  "aboutMetaHtml": "Versão: v1.0.85<br>Armazenamento: Local + Sincronização na Nuvem (Google Apps Script)<br>Síntese de Voz: Voz neural pré-gravada em inglês e cantonês<br>Privacidade Infantil: Sem anúncios de terceiros, sem rastreamento entre apps",
+  "aboutMetaHtml": "Versão: v1.0.86<br>Armazenamento: Local + Sincronização na Nuvem (Google Apps Script)<br>Síntese de Voz: Voz neural pré-gravada em inglês e cantonês<br>Privacidade Infantil: Sem anúncios de terceiros, sem rastreamento entre apps",
   "emergSurgTitle": "Tipo de Cirurgia Errado! O paciente está fora da sala!",
   "diagWrongSurgMsg": "\"{base} ({mean})\" precisa de outro tipo de cirurgia — o paciente está esperando fora da sala clínica. Rediagnostique!",
   "progTapViewHint": "Ver",
