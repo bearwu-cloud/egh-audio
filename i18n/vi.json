@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 47,
+  "version": 48,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -1735,7 +1735,7 @@
     "mapPickTypeTitle": "Chọn loại muốn xây",
     "mapBackCatBtn": "← Danh mục",
     "mapBuildBldgSub": "{catTitle} · Cấp Lv.{lv} · $2,000 mỗi cái (chọn rồi nhấn vào ô trống để xây)",
-    "mapBuildHospSub": "Chọn bệnh viện rồi nhấn vào ô trống trên bản đồ để xây (dòng 1: tên; dòng 2: kích thước & giá)",
+    "mapBuildHospSub": "Chọn bệnh viện cấp thấp nhất (1x1) rồi nhấn ô trống để xây; các cấp cao hơn chỉ nhận được khi nâng cấp (dòng 1: tên; dòng 2: kích thước & giá)",
     "mapBuildCarSub": "Tổng {count} mẫu ô tô · Nhấn để mua và cho chạy trên đường ($2000 mỗi chiếc)",
     "mapBuildPlaneSub": "Tổng {count} mẫu máy bay · Nhấn để mua và bay tuần tra trên không ($3000 mỗi chiếc)",
     "mapSentUnit": "Đã cử",
@@ -2050,7 +2050,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 180 động từ tiếng Anh thông dụng và 1.800 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v1.0.53<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v1.0.54<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2469,8 +2469,8 @@
     "mapHospOptUpgradeOld": "1. Nâng cấp tòa nhà hiện tại",
     "mapHospPreCheckFmt": "Uy tín {pre}% / 10% · Chi phí ${cost}",
     "mapHospDoUpgradeOldBtn": "Nâng cấp hiện tại (${cost})",
-    "mapHospOptNewBuild": "2. Xây mới cùng loại (Chi phí cao hơn)",
-    "mapHospNewBuildDesc": "Giữ nguyên tòa nhà cũ và xây thêm mới. Bệnh viện cùng loại dùng chung từ vựng ở mọi cấp!",
+    "mapHospOptNewBuild": "2. Xây Mới Bệnh Viện Cấp Thấp Nhất",
+    "mapHospNewBuildDesc": "Giữ nguyên bệnh viện cũ và xây thêm bệnh viện cấp thấp nhất (1x1). Nâng cấp để đạt cấp cao hơn; bệnh viện cùng loại dùng chung từ vựng!",
     "mapHospDoNewBuildBtn": "Chọn chỗ xây \"{name}\"(${cost})",
     "mapToastTapMapNewHosp": "Chạm ô trống trên bản đồ để xây \"{name}\"!",
     "mapPlaceNewHospBanner": "Chạm ô trống để xây \"{name}\"(${cost} · dùng chung từ)",
@@ -2602,7 +2602,9 @@
     "mapDraftPanPickHint": "Di chuyển & thu phóng tự do để xem chỗ trống, rồi chạm nơi muốn đặt \"{size}\"",
     "mapDraftRepickBtn": "Chọn Lại Vị Trí",
     "mapToastLandOnlyDone": "Mảng mới {label} \"{theme}\" đã hoàn tất!",
-    "mapToastFirstLandNotOcean": "Mảnh đất mở rộng đầu tiên phải là đất liền, chưa thể chọn Mảng Đại Dương!"
+    "mapToastFirstLandNotOcean": "Mảnh đất mở rộng đầu tiên phải là đất liền, chưa thể chọn Mảng Đại Dương!",
+    "mapHospLowestTierBadge": "Cấp cơ bản",
+    "mapToastHospUpgradeOnly": "Chỉ có thể nhận bệnh viện cấp cao bằng cách nâng cấp bệnh viện hiện có; chỉ được mua trực tiếp cấp thấp nhất (1x1)!"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",

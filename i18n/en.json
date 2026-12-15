@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 47,
+  "version": 48,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -254,7 +254,7 @@
     "mapPickTypeTitle": "Choose Build Category",
     "mapBackCatBtn": "← Categories",
     "mapBuildBldgSub": "{catTitle} · Rank Lv.{lv} · $2,000 each (select, then tap empty land to build)",
-    "mapBuildHospSub": "Select a hospital, then tap empty land on the map to build (Line 1: Name; Line 2: Size & Cost)",
+    "mapBuildHospSub": "Select a lowest-tier (1x1) hospital and tap empty land to build; higher tiers are unlocked via upgrades (Line 1: Name; Line 2: Size & Cost)",
     "mapBuildCarSub": "{count} vehicles available · Tap to buy and dispatch onto roads ($2,000 each)",
     "mapBuildPlaneSub": "{count} aircraft available · Tap to buy and launch into the sky ($3,000 each)",
     "mapSentUnit": "Sent",
@@ -569,7 +569,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 180 essential English verbs and 1,800 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v1.0.53<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v1.0.54<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -988,8 +988,8 @@
     "mapHospOptUpgradeOld": "1. Upgrade Existing Building",
     "mapHospPreCheckFmt": "Prestige {pre}% / 10% · Cost ${cost}",
     "mapHospDoUpgradeOldBtn": "Upgrade Existing (${cost})",
-    "mapHospOptNewBuild": "2. Build New Series Hospital (Higher Cost)",
-    "mapHospNewBuildDesc": "Keep your existing building and build a new one. Same-type hospitals share words across all tiers!",
+    "mapHospOptNewBuild": "2. Build New Lowest-Tier Series Hospital",
+    "mapHospNewBuildDesc": "Keep your existing building and place a new lowest-tier (1x1) hospital. Upgrade existing hospitals to reach higher tiers; same-series words are shared!",
     "mapHospDoNewBuildBtn": "Place New \"{name}\"(${cost})",
     "mapToastTapMapNewHosp": "Tap an empty plot cell to build \"{name}\"!",
     "mapPlaceNewHospBanner": "Tap empty plot to build \"{name}\"(${cost} · shared words)",
@@ -1121,7 +1121,9 @@
     "mapDraftPanPickHint": "Pan & zoom freely to check space, then tap an open spot to place \"{size}\"",
     "mapDraftRepickBtn": "Re-pick Spot",
     "mapToastLandOnlyDone": "{label} \"{theme}\" plate is ready!",
-    "mapToastFirstLandNotOcean": "Your first expanded plate must be land; Ocean plates unlock afterward!"
+    "mapToastFirstLandNotOcean": "Your first expanded plate must be land; Ocean plates unlock afterward!",
+    "mapHospLowestTierBadge": "Starter tier",
+    "mapToastHospUpgradeOnly": "Higher-tier hospitals can only be obtained by upgrading existing ones; only lowest-tier (1x1) hospitals can be purchased!"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

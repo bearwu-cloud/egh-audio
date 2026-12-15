@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 47,
+  "version": 48,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -1735,7 +1735,7 @@
     "mapPickTypeTitle": "建設タイプを選択",
     "mapBackCatBtn": "← カテゴリ",
     "mapBuildBldgSub": "{catTitle} · ランク Lv.{lv} · 1件 $2,000（選択後、空き地をタップして建設）",
-    "mapBuildHospSub": "病院を選んでからマップの空き地をタップして建設（1行目：名前／2行目：サイズと金額）",
+    "mapBuildHospSub": "最低ランク（1×1）の病院を選んで空き地をタップして建設（上位ランクはアップグレードで獲得／1行目：名前、2行目：サイズと金額）",
     "mapBuildCarSub": "全 {count} 種類の車 · タップで購入して道路へ走らせます（1台 $2000）",
     "mapBuildPlaneSub": "全 {count} 種類の飛行機 · タップで購入して空へ飛ばします（1機 $3000）",
     "mapSentUnit": "配備済",
@@ -2050,7 +2050,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞180語と日常例文1,800文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v1.0.53<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v1.0.54<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2469,8 +2469,8 @@
     "mapHospOptUpgradeOld": "1. 既存建物をアップグレード",
     "mapHospPreCheckFmt": "病院名声 {pre}% / 10% · 費用 ${cost}",
     "mapHospDoUpgradeOldBtn": "既存建物を強化（${cost}）",
-    "mapHospOptNewBuild": "2. 同シリーズを新規建設（割高）",
-    "mapHospNewBuildDesc": "既存を残して空き地に建設。同じ種類ならランクが違っても単語を共有します！",
+    "mapHospOptNewBuild": "2. 同シリーズの最低ランク病院を新設",
+    "mapHospNewBuildDesc": "既存の病院を残し、空き地に最低ランク（1×1）の病院を新設します。上位ランクはアップグレードで獲得でき、同系列で単語を共有します！",
     "mapHospDoNewBuildBtn": "マップで「{name}」を建設（${cost}）",
     "mapToastTapMapNewHosp": "空きマスをタップして「{name}」を建設してください！",
     "mapPlaceNewHospBanner": "空きマスをタップして「{name}」を建設（${cost}・単語共有）",
@@ -2602,7 +2602,9 @@
     "mapDraftPanPickHint": "自由に地図を動かして場所を確認し、空き場所をタップして「{size}」を仮置き",
     "mapDraftRepickBtn": "場所を選び直す",
     "mapToastLandOnlyDone": "{label}「{theme}」プレートが完成しました！",
-    "mapToastFirstLandNotOcean": "最初に拡張する土地は陸地プレートである必要があります（海洋プレートは選択不可）！"
+    "mapToastFirstLandNotOcean": "最初に拡張する土地は陸地プレートである必要があります（海洋プレートは選択不可）！",
+    "mapHospLowestTierBadge": "購入可能（初期）",
+    "mapToastHospUpgradeOnly": "上位ランクの病院は既存病院のアップグレードでのみ獲得できます（購入は最低ランク 1×1 のみ）！"
   },
   "catalog": {
     "實習醫生": "研修医",

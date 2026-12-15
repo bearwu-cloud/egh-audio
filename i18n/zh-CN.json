@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 47,
+  "version": 48,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1986,7 +1986,7 @@
     "Soon, the garden plants will need warm morning sunlight.": "很快，花园里的植物就会需要温暖的晨光。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v1.0.53<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v1.0.54<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 180 个常用英语动词与 1,800 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -2103,7 +2103,7 @@
     "mapBldgSizeFmt": "占地尺寸：{w} × {h}",
     "mapBuildBldgSub": "{catTitle} · 职级 Lv.{lv} · 每座 $2,000（点选后再点空地建造）",
     "mapBuildCarSub": "共 {count} 款汽车 · 点击即可购买并派上道路行驶（每辆 $2000）",
-    "mapBuildHospSub": "点选医院后再点击地图空地即可建造（第一行：名称；第二行：尺寸与金额）",
+    "mapBuildHospSub": "点选最低级（1×1）医院后再点击地图空地即可建造，更高阶级须通过升级获得（第一行：名称；第二行：尺寸与金额）",
     "mapBuildPlaneSub": "共 {count} 款飞机 · 点击即可购买并于空中巡航（每架 $3000）",
     "mapCityBuildingDefault": "城市建筑",
     "mapCovDesc1": "每片土地最高目前已建设 {maxCov} 格（每片新土地共 90 格）。",
@@ -2789,8 +2789,8 @@
     "mapHospOptUpgradeOld": "1. 升级原有建筑",
     "mapHospPreCheckFmt": "医院声望 {pre}% / 10% · 费用 ${cost}",
     "mapHospDoUpgradeOldBtn": "升级原有建筑（${cost}）",
-    "mapHospOptNewBuild": "2. 新建同系列医院（费用较高）",
-    "mapHospNewBuildDesc": "保留原有医院并在空地新建，相同种类医院即使级数不同，单词依然完全共用！",
+    "mapHospOptNewBuild": "2. 新建同系列最低级医院",
+    "mapHospNewBuildDesc": "保留原有医院并在空地新建最低级（1×1）医院，更高阶级须通过升级获得；相同种类医院单词完全共用！",
     "mapHospDoNewBuildBtn": "前往地图新建「{name}」（${cost}）",
     "mapToastTapMapNewHosp": "请点击地图空地新建「{name}」！",
     "mapPlaceNewHospBanner": "请点击地图空地新建「{name}」（${cost}・共用同系列单词）",
@@ -2922,7 +2922,9 @@
     "mapDraftPanPickHint": "自由滑动／缩放地图查看空间，再轻点空位放置「{size}」新板块",
     "mapDraftRepickBtn": "重选位置",
     "mapToastLandOnlyDone": "{label}「{theme}」新板块已落成！",
-    "mapToastFirstLandNotOcean": "扩张第一块新土地必须为陆地板块，无法选择海洋板块！"
+    "mapToastFirstLandNotOcean": "扩张第一块新土地必须为陆地板块，无法选择海洋板块！",
+    "mapHospLowestTierBadge": "最低级可购",
+    "mapToastHospUpgradeOnly": "高阶医院只能通过升级现有医院获得，仅可直接购买最低级（1×1）医院！"
   },
   "catalog": {
     "迷你小溫泉 (1×1)": "迷你小温泉 (1×1)",

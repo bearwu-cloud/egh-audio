@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 47,
+  "version": 48,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -1735,7 +1735,7 @@
     "mapPickTypeTitle": "Pilih Jenis Binaan",
     "mapBackCatBtn": "← Kategori",
     "mapBuildBldgSub": "{catTitle} · Pangkat Lv.{lv} · $2,000 setiap satu (pilih kemudian ketik petak kosong untuk membina)",
-    "mapBuildHospSub": "Pilih hospital kemudian ketik petak kosong pada peta untuk membina (Baris 1: Nama; Baris 2: Saiz & harga)",
+    "mapBuildHospSub": "Pilih hospital peringkat terendah (1x1) dan ketik petak kosong untuk membina; peringkat tinggi diperoleh melalui naik taraf (Baris 1: Nama; Baris 2: Saiz & harga)",
     "mapBuildCarSub": "{count} jenis kereta · Ketik untuk beli dan hantar ke jalan raya ($2000 setiap satu)",
     "mapBuildPlaneSub": "{count} jenis pesawat · Ketik untuk beli dan terbang meronda di udara ($3000 setiap satu)",
     "mapSentUnit": "Dihantar",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.53<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.54<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2469,8 +2469,8 @@
     "mapHospOptUpgradeOld": "1. Naik Taraf Bangunan Sedia Ada",
     "mapHospPreCheckFmt": "Reputasi {pre}% / 10% · Kos ${cost}",
     "mapHospDoUpgradeOldBtn": "Naik Taraf Sedia Ada (${cost})",
-    "mapHospOptNewBuild": "2. Bina Hospital Baharu (Kos Lebih Tinggi)",
-    "mapHospNewBuildDesc": "Kekalkan bangunan lama & bina baharu. Hospital jenis sama berkongsi perkataan merentas semua peringkat!",
+    "mapHospOptNewBuild": "2. Bina Hospital Siri Peringkat Terendah",
+    "mapHospNewBuildDesc": "Kekalkan bangunan lama dan bina hospital peringkat terendah (1x1) yang baharu. Naik taraf hospital untuk peringkat lebih tinggi; kata siri sama dikongsi!",
     "mapHospDoNewBuildBtn": "Bina \"{name}\"di Peta (${cost})",
     "mapToastTapMapNewHosp": "Ketik tapak kosong di peta untuk bina \"{name}\"!",
     "mapPlaceNewHospBanner": "Ketik tapak kosong untuk bina \"{name}\"(${cost})",
@@ -2602,7 +2602,9 @@
     "mapDraftPanPickHint": "Gerak & zum peta secara bebas, kemudian ketik ruang kosong untuk letak \"{size}\"",
     "mapDraftRepickBtn": "Pilih Semula",
     "mapToastLandOnlyDone": "Plat baharu {label} \"{theme}\" siap dibina!",
-    "mapToastFirstLandNotOcean": "Tanah pertama yang diluaskan mestilah plat daratan; Plat Lautan dibuka selepas itu!"
+    "mapToastFirstLandNotOcean": "Tanah pertama yang diluaskan mestilah plat daratan; Plat Lautan dibuka selepas itu!",
+    "mapHospLowestTierBadge": "Peringkat awal",
+    "mapToastHospUpgradeOnly": "Hospital peringkat tinggi hanya diperoleh dengan menaik taraf hospital sedia ada; hanya peringkat terendah (1x1) boleh dibeli!"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

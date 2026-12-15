@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 47,
+  "version": 48,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -1735,7 +1735,7 @@
     "mapPickTypeTitle": "Elegir tipo de construcción",
     "mapBackCatBtn": "← Categorías",
     "mapBuildBldgSub": "{catTitle} · Rango Nv.{lv} · $2,000 cada uno (toca un elemento y luego un espacio vacío)",
-    "mapBuildHospSub": "Selecciona un hospital y toca un espacio vacío del mapa para construirlo (1.ª línea: nombre; 2.ª línea: tamaño y costo)",
+    "mapBuildHospSub": "Elige un hospital de nivel básico (1x1) y toca un espacio vacío para construir; los niveles superiores se obtienen al mejorar (1.ª línea: nombre; 2.ª línea: tamaño y costo)",
     "mapBuildCarSub": "{count} modelos de vehículos · Toca para comprar y enviar a circular por la calle ($2000 cada uno)",
     "mapBuildPlaneSub": "{count} modelos de aeronaves · Toca para comprar y enviar a patrullar por el aire ($3000 cada una)",
     "mapSentUnit": "Enviado",
@@ -2050,7 +2050,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 180 verbos esenciales en inglés y 1,800 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v1.0.53<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v1.0.54<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2468,8 +2468,8 @@
     "mapHospOptUpgradeOld": "1. Mejorar edificio actual",
     "mapHospPreCheckFmt": "Prestigio {pre}% / 10% · Costo ${cost}",
     "mapHospDoUpgradeOldBtn": "Mejorar actual (${cost})",
-    "mapHospOptNewBuild": "2. Construir nuevo de la serie (Mayor costo)",
-    "mapHospNewBuildDesc": "Conserva el actual y construye uno nuevo. ¡Hospitales del mismo tipo comparten palabras en todos los niveles!",
+    "mapHospOptNewBuild": "2. Construir Nuevo Hospital Básico de la Serie",
+    "mapHospNewBuildDesc": "Conserva tu edificio actual y construye uno básico (1x1). Mejora tus hospitales para obtener niveles altos; la misma serie comparte palabras.",
     "mapHospDoNewBuildBtn": "Ubicar nuevo \"{name}\"(${cost})",
     "mapToastTapMapNewHosp": "¡Toca una casilla libre para construir \"{name}\"!",
     "mapPlaceNewHospBanner": "Toca una casilla libre para construir \"{name}\"(${cost})",
@@ -2601,7 +2601,9 @@
     "mapDraftPanPickHint": "Mueve y haz zoom libremente para ver espacio, luego toca donde colocar «{size}»",
     "mapDraftRepickBtn": "Elegir Otro Sitio",
     "mapToastLandOnlyDone": "¡Nueva placa {label} \"{theme}\" lista!",
-    "mapToastFirstLandNotOcean": "La primera placa que expandas debe ser de tierra firme; las placas oceánicas se desbloquean después."
+    "mapToastFirstLandNotOcean": "La primera placa que expandas debe ser de tierra firme; las placas oceánicas se desbloquean después.",
+    "mapHospLowestTierBadge": "Nivel inicial",
+    "mapToastHospUpgradeOnly": "Los hospitales de nivel superior solo se obtienen mejorando uno existente; solo se pueden comprar hospitales de nivel básico (1x1)."
   },
   "catalog": {
     "實習醫生": "Médico interno",

@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 47,
+  "version": 48,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -1735,7 +1735,7 @@
     "mapPickTypeTitle": "건설 유형 선택",
     "mapBackCatBtn": "← 분류",
     "mapBuildBldgSub": "{catTitle} · 직급 Lv.{lv} · 개당 $2,000 (선택 후 빈 땅을 눌러 건설)",
-    "mapBuildHospSub": "병원을 선택한 뒤 지도의 빈 땅을 누르면 건설됩니다 (첫째 줄: 이름, 둘째 줄: 크기와 비용)",
+    "mapBuildHospSub": "최저 등급(1×1) 병원을 선택한 뒤 지도의 빈 땅을 누르면 건설되며, 상위 등급은 업그레이드로 획득합니다 (첫째 줄: 이름, 둘째 줄: 크기와 비용)",
     "mapBuildCarSub": "총 {count}종의 자동차 · 눌러서 구매하고 도로 위로 출동시키세요 (대당 $2000)",
     "mapBuildPlaneSub": "총 {count}종의 비행기 · 눌러서 구매하고 하늘을 순항시키세요 (대당 $3000)",
     "mapSentUnit": "배치됨",
@@ -2050,7 +2050,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 180개와 생활 예문 1,800문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v1.0.53<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v1.0.54<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/6",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2469,8 +2469,8 @@
     "mapHospOptUpgradeOld": "1. 기존 건물 업그레이드",
     "mapHospPreCheckFmt": "병원 명성 {pre}% / 10% · 비용 ${cost}",
     "mapHospDoUpgradeOldBtn": "기존 건물 업그레이드 (${cost})",
-    "mapHospOptNewBuild": "2. 같은 시리즈 신축 (비용 높음)",
-    "mapHospNewBuildDesc": "기존 병원을 유지하고 새로 짓습니다. 같은 종류의 병원은 등급이 달라도 단어를 공유합니다!",
+    "mapHospOptNewBuild": "2. 같은 시리즈 최저 등급 병원 신축",
+    "mapHospNewBuildDesc": "기존 병원을 유지하고 빈 땅에 최저 등급(1×1) 병원을 새로 짓습니다. 상위 등급은 업그레이드로 얻을 수 있으며 같은 시리즈끼리 단어를 공유합니다!",
     "mapHospDoNewBuildBtn": "지도에서 \"{name}\"신축 (${cost})",
     "mapToastTapMapNewHosp": "빈 땅을 탭하여 \"{name}\"을(를) 건설하세요!",
     "mapPlaceNewHospBanner": "빈 땅을 탭해 \"{name}\"신축 (${cost} · 단어 공유)",
@@ -2602,7 +2602,9 @@
     "mapDraftPanPickHint": "지도를 자유롭게 이동·확대해 공간을 확인한 뒤 빈 곳을 탭해 '{size}' 판을 놓으세요",
     "mapDraftRepickBtn": "위치 다시 고르기",
     "mapToastLandOnlyDone": "{label} '{theme}' 새 판이 완공되었습니다!",
-    "mapToastFirstLandNotOcean": "첫 번째 확장 땅은 반드시 육지 판이어야 하며 해양 판은 선택할 수 없습니다!"
+    "mapToastFirstLandNotOcean": "첫 번째 확장 땅은 반드시 육지 판이어야 하며 해양 판은 선택할 수 없습니다!",
+    "mapHospLowestTierBadge": "구매 가능 등급",
+    "mapToastHospUpgradeOnly": "상위 등급 병원은 기존 병원 업그레이드로만 획득할 수 있으며, 최저 등급(1×1) 병원만 직접 구매할 수 있습니다!"
   },
   "catalog": {
     "實習醫生": "인턴 의사",
