@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 48,
+  "version": 49,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1986,7 +1986,7 @@
     "Soon, the garden plants will need warm morning sunlight.": "很快，花园里的植物就会需要温暖的晨光。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v1.0.54<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v1.0.55<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 180 个常用英语动词与 1,800 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
@@ -2924,7 +2924,13 @@
     "mapToastLandOnlyDone": "{label}「{theme}」新板块已落成！",
     "mapToastFirstLandNotOcean": "扩张第一块新土地必须为陆地板块，无法选择海洋板块！",
     "mapHospLowestTierBadge": "最低级可购",
-    "mapToastHospUpgradeOnly": "高阶医院只能通过升级现有医院获得，仅可直接购买最低级（1×1）医院！"
+    "mapToastHospUpgradeOnly": "高阶医院只能通过升级现有医院获得，仅可直接购买最低级（1×1）医院！",
+    "mapLandLockedOceanOpen": "陆地板块须有陆地达 {minCov}/90 格（目前 {maxCov}/{minCov}）才可扩展；海洋板块不受此限，可立即建造！",
+    "mapOceanReadyTag": "可立即建造",
+    "mapLandNeed50Tag": "须超50%建筑",
+    "mapToastOceanNoBuild": "海洋板块上方无法建造陆地建筑或设施！",
+    "progPlotOceanExempt": "海洋板块无建筑（豁免计算比率）",
+    "progChartOceanExemptNote": "已豁免计算 {count} 块海洋板块（海洋无建筑）"
   },
   "catalog": {
     "迷你小溫泉 (1×1)": "迷你小温泉 (1×1)",
