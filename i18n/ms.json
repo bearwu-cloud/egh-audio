@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 62,
+  "version": 63,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.68<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.69<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2620,7 +2620,15 @@
     "mapBuildShipNeedWater": "Tiada lautan atau sungai lagi. Bina Plat Lautan atau sungai dahulu untuk membeli kapal!",
     "mapShipNeedWaterTag": "Perlu laut/sungai",
     "mapGoBuildOceanBtn": "Bina Lautan",
-    "mapGoBuildRiverBtn": "Bina Sungai"
+    "mapGoBuildRiverBtn": "Bina Sungai",
+    "clinicPrestigeModalTitle": "{name} · Kegunaan Prestij",
+    "clinicPrestigeCurFmt": "Prestij Hospital Semasa: {pres}%",
+    "clinicPrestigeNextTargetFmt": "Naik taraf seterusnya: {req}%",
+    "clinicPrestigeMaxTierTag": "Tahap Maksimum Lv.10",
+    "clinicPrestigeRole1": "1. Naik Taraf Hospital: Kumpulkan prestij hospital hingga sasaran peringkat (10% hingga 50%; peringkat ini perlukan {req}%) serta {cost} untuk membesarkan hospital.",
+    "clinicPrestigeRole2": "2. Prestij Doktor: Prestij yang diperoleh turut dikira dalam jumlah Prestij Doktor bagi pencapaian kehormat.",
+    "clinicPrestigeEarnTip": "Cara kumpul: Sembuhkan pesakit di hospital ini untuk meraih prestij; sebut nama pesakit di kaunter bayaran untuk bonus 1.5x.",
+    "okBtn": "Faham"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 62,
+  "version": 63,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2050,7 +2050,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 180 verbos esenciales en inglés y 1,800 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v1.0.68<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v1.0.69<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2619,7 +2619,15 @@
     "mapBuildShipNeedWater": "Aún no hay océano ni río en el mapa. Construye primero una Placa Oceánica o un río para comprar barcos.",
     "mapShipNeedWaterTag": "Requiere mar/río",
     "mapGoBuildOceanBtn": "Crear océano",
-    "mapGoBuildRiverBtn": "Crear río"
+    "mapGoBuildRiverBtn": "Crear río",
+    "clinicPrestigeModalTitle": "{name} · Para qué sirve el Prestigio",
+    "clinicPrestigeCurFmt": "Prestigio del Hospital: {pres}%",
+    "clinicPrestigeNextTargetFmt": "Siguiente mejora: {req}%",
+    "clinicPrestigeMaxTierTag": "Nivel máximo Nv.10",
+    "clinicPrestigeRole1": "1. Mejorar el Hospital: Reúne el prestigio requerido (del 10% al 50% según nivel; este nivel pide {req}%) y {cost} para ampliar el hospital.",
+    "clinicPrestigeRole2": "2. Subir tu Prestigio de Doctor: El prestigio ganado también suma al prestigio total del doctor para logros y metas.",
+    "clinicPrestigeEarnTip": "Cómo ganarlo: Cura pacientes en este hospital; si lees en voz alta el nombre del paciente al cobrar, obtienes 1.5x de prestigio.",
+    "okBtn": "Entendido"
   },
   "catalog": {
     "實習醫生": "Médico interno",

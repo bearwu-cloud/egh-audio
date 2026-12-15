@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 62,
+  "version": 63,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2050,7 +2050,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 180 động từ tiếng Anh thông dụng và 1.800 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v1.0.68<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v1.0.69<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2620,7 +2620,15 @@
     "mapBuildShipNeedWater": "Chưa có biển hoặc sông trên bản đồ. Hãy xây Mảng Biển hoặc sông trước khi mua tàu!",
     "mapShipNeedWaterTag": "Cần biển/sông",
     "mapGoBuildOceanBtn": "Xây Biển",
-    "mapGoBuildRiverBtn": "Tạo Sông"
+    "mapGoBuildRiverBtn": "Tạo Sông",
+    "clinicPrestigeModalTitle": "{name} · Tác dụng Danh tiếng",
+    "clinicPrestigeCurFmt": "Danh tiếng Bệnh viện: {pres}%",
+    "clinicPrestigeNextTargetFmt": "Nâng cấp tiếp theo: {req}%",
+    "clinicPrestigeMaxTierTag": "Đã đạt cấp tối đa Lv.10",
+    "clinicPrestigeRole1": "1. Mở khóa Nâng cấp Bệnh viện: Tích lũy danh tiếng đạt mốc (10% đến 50% theo cấp; cấp này cần {req}%) cùng {cost} để mở rộng bệnh viện.",
+    "clinicPrestigeRole2": "2. Tăng Danh tiếng Bác sĩ: Danh tiếng tích được cũng cộng vào tổng Danh tiếng Bác sĩ cho thành tựu danh dự.",
+    "clinicPrestigeEarnTip": "Cách tích lũy: Chữa khỏi bệnh nhân tại đây để nhận danh tiếng; đọc đúng tên bệnh nhân khi thu tiền được thưởng x1.5.",
+    "okBtn": "Đã hiểu"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",

@@ -1,6 +1,6 @@
 {
   "lang": "ko",
-  "version": 62,
+  "version": 63,
   "verbs": {
     "put": "놓다・두다",
     "shut": "닫다",
@@ -2050,7 +2050,7 @@
     "delLi4": "기기 저장소 및 연동된 클라우드 시트의 동기화 데이터",
     "aboutP1": "English Grammar Hospital은 병원 진료, 수술 변형, 약국 조제를 통해 학생들이 영어 동사의 과거형과 미래형을 익히도록 돕는 인터랙티브 학습 게임입니다.",
     "aboutP2": "자주 쓰이는 영어 동사 180개와 생활 예문 1,800문장을 수록했으며, 2.5D 도시 병원 경영과 음성 읽기 연습을 결합했습니다.",
-    "aboutMetaHtml": "버전: v1.0.68<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+    "aboutMetaHtml": "버전: v1.0.69<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
     "obStepFmt": "초보자 안내 {step}/6",
     "achCatAll": "전체",
     "achCatClinic": "진료",
@@ -2620,7 +2620,15 @@
     "mapBuildShipNeedWater": "지도에 바다나 강이 없어 선박을 구매할 수 없습니다. 먼저 바다 판이나 강을 만들어 주세요!",
     "mapShipNeedWaterTag": "바다/강 필요",
     "mapGoBuildOceanBtn": "바다 판",
-    "mapGoBuildRiverBtn": "강 만들기"
+    "mapGoBuildRiverBtn": "강 만들기",
+    "clinicPrestigeModalTitle": "{name} · 명성의 역할",
+    "clinicPrestigeCurFmt": "현재 병원 명성: {pres}%",
+    "clinicPrestigeNextTargetFmt": "다음 승급 목표: {req}%",
+    "clinicPrestigeMaxTierTag": "최고 등급 Lv.10 달성",
+    "clinicPrestigeRole1": "1. 병원 업그레이드 잠금 해제: 병원 명성을 목표치(단계별 10%~50%, 현재 {req}%)까지 쌓고 {cost}를 준비하면 병원을 증축할 수 있습니다.",
+    "clinicPrestigeRole2": "2. 의사 총명성 누적: 이 병원에서 얻은 명성은 의사 명성에도 합산되어 명예 업적 달성에 반영됩니다.",
+    "clinicPrestigeEarnTip": "획득 방법: 병원에서 환자를 완치하면 명성이 오르며, 수납 시 환자 이름을 소리 내어 읽으면 1.5배 보너스를 받습니다.",
+    "okBtn": "확인"
   },
   "catalog": {
     "實習醫生": "인턴 의사",

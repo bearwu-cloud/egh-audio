@@ -1,6 +1,6 @@
 {
   "lang": "ja",
-  "version": 62,
+  "version": 63,
   "verbs": {
     "put": "置く",
     "shut": "閉める",
@@ -2050,7 +2050,7 @@
     "delLi4": "ローカル保存データおよび連携済みスプレッドシートの同期データ",
     "aboutP1": "English Grammar Hospital は、病院での診察や手術、薬局でのお薬処方を通して、英語の動詞の過去形と未来形を楽しく身につけられるインタラクティブ学習ゲームです。",
     "aboutP2": "よく使われる英語動詞180語と日常例文1,800文を収録し、2.5Dの病院シティ経営と音声発音練習を組み合わせました。",
-    "aboutMetaHtml": "バージョン：v1.0.68<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
+    "aboutMetaHtml": "バージョン：v1.0.69<br>保存方式：ローカル + Google Apps Script クラウド同期<br>音声合成：事前収録ニューラル英語・広東語音声<br>児童プライバシー保護：サードパーティ広告なし・アプリ間トラッキングなし",
     "obStepFmt": "ガイド {step}/6",
     "achCatAll": "すべて",
     "achCatClinic": "診察",
@@ -2620,7 +2620,15 @@
     "mapBuildShipNeedWater": "マップに海や川がないため船を購入できません。先に海プレートまたは川を作成してください！",
     "mapShipNeedWaterTag": "海・川が必要",
     "mapGoBuildOceanBtn": "海プレート",
-    "mapGoBuildRiverBtn": "川を作る"
+    "mapGoBuildRiverBtn": "川を作る",
+    "clinicPrestigeModalTitle": "{name} · 名声の効果",
+    "clinicPrestigeCurFmt": "現在の病院名声：{pres}%",
+    "clinicPrestigeNextTargetFmt": "次のアップグレード：{req}%",
+    "clinicPrestigeMaxTierTag": "最高ランク Lv.10 達成",
+    "clinicPrestigeRole1": "1. 病院のアップグレード：病院の名声を目標値（10%〜50%、この段階は {req}%）まで貯めて {cost} を用意すると、病院を拡張できます。",
+    "clinicPrestigeRole2": "2. 医師の総合名声：各病院で得た名声は医師名声にも加算され、名誉実績の達成に使われます。",
+    "clinicPrestigeEarnTip": "獲得方法：この病院で患者を治療すると名声が上がり、会計時に音読すると 1.5 倍ボーナスがもらえます。",
+    "okBtn": "OK"
   },
   "catalog": {
     "實習醫生": "研修医",
