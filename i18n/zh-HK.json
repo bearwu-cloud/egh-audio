@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "開始遊戲",
   "broadcast": "播放室",
   "review": "覆診室",
@@ -977,5 +977,10 @@
   "ob7Title": "第 7 步：為第一位病人看診",
   "ob7Desc": "閱讀上方病人的例句與提示，點擊下方對應的症狀類別進行診症。",
   "mapDraftFirstOk": "可放置第一塊陸地板塊",
-  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">未來發展藍圖</strong><div style=\"margin:0;\"><strong>7 大專科文法醫院</strong>：陸續開放精神病院（中翻英干擾辨析）、毒理化驗室（字母重組拼寫）、神經接枝中心（連接詞填空）、骨科醫院（句子重組）、內科病院（比較級與最高級）、微創醫院（文章校對 Proofreading）及急症室（綜合文法挑戰）。</div>"
+  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">未來發展藍圖</strong><div style=\"margin:0;\"><strong>7 大專科文法醫院</strong>：陸續開放精神病院（中翻英干擾辨析）、毒理化驗室（字母重組拼寫）、神經接枝中心（連接詞填空）、骨科醫院（句子重組）、內科病院（比較級與最高級）、微創醫院（文章校對 Proofreading）及急症室（綜合文法挑戰）。</div>",
+  "bldgCelebrateTag": "新建築解鎖！",
+  "bldgCelebrateMultiFmt": "解鎖了 {count} 座新建築！",
+  "bldgCelebrateLvFmt": "醫生職級 Lv.{lv}",
+  "bldgCelebrateGoBtn": "前往建造 →",
+  "bldgCelebrateOkBtn": "太棒了！"
 }

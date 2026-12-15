@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "Iniciar Jogo",
   "broadcast": "Sala de Áudio",
   "review": "Sala de Revisão",
@@ -2656,5 +2656,10 @@
     "明年冬天": "Próximo inverno",
     "將來": "No futuro",
     "稍後": "Mais tarde"
-  }
+  },
+  "bldgCelebrateTag": "Edifício Desbloqueado!",
+  "bldgCelebrateMultiFmt": "{count} Novos Edifícios Desbloqueados!",
+  "bldgCelebrateLvFmt": "Médico Nv.{lv}",
+  "bldgCelebrateGoBtn": "Construir →",
+  "bldgCelebrateOkBtn": "Incrível!"
 }

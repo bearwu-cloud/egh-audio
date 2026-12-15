@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "Bắt đầu",
   "broadcast": "Phòng Nghe",
   "review": "Phòng Tái Khám",
@@ -2655,5 +2655,10 @@
     "明年冬天": "Mùa đông năm sau",
     "將來": "Trong tương lai",
     "稍後": "Lát nữa"
-  }
+  },
+  "bldgCelebrateTag": "Mở Khóa Công Trình Mới!",
+  "bldgCelebrateMultiFmt": "Đã mở khóa {count} công trình mới!",
+  "bldgCelebrateLvFmt": "Bác sĩ Lv.{lv}",
+  "bldgCelebrateGoBtn": "Xây Ngay →",
+  "bldgCelebrateOkBtn": "Tuyệt vời!"
 }

@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "ゲーム開始",
   "broadcast": "リスニング室",
   "review": "再診室",
@@ -2655,5 +2655,10 @@
     "明年冬天": "来年の冬",
     "將來": "将来",
     "稍後": "あとで"
-  }
+  },
+  "bldgCelebrateTag": "新しい建物を解放！",
+  "bldgCelebrateMultiFmt": "新しい建物 {count} 棟を解放！",
+  "bldgCelebrateLvFmt": "ドクター Lv.{lv}",
+  "bldgCelebrateGoBtn": "建てに行く →",
+  "bldgCelebrateOkBtn": "やったね！"
 }

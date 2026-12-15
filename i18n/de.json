@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "Spiel starten",
   "broadcast": "Audio-Raum",
   "review": "Übungsraum",
@@ -2656,5 +2656,10 @@
     "明年冬天": "Nächsten Winter",
     "將來": "In Zukunft",
     "稍後": "Später"
-  }
+  },
+  "bldgCelebrateTag": "Gebäude freigeschaltet!",
+  "bldgCelebrateMultiFmt": "{count} neue Gebäude freigeschaltet!",
+  "bldgCelebrateLvFmt": "Arzt Lv.{lv}",
+  "bldgCelebrateGoBtn": "Jetzt bauen →",
+  "bldgCelebrateOkBtn": "Super!"
 }

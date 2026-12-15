@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "Start Game",
   "broadcast": "Audio Room",
   "review": "Review Room",
@@ -525,5 +525,10 @@
   "ob7Title": "Step 7: Treat Your First Patient",
   "ob7Desc": "Read the patient's sentence and cue above, then tap the matching symptom card below.",
   "mapDraftFirstOk": "Ready to place your first land plate",
-  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">Future Roadmap</strong><div style=\"margin:0;\"><strong>7 Specialty Grammar Hospitals</strong>: Planned clinics for translation with distractors, letter unscrambling, conjunctions, sentence reordering, comparatives &amp; superlatives, proofreading, and mixed emergency challenges.</div>"
+  "aboutFutureHtml": "<strong style=\"display:block; margin-bottom:4px; font-size:12.5px; color:#0f766e;\">Future Roadmap</strong><div style=\"margin:0;\"><strong>7 Specialty Grammar Hospitals</strong>: Planned clinics for translation with distractors, letter unscrambling, conjunctions, sentence reordering, comparatives &amp; superlatives, proofreading, and mixed emergency challenges.</div>",
+  "bldgCelebrateTag": "Building Unlocked!",
+  "bldgCelebrateMultiFmt": "{count} New Buildings Unlocked!",
+  "bldgCelebrateLvFmt": "Doctor Lv.{lv}",
+  "bldgCelebrateGoBtn": "Build Now →",
+  "bldgCelebrateOkBtn": "Awesome!"
 }

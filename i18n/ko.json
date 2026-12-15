@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "게임 시작",
   "broadcast": "듣기실",
   "review": "재진실",
@@ -2655,5 +2655,10 @@
     "明年冬天": "내년 겨울",
     "將來": "미래에",
     "稍後": "나중에"
-  }
+  },
+  "bldgCelebrateTag": "새 건물 잠금 해제!",
+  "bldgCelebrateMultiFmt": "새 건물 {count}채 잠금 해제!",
+  "bldgCelebrateLvFmt": "의사 Lv.{lv}",
+  "bldgCelebrateGoBtn": "지으러 가기 →",
+  "bldgCelebrateOkBtn": "멋져요!"
 }

@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "开始游戏",
   "broadcast": "播放室",
   "review": "复诊室",
@@ -2656,5 +2656,10 @@
     "明年冬天": "明年冬天",
     "將來": "将来",
     "稍後": "稍后"
-  }
+  },
+  "bldgCelebrateTag": "新建筑解锁！",
+  "bldgCelebrateMultiFmt": "解锁了 {count} 座新建筑！",
+  "bldgCelebrateLvFmt": "医生职级 Lv.{lv}",
+  "bldgCelebrateGoBtn": "前往建造 →",
+  "bldgCelebrateOkBtn": "太棒了！"
 }

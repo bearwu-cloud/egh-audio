@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "start": "Jugar",
   "broadcast": "Sala de Audio",
   "review": "Repaso",
@@ -2654,5 +2654,10 @@
     "明年冬天": "El próximo invierno",
     "將來": "En el futuro",
     "稍後": "Más tarde"
-  }
+  },
+  "bldgCelebrateTag": "¡Edificio Desbloqueado!",
+  "bldgCelebrateMultiFmt": "¡{count} Nuevos Edificios Desbloqueados!",
+  "bldgCelebrateLvFmt": "Doctor Nv.{lv}",
+  "bldgCelebrateGoBtn": "Construir →",
+  "bldgCelebrateOkBtn": "¡Genial!"
 }
