@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "version": 46,
+  "version": 47,
   "verbs": {
     "put": "to place something",
     "shut": "to close",
@@ -569,7 +569,7 @@
     "delLi4": "Local storage and synced Google Sheet data",
     "aboutP1": "English Grammar Hospital is an interactive learning game that helps students master English past and future verb tenses through clinic diagnosis, verb surgery, and pharmacy care.",
     "aboutP2": "Features 180 essential English verbs and 1,800 everyday example sentences, combining 2.5D city hospital building with voice pronunciation practice.",
-    "aboutMetaHtml": "Version: v1.0.52<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+    "aboutMetaHtml": "Version: v1.0.53<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
     "obStepFmt": "Tutorial {step}/6",
     "achCatAll": "All",
     "achCatClinic": "Clinic",
@@ -715,7 +715,7 @@
     "ob5Desc": "Select verbs for this hospital (or tap Auto-Pick 30), then tap Confirm to start clinic.",
     "ob6Title": "Step 6: Diagnose Patient",
     "ob6Desc": "Listen to the cue and choose: Healthy (no change), Mild (will/-ed), Minor Surgery, or Major Surgery!",
-    "obDoneDesc": "You have learned how to expand land, place a hospital, build your Doctor's Home, pick verbs, and diagnose patients!",
+    "obDoneDesc": "You have learned how to expand plates, build your Doctor's Home, pick English verbs, and diagnose patients!",
     "mapFreeLbl": "Free",
     "mapBuiltTag": "Built",
     "mapToastHospPlacedPickHome": "Hospital built! Now tap an empty tile to build your free Doctor's Home!",
@@ -838,11 +838,11 @@
     "delConfirm": "Delete Permanently",
     "obSkip": "Skip Tour",
     "ob1Title": "Step 1: Choose Land Theme",
-    "ob1Desc": "Pick any land style from the Build menu below (e.g. Meadow, Sakura, or Beach).",
+    "ob1Desc": "Pick a land theme from the Build menu below (such as Meadow, Sakura, or Beach; Ocean is unlocked from your second expansion onward).",
     "ob2Title": "Step 2: Choose Land Size",
     "ob2Desc": "Select a plot ratio (such as 9×10 or 6×15). Every new plot has 90 tiles.",
-    "ob3aTitle": "Step 3: Place Land & Connect Road",
-    "ob3aDesc": "Drag the new plot so its road overlaps an existing road, then tap Confirm.",
+    "ob3aTitle": "Step 3: Pick a Spot & Place Plate",
+    "ob3aDesc": "Pan and zoom to inspect space, tap an open spot to drop the plate, drag to align roads or land, then tap Confirm Position & Place Plate.",
     "ob3bTitle": "Step 3: Place Hospital",
     "ob3bDesc": "Tap any tile on your new plot to place your hospital!",
     "obDoneBadge": "Tour Complete",
@@ -1120,7 +1120,8 @@
     "mapToastPickLandSpot": "Pan or zoom to inspect space first, then tap empty space to place the plate",
     "mapDraftPanPickHint": "Pan & zoom freely to check space, then tap an open spot to place \"{size}\"",
     "mapDraftRepickBtn": "Re-pick Spot",
-    "mapToastLandOnlyDone": "{label} \"{theme}\" plate is ready!"
+    "mapToastLandOnlyDone": "{label} \"{theme}\" plate is ready!",
+    "mapToastFirstLandNotOcean": "Your first expanded plate must be land; Ocean plates unlock afterward!"
   },
   "catalog": {
     "實習醫生": "Intern Doctor",

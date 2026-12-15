@@ -1,6 +1,6 @@
 {
   "lang": "ms",
-  "version": 46,
+  "version": 47,
   "verbs": {
     "put": "meletakkan",
     "shut": "menutup",
@@ -2050,7 +2050,7 @@
     "delLi4": "Simpanan setempat dan data segerak helaian awan yang dipautkan",
     "aboutP1": "English Grammar Hospital ialah permainan pembelajaran interaktif yang membantu pelajar menguasai kata kerja bahasa Inggeris kala lampau dan kala hadapan melalui rawatan hospital, pembedahan dan pendispensan ubat di farmasi.",
     "aboutP2": "Memuatkan 180 kata kerja Inggeris lazim dan 1,800 ayat contoh harian, digabungkan dengan pengurusan hospital bandar 2.5D dan latihan sebutan suara.",
-    "aboutMetaHtml": "Versi: v1.0.52<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+    "aboutMetaHtml": "Versi: v1.0.53<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
     "obStepFmt": "Panduan Permulaan {step}/6",
     "achCatAll": "Semua",
     "achCatClinic": "Klinik",
@@ -2196,7 +2196,7 @@
     "ob5Desc": "Pilih kata kerja untuk hospital ini dan tekan sahkan untuk mula merawat.",
     "ob6Title": "Langkah 6: Diagnosis Pesakit",
     "ob6Desc": "Dengar ayat dan pilih diagnosis yang betul: Sihat, Ringan, Pembedahan Kecil atau Besar!",
-    "obDoneDesc": "Anda telah menguasai cara meluaskan tanah, membina hospital dan Rumah Doktor, memilih perkataan dan merawat pesakit!",
+    "obDoneDesc": "Anda telah menguasai cara meluaskan plat, membina Rumah Doktor, memilih perkataan dan merawat pesakit!",
     "mapFreeLbl": "Percuma",
     "mapBuiltTag": "Dibina",
     "mapToastHospPlacedPickHome": "Hospital siap dibina! Ketik petak kosong untuk bina Rumah Doktor secara percuma!",
@@ -2319,11 +2319,11 @@
     "delConfirm": "Padam Kekal",
     "obSkip": "Langkau",
     "ob1Title": "Langkah 1: Pilih Jenis Tanah",
-    "ob1Desc": "Pilih gaya tanah kegemaran anda dari menu Bina di bawah.",
+    "ob1Desc": "Pilih tema plat darat daripada menu Bina di bawah (seperti Padang, Sakura atau Pantai; Plat Lautan tidak boleh dipilih untuk tanah pertama).",
     "ob2Title": "Langkah 2: Pilih Saiz Tanah",
     "ob2Desc": "Pilih nisbah tanah 90 petak (seperti 9×10 atau 6×15).",
-    "ob3aTitle": "Langkah 3: Sambung Jalan & Sahkan",
-    "ob3aDesc": "Seret tanah baharu supaya bertindih dengan jalan sedia ada, kemudian sahkan.",
+    "ob3aTitle": "Langkah 3: Pilih Ruang & Letak Plat",
+    "ob3aDesc": "Gerak dan zum peta untuk lihat ruang, ketik kawasan kosong untuk letak plat baharu, seret untuk selaras dan ketik Sahkan Kedudukan & Letak Plat.",
     "ob3bTitle": "Langkah 3: Pilih Lokasi Hospital",
     "ob3bDesc": "Ketik mana-mana petak pada tanah baharu untuk membina hospital!",
     "obDoneBadge": "Panduan Tamat",
@@ -2601,7 +2601,8 @@
     "mapToastPickLandSpot": "Gerak atau zum peta untuk lihat ruang dahulu, kemudian ketik tempat kosong untuk letak plat",
     "mapDraftPanPickHint": "Gerak & zum peta secara bebas, kemudian ketik ruang kosong untuk letak \"{size}\"",
     "mapDraftRepickBtn": "Pilih Semula",
-    "mapToastLandOnlyDone": "Plat baharu {label} \"{theme}\" siap dibina!"
+    "mapToastLandOnlyDone": "Plat baharu {label} \"{theme}\" siap dibina!",
+    "mapToastFirstLandNotOcean": "Tanah pertama yang diluaskan mestilah plat daratan; Plat Lautan dibuka selepas itu!"
   },
   "catalog": {
     "實習醫生": "Doktor Pelatih",

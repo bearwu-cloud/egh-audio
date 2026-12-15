@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "version": 46,
+  "version": 47,
   "verbs": {
     "put": "đặt / để",
     "shut": "đóng lại",
@@ -2050,7 +2050,7 @@
     "delLi4": "Dữ liệu lưu trên máy và dữ liệu đồng bộ với trang tính đám mây đã liên kết",
     "aboutP1": "English Grammar Hospital là trò chơi học tập tương tác giúp học sinh nắm vững thì quá khứ và thì tương lai của động từ tiếng Anh thông qua khám bệnh, phẫu thuật chỉnh sửa và phát thuốc tại nhà thuốc.",
     "aboutP2": "Bao gồm 180 động từ tiếng Anh thông dụng và 1.800 câu ví dụ đời sống, kết hợp quản lý thành phố bệnh viện 2.5D cùng luyện phát âm giọng nói.",
-    "aboutMetaHtml": "Phiên bản: v1.0.52<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
+    "aboutMetaHtml": "Phiên bản: v1.0.53<br>Chế độ lưu: Cục bộ + Đồng bộ đám mây Google Apps Script<br>Tổng hợp giọng nói: Giọng neural tiếng Anh & Quảng Đông thu sẵn<br>Bảo vệ quyền riêng tư trẻ em: Không quảng cáo bên thứ ba, không theo dõi chéo ứng dụng",
     "obStepFmt": "Hướng dẫn tân thủ {step}/6",
     "achCatAll": "Tất cả",
     "achCatClinic": "Khám",
@@ -2196,7 +2196,7 @@
     "ob5Desc": "Chọn các động từ cho bệnh viện này và xác nhận để bắt đầu khám.",
     "ob6Title": "Bước 6: Khám cho Bệnh nhân",
     "ob6Desc": "Nghe câu gợi ý và chọn chẩn đoán đúng: Khỏe mạnh, Bệnh nhẹ, Tiểu phẫu hay Đại phẫu!",
-    "obDoneDesc": "Bạn đã biết cách mở rộng đất, đặt bệnh viện, xây Nhà Bác Sĩ, chọn từ vựng và khám bệnh!",
+    "obDoneDesc": "Bạn đã biết cách mở rộng mảng đất, xây Nhà Bác Sĩ, chọn từ vựng và khám bệnh!",
     "mapFreeLbl": "Miễn phí",
     "mapBuiltTag": "Đã xây",
     "mapToastHospPlacedPickHome": "Bệnh viện đã xong! Hãy chạm ô trống để xây Nhà Bác Sĩ miễn phí!",
@@ -2319,11 +2319,11 @@
     "delConfirm": "Xóa Vĩnh viễn",
     "obSkip": "Bỏ qua",
     "ob1Title": "Bước 1: Chọn Loại Đất",
-    "ob1Desc": "Chọn một kiểu đất bạn thích trong mục Xây dựng bên dưới.",
+    "ob1Desc": "Chọn một loại mảng đất liền từ menu Xây dựng bên dưới (ví dụ Đồng cỏ, Anh đào, Bãi biển; lần mở rộng đầu tiên không được chọn Mảng Đại Dương).",
     "ob2Title": "Bước 2: Chọn Kích thước Đất",
     "ob2Desc": "Chọn tỉ lệ lô đất 90 ô (ví dụ 9×10 hoặc 6×15).",
-    "ob3aTitle": "Bước 3: Đặt Đất & Nối Đường",
-    "ob3aDesc": "Kéo lô đất mới chồng lên đường hiện có rồi nhấn Xác nhận.",
+    "ob3aTitle": "Bước 3: Chọn Chỗ & Đặt Mảng",
+    "ob3aDesc": "Di chuyển và thu phóng bản đồ để xem chỗ trống, chạm khoảng trống để thả mảng mới, kéo căn chỉnh rồi nhấn Xác Nhận Vị Trí & Đặt Mảng.",
     "ob3bTitle": "Bước 3: Chọn Vị trí Bệnh viện",
     "ob3bDesc": "Chạm vào một ô trên mảnh đất mới để đặt bệnh viện!",
     "obDoneBadge": "Hoàn thành",
@@ -2601,7 +2601,8 @@
     "mapToastPickLandSpot": "Di chuyển hoặc thu phóng để xem không gian trước, rồi chạm khoảng trống để đặt mảng",
     "mapDraftPanPickHint": "Di chuyển & thu phóng tự do để xem chỗ trống, rồi chạm nơi muốn đặt \"{size}\"",
     "mapDraftRepickBtn": "Chọn Lại Vị Trí",
-    "mapToastLandOnlyDone": "Mảng mới {label} \"{theme}\" đã hoàn tất!"
+    "mapToastLandOnlyDone": "Mảng mới {label} \"{theme}\" đã hoàn tất!",
+    "mapToastFirstLandNotOcean": "Mảnh đất mở rộng đầu tiên phải là đất liền, chưa thể chọn Mảng Đại Dương!"
   },
   "catalog": {
     "實習醫生": "Bác sĩ thực tập",

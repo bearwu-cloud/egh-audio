@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 46,
+  "version": 47,
   "verbs": {
     "put": "poner / colocar",
     "shut": "cerrar",
@@ -2050,7 +2050,7 @@
     "delLi4": "Almacenamiento local y datos sincronizados con la hoja de cálculo en la nube vinculada",
     "aboutP1": "English Grammar Hospital es un juego educativo interactivo que ayuda a los estudiantes a dominar el pasado y el futuro de los verbos en inglés mediante consultas médicas, cirugías de transformación y preparación de recetas en farmacia.",
     "aboutP2": "Incluye 180 verbos esenciales en inglés y 1,800 oraciones cotidianas, combinando la gestión de hospitales en una ciudad 2.5D con práctica de lectura en voz alta.",
-    "aboutMetaHtml": "Versión: v1.0.52<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+    "aboutMetaHtml": "Versión: v1.0.53<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
     "obStepFmt": "Guía inicial {step}/6",
     "achCatAll": "Todos",
     "achCatClinic": "Clínica",
@@ -2196,7 +2196,7 @@
     "ob5Desc": "Selecciona verbos para este hospital y confirma para comenzar.",
     "ob6Title": "Paso 6: Diagnostica al Paciente",
     "ob6Desc": "Escucha la frase y elige: Sano, Leve, Cirugía Menor o Cirugía Mayor.",
-    "obDoneDesc": "Ya sabes expandir terrenos, ubicar hospitales, construir tu Casa del Doctor, elegir verbos y diagnosticar pacientes.",
+    "obDoneDesc": "Ya sabes expandir placas, construir tu Casa del Doctor, elegir verbos y diagnosticar pacientes.",
     "mapFreeLbl": "Gratis",
     "mapBuiltTag": "Construida",
     "mapToastHospPlacedPickHome": "¡Hospital construido! Toca una casilla vacía para construir la Casa del Doctor gratis.",
@@ -2319,11 +2319,11 @@
     "delConfirm": "Eliminar Todo",
     "obSkip": "Saltar guía",
     "ob1Title": "Paso 1: Elige Tipo de Terreno",
-    "ob1Desc": "Elige un estilo de terreno en el menú Construir de abajo.",
+    "ob1Desc": "Elige un tema de terreno en el menú Construir de abajo (Pradera, Cerezo o Playa; la primera expansión no puede ser Oceánica).",
     "ob2Title": "Paso 2: Elige Tamaño de Terreno",
     "ob2Desc": "Selecciona una proporción de 90 casillas (ej. 9×10 o 6×15).",
-    "ob3aTitle": "Paso 3: Conecta Carretera y Confirma",
-    "ob3aDesc": "Mueve el terreno para conectar con una carretera existente y confirma.",
+    "ob3aTitle": "Paso 3: Elige Lugar y Coloca la Placa",
+    "ob3aDesc": "Mueve y haz zoom para ver el espacio, toca un hueco libre para colocar la placa, ajústala y pulsa Confirmar Posición y Colocar Placa.",
     "ob3bTitle": "Paso 3: Coloca el Hospital",
     "ob3bDesc": "¡Toca una casilla del terreno nuevo para ubicar tu hospital!",
     "obDoneBadge": "Guía Completa",
@@ -2600,7 +2600,8 @@
     "mapToastPickLandSpot": "Mueve o haz zoom para ver el espacio primero y luego toca un hueco para colocar la placa",
     "mapDraftPanPickHint": "Mueve y haz zoom libremente para ver espacio, luego toca donde colocar «{size}»",
     "mapDraftRepickBtn": "Elegir Otro Sitio",
-    "mapToastLandOnlyDone": "¡Nueva placa {label} \"{theme}\" lista!"
+    "mapToastLandOnlyDone": "¡Nueva placa {label} \"{theme}\" lista!",
+    "mapToastFirstLandNotOcean": "La primera placa que expandas debe ser de tierra firme; las placas oceánicas se desbloquean después."
   },
   "catalog": {
     "實習醫生": "Médico interno",
