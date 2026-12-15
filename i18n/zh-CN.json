@@ -1,6 +1,6 @@
 {
   "lang": "zh-CN",
-  "version": 51,
+  "version": 52,
   "verbs": {
     "ask": "发问",
     "be": "是(单数过去)",
@@ -1986,7 +1986,7 @@
     "Soon, the garden plants will need warm morning sunlight.": "很快，花园里的植物就会需要温暖的晨光。"
   },
   "ui": {
-    "aboutMetaHtml": "版本：v1.0.57<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+    "aboutMetaHtml": "版本：v1.0.58<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
     "aboutP1": "English Grammar Hospital 是一款透过医院看诊、手术改造与药房配药，帮助学生掌握英文动词过去式与将来式的互动学习游戏。",
     "aboutP2": "收录 180 个常用英语动词与 1,800 句生活例句，结合 2.5D 城市医院经营与语音朗读练习。",
     "accEyeShortBlue": "蓝眼睛",
