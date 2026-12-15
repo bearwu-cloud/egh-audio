@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "開始遊戲",
   "broadcast": "播放室",
   "review": "覆診室",
@@ -26,7 +26,7 @@
   "rateNormal": "標準 0.9×",
   "rateFast": "稍快 1.15×",
   "langTitle": "語言",
-  "langSub": "選擇學習英文時使用的對照與介面語言（共 8 種）",
+  "langSub": "選擇學習英文時使用的對照與介面語言（共 12 種）",
   "privacyTitle": "隱私權與帳戶資料",
   "privacySub": "外部連結與帳戶刪除均受家長鎖保護，符合兒童隱私安全規範",
   "btnPrivacy": "隱私權政策",

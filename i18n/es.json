@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "Jugar",
   "broadcast": "Sala de Audio",
   "review": "Repaso",
@@ -26,7 +26,7 @@
   "rateNormal": "Normal 0.9×",
   "rateFast": "Rápido 1.15×",
   "langTitle": "Idioma",
-  "langSub": "Elige el idioma de la interfaz y traducción (8 idiomas)",
+  "langSub": "Elige el idioma de la interfaz y traducción (12 idiomas)",
   "privacyTitle": "Privacidad y Cuenta",
   "privacySub": "Enlaces externos y eliminación protegidos por Control Parental",
   "btnPrivacy": "Privacidad",

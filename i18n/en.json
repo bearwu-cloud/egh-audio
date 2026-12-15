@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "Start Game",
   "broadcast": "Audio Room",
   "review": "Review Room",
@@ -26,7 +26,7 @@
   "rateNormal": "Normal 0.9×",
   "rateFast": "Fast 1.15×",
   "langTitle": "Language",
-  "langSub": "Choose interface & reference language (8 languages; English mode keeps sentences in English only)",
+  "langSub": "Choose interface & reference language (12 languages; English mode keeps sentences in English only)",
   "privacyTitle": "Privacy & Account Data",
   "privacySub": "External links & account deletion are protected by a Parental Gate",
   "btnPrivacy": "Privacy Policy",

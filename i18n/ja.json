@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "ゲーム開始",
   "broadcast": "リスニング室",
   "review": "再診室",
@@ -26,7 +26,7 @@
   "rateNormal": "標準 0.9×",
   "rateFast": "速め 1.15×",
   "langTitle": "言語",
-  "langSub": "学習に使う表示言語を選択（全8言語）",
+  "langSub": "学習に使う表示言語を選択（全12言語）",
   "privacyTitle": "プライバシーとアカウント",
   "privacySub": "外部リンクとアカウント削除は保護者ロックで保護されています",
   "btnPrivacy": "プライバシー",

@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "게임 시작",
   "broadcast": "듣기실",
   "review": "재진실",
@@ -26,7 +26,7 @@
   "rateNormal": "보통 0.9×",
   "rateFast": "빠르게 1.15×",
   "langTitle": "언어",
-  "langSub": "학습에 사용할 인터페이스 및 보조 언어 선택 (총 8개)",
+  "langSub": "학습에 사용할 인터페이스 및 보조 언어 선택 (총 12개)",
   "privacyTitle": "개인정보 및 계정 데이터",
   "privacySub": "외부 링크와 계정 삭제는 보호자 잠금으로 보호됩니다",
   "btnPrivacy": "개인정보 처리방침",

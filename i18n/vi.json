@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "Bắt đầu",
   "broadcast": "Phòng Nghe",
   "review": "Phòng Tái Khám",
@@ -26,7 +26,7 @@
   "rateNormal": "Chuẩn 0.9×",
   "rateFast": "Nhanh 1.15×",
   "langTitle": "Ngôn ngữ",
-  "langSub": "Chọn ngôn ngữ giao diện và dịch nghĩa (8 ngôn ngữ)",
+  "langSub": "Chọn ngôn ngữ giao diện và dịch nghĩa (12 ngôn ngữ)",
   "privacyTitle": "Quyền riêng tư & Dữ liệu",
   "privacySub": "Liên kết ngoài và xóa tài khoản được bảo vệ bởi Khóa Phụ huynh",
   "btnPrivacy": "Quyền riêng tư",

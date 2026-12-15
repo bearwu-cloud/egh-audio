@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "开始游戏",
   "broadcast": "播放室",
   "review": "复诊室",
@@ -26,7 +26,7 @@
   "rateNormal": "标准 0.9×",
   "rateFast": "稍快 1.15×",
   "langTitle": "语言",
-  "langSub": "选择学习英文时使用的对照与界面语言（共 8 种）",
+  "langSub": "选择学习英文时使用的对照与界面语言（共 12 种）",
   "privacyTitle": "隐私政策与账户数据",
   "privacySub": "外部链接与删除账户均受家长锁保护，符合儿童隐私安全规范",
   "btnPrivacy": "隐私政策",

@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "start": "Mula Main",
   "broadcast": "Bilik Audio",
   "review": "Bilik Semakan",
@@ -26,7 +26,7 @@
   "rateNormal": "Biasa 0.9×",
   "rateFast": "Pantas 1.15×",
   "langTitle": "Bahasa",
-  "langSub": "Pilih bahasa antaramuka & terjemahan (8 bahasa)",
+  "langSub": "Pilih bahasa antaramuka & terjemahan (12 bahasa)",
   "privacyTitle": "Privasi & Data Akaun",
   "privacySub": "Pautan luar & pemadaman akaun dilindungi Kunci Ibu Bapa",
   "btnPrivacy": "Dasar Privasi",
