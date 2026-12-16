@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "start": "Spiel starten",
   "broadcast": "Audio-Raum",
   "review": "Übungsraum",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Erfolg freigeschaltet!",
   "achCelebrateNextBtn": "Urkunde ansehen →",
   "achCelebrateRewardFmt": "Bonus +${reward}",
-  "aboutMetaHtml": "Version: v1.0.87<br>Speicher: Lokal + Google Apps Script Cloud-Sync<br>Sprachausgabe: Voraufgenommene neuronale Englisch- & Kantonesisch-Stimmen<br>Kinderschutz: Keine Werbung Dritter, kein App-übergreifendes Tracking",
+  "aboutMetaHtml": "Version: v1.0.88<br>Speicher: Lokal + Google Apps Script Cloud-Sync<br>Sprachausgabe: Voraufgenommene neuronale Englisch- & Kantonesisch-Stimmen<br>Kinderschutz: Keine Werbung Dritter, kein App-übergreifendes Tracking",
   "emergSurgTitle": "Falscher OP-Typ! Patient wartet vor dem Behandlungszimmer!",
   "diagWrongSurgMsg": "„{base} ({mean})“ braucht einen anderen OP-Typ – der Patient wartet direkt vor dem Raum. Bitte neu diagnostizieren!",
   "progTapViewHint": "Ansehen",

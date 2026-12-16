@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "start": "Jouer",
   "broadcast": "Salle audio",
   "review": "Révision",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Succès débloqué !",
   "achCelebrateNextBtn": "Voir le diplôme →",
   "achCelebrateRewardFmt": "Prime +${reward}",
-  "aboutMetaHtml": "Version : v1.0.87<br>Sauvegarde : Locale + Synchronisation Cloud Google Apps Script<br>Synthèse vocale : Voix neuronales préenregistrées en anglais et cantonais<br>Protection des enfants : Aucune pub tierce, aucun suivi inter-applications",
+  "aboutMetaHtml": "Version : v1.0.88<br>Sauvegarde : Locale + Synchronisation Cloud Google Apps Script<br>Synthèse vocale : Voix neuronales préenregistrées en anglais et cantonais<br>Protection des enfants : Aucune pub tierce, aucun suivi inter-applications",
   "emergSurgTitle": "Mauvais type de chirurgie ! Le patient est devant la salle !",
   "diagWrongSurgMsg": "« {base} ({mean}) » nécessite un autre type de chirurgie — le patient attend juste devant la salle. Veuillez rédiagnostiquer !",
   "progTapViewHint": "Voir",

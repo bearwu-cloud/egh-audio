@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "start": "Inizia",
   "broadcast": "Sala Audio",
   "review": "Sala Ripasso",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Traguardo Sbloccato!",
   "achCelebrateNextBtn": "Vedi Attestato →",
   "achCelebrateRewardFmt": "Bonus +${reward}",
-  "aboutMetaHtml": "Versione: v1.0.87<br>Archiviazione: Locale + Google Apps Script Cloud Sync<br>Sintesi vocale: Voci neurali preregistrate in inglese e cantonese<br>Privacy dei minori: Nessuna pubblicità di terze parti, nessun tracciamento tra app",
+  "aboutMetaHtml": "Versione: v1.0.88<br>Archiviazione: Locale + Google Apps Script Cloud Sync<br>Sintesi vocale: Voci neurali preregistrate in inglese e cantonese<br>Privacy dei minori: Nessuna pubblicità di terze parti, nessun tracciamento tra app",
   "emergSurgTitle": "Tipo di Chirurgia Errato! Il paziente è fuori dalla sala!",
   "diagWrongSurgMsg": "\"{base} ({mean})\" richiede un altro tipo di intervento: il paziente aspetta fuori dalla sala visite. Ridiagnostica!",
   "progTapViewHint": "Vedi",

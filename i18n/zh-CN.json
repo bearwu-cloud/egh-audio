@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "start": "开始游戏",
   "broadcast": "播放室",
   "review": "复诊室",
@@ -237,7 +237,7 @@
   "bldgCelebrateLvFmt": "医生职级 Lv.{lv}",
   "bldgCelebrateGoBtn": "前往建造 →",
   "bldgCelebrateOkBtn": "太棒了！",
-  "aboutMetaHtml": "版本：v1.0.87<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
+  "aboutMetaHtml": "版本：v1.0.88<br>储存模式：本机 + Google Apps Script 云端同步<br>语音合成：预录神经网络英语与粤语语音<br>儿童隐私保护：无第三方广告、无跨 App 追踪",
   "emergSurgTitle": "诊断有误！病人在诊疗室外！",
   "diagWrongSurgMsg": "刚才的「{base}（{mean}）」并不是你诊断的手术类别，病人仍在诊疗室外等候，请重新安排诊断！",
   "progTapViewHint": "点击查看",

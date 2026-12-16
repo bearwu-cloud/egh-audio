@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "start": "開始遊戲",
   "broadcast": "播放室",
   "review": "覆診室",
@@ -561,7 +561,7 @@
   "delLi4": "本機儲存與已綁定雲端試算表之同步資料",
   "aboutP1": "English Grammar Hospital 是一款透過醫院看診、手術改造與藥房配藥，幫助學生掌握英文動詞過去式與將來式的互動學習遊戲。",
   "aboutP2": "收錄 180 個常用英語動詞與 1,800 句生活例句，結合 2.5D 城市醫院經營與語音朗讀練習。",
-  "aboutMetaHtml": "版本：v1.0.87<br>儲存模式：本機 + Google Apps Script 雲端同步<br>語音合成：預錄神經網路英語與粵語語音<br>兒童隱私保護：無第三方廣告、無跨 App 追蹤",
+  "aboutMetaHtml": "版本：v1.0.88<br>儲存模式：本機 + Google Apps Script 雲端同步<br>語音合成：預錄神經網路英語與粵語語音<br>兒童隱私保護：無第三方廣告、無跨 App 追蹤",
   "obStepFmt": "新手引導 {step}/7",
   "toolBuildTrailName": "建造小路",
   "toolEraseTrailName": "消除小路",
