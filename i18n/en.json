@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "Start Game",
   "broadcast": "Audio Room",
   "review": "Review Room",
@@ -237,7 +237,7 @@
   "bldgCelebrateLvFmt": "Doctor Lv.{lv}",
   "bldgCelebrateGoBtn": "Build Now →",
   "bldgCelebrateOkBtn": "Awesome!",
-  "aboutMetaHtml": "Version: v1.0.86<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
+  "aboutMetaHtml": "Version: v1.0.87<br>Storage: Local + Google Apps Script Cloud Sync<br>Voice Synthesis: Pre-recorded neural English & Cantonese speech<br>Child Privacy: No third-party ads, no cross-app tracking",
   "emergSurgTitle": "Wrong Surgery Type! Patient is outside the clinic room!",
   "diagWrongSurgMsg": "\"{base} ({mean})\" needs a different surgery type—the patient is waiting right outside the clinic room. Please re-diagnose!",
   "progTapViewHint": "View",
@@ -538,5 +538,11 @@
   "repDailyEmpty": "No daily duty records yet",
   "repTodayTag": "Today",
   "repDailySubFmt": "1st-try {ok} · Errors {acc}",
-  "repDetailTitle": "Recent Consultations (Last 80)"
+  "repDetailTitle": "Recent Consultations (Last 80)",
+  "encyConfirmTitle": "Open Verb Guide?",
+  "encyConfirmMsgHalf": "Checking the Verb Guide during a consultation will halve this patient's fee (50% reduction). Open anyway?",
+  "encyConfirmMsg20": "With Smart Glasses equipped, checking the Verb Guide will only reduce this patient's fee by 20%. Open anyway?",
+  "encyClinicWarn20": "Verb Guide consulted this case — fee will be reduced by 20% at checkout.",
+  "encyConfirmYes": "Open Guide",
+  "encyConfirmNo": "Cancel"
 }

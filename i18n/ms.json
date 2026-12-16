@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "Mula Main",
   "broadcast": "Bilik Audio",
   "review": "Bilik Semakan",
@@ -237,7 +237,7 @@
   "bldgCelebrateLvFmt": "Doktor Lv.{lv}",
   "bldgCelebrateGoBtn": "Bina Sekarang →",
   "bldgCelebrateOkBtn": "Hebat!",
-  "aboutMetaHtml": "Versi: v1.0.86<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
+  "aboutMetaHtml": "Versi: v1.0.87<br>Mod Simpanan: Setempat + Segerak Awan Google Apps Script<br>Sintesis Suara: Suara neural Inggeris & Kantonis prarakam<br>Perlindungan Privasi Kanak-kanak: Tiada iklan pihak ketiga, tiada penjejakan rentas aplikasi",
   "emergSurgTitle": "Jenis Pembedahan Salah! Pesakit di luar bilik konsultasi!",
   "diagWrongSurgMsg": "\"{base} ({mean})\" memerlukan jenis pembedahan yang berbeza—pesakit masih menunggu di luar bilik konsultasi. Sila diagnosis semula!",
   "progTapViewHint": "Lihat",
@@ -537,5 +537,11 @@
   "repDailyEmpty": "Belum ada statistik harian",
   "repTodayTag": "Hari Ini",
   "repDailySubFmt": "Sembuh 1x: {ok} · Ralat: {acc}",
-  "repDetailTitle": "Butiran Konsultasi (80 Terkini)"
+  "repDetailTitle": "Butiran Konsultasi (80 Terkini)",
+  "encyConfirmTitle": "Buka Panduan Perubatan?",
+  "encyConfirmMsgHalf": "Menyemak Panduan semasa rawatan akan mengurangkan yuran pesakit ini sebanyak separuh (50%). Teruskan buka?",
+  "encyConfirmMsg20": "Dengan Cermin Mata Pintar, menyemak Panduan hanya mengurangkan yuran sebanyak 20%. Teruskan buka?",
+  "encyClinicWarn20": "Panduan dirujuk dalam kes ini — yuran dikurangkan 20% semasa bayaran.",
+  "encyConfirmYes": "Buka Panduan",
+  "encyConfirmNo": "Batal"
 }

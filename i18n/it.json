@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "Inizia",
   "broadcast": "Sala Audio",
   "review": "Sala Ripasso",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Traguardo Sbloccato!",
   "achCelebrateNextBtn": "Vedi Attestato →",
   "achCelebrateRewardFmt": "Bonus +${reward}",
-  "aboutMetaHtml": "Versione: v1.0.86<br>Archiviazione: Locale + Google Apps Script Cloud Sync<br>Sintesi vocale: Voci neurali preregistrate in inglese e cantonese<br>Privacy dei minori: Nessuna pubblicità di terze parti, nessun tracciamento tra app",
+  "aboutMetaHtml": "Versione: v1.0.87<br>Archiviazione: Locale + Google Apps Script Cloud Sync<br>Sintesi vocale: Voci neurali preregistrate in inglese e cantonese<br>Privacy dei minori: Nessuna pubblicità di terze parti, nessun tracciamento tra app",
   "emergSurgTitle": "Tipo di Chirurgia Errato! Il paziente è fuori dalla sala!",
   "diagWrongSurgMsg": "\"{base} ({mean})\" richiede un altro tipo di intervento: il paziente aspetta fuori dalla sala visite. Ridiagnostica!",
   "progTapViewHint": "Vedi",
@@ -538,5 +538,11 @@
   "repDailyEmpty": "Nessuna statistica giornaliera",
   "repTodayTag": "Oggi",
   "repDailySubFmt": "1° tentativo {ok} · Errori {acc}",
-  "repDetailTitle": "Visite Recenti (Ultime 80)"
+  "repDetailTitle": "Visite Recenti (Ultime 80)",
+  "encyConfirmTitle": "Aprire la Guida Verbi?",
+  "encyConfirmMsgHalf": "Consultare la Guida durante una visita dimezzerà (50%) la tariffa di questo paziente. Aprire comunque?",
+  "encyConfirmMsg20": "Con gli Occhiali Smart equipaggiati, consultare la Guida riduce la tariffa solo del 20%. Aprire comunque?",
+  "encyClinicWarn20": "Guida consultata in questo caso: tariffa ridotta del 20% alla cassa.",
+  "encyConfirmYes": "Apri Guida",
+  "encyConfirmNo": "Annulla"
 }

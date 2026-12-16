@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "게임 시작",
   "broadcast": "듣기실",
   "review": "재진실",
@@ -237,7 +237,7 @@
   "bldgCelebrateLvFmt": "의사 Lv.{lv}",
   "bldgCelebrateGoBtn": "지으러 가기 →",
   "bldgCelebrateOkBtn": "멋져요!",
-  "aboutMetaHtml": "버전: v1.0.86<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
+  "aboutMetaHtml": "버전: v1.0.87<br>저장 방식: 기기 저장 + Google Apps Script 클라우드 동기화<br>음성 합성: 사전 녹음된 신경망 영어 및 광둥어 음성<br>아동 개인정보 보호: 타사 광고 없음, 앱 간 추적 없음",
   "emergSurgTitle": "진단 오류! 환자가 진료실 밖에 있습니다!",
   "diagWrongSurgMsg": "방금 「{base}({mean})」 환자는 다른 수술 유형이 필요합니다. 진료실 밖에서 대기 중이니 다시 진단해 주세요!",
   "progTapViewHint": "자세히",
@@ -537,5 +537,11 @@
   "repDailyEmpty": "일일 진료 기록이 아직 없습니다",
   "repTodayTag": "오늘",
   "repDailySubFmt": "1차 완치 {ok} · 오류 {acc}",
-  "repDetailTitle": "진료 내역 (최근 80건)"
+  "repDetailTitle": "진료 내역 (최근 80건)",
+  "encyConfirmTitle": "의학 도감을 여시겠습니까?",
+  "encyConfirmMsgHalf": "진료 중에 의학 도감을 확인하면 이번 환자 진료비가 절반으로 줄어듭니다. 여시겠습니까?",
+  "encyConfirmMsg20": "스마트 안경 착용 중이므로 도감 확인 시 진료비가 20%만 차감됩니다. 여시겠습니까?",
+  "encyClinicWarn20": "이번 진료에서 도감을 확인하여 정산 시 진료비가 20% 차감됩니다.",
+  "encyConfirmYes": "도감 열기",
+  "encyConfirmNo": "취소"
 }

@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "Jouer",
   "broadcast": "Salle audio",
   "review": "Révision",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Succès débloqué !",
   "achCelebrateNextBtn": "Voir le diplôme →",
   "achCelebrateRewardFmt": "Prime +${reward}",
-  "aboutMetaHtml": "Version : v1.0.86<br>Sauvegarde : Locale + Synchronisation Cloud Google Apps Script<br>Synthèse vocale : Voix neuronales préenregistrées en anglais et cantonais<br>Protection des enfants : Aucune pub tierce, aucun suivi inter-applications",
+  "aboutMetaHtml": "Version : v1.0.87<br>Sauvegarde : Locale + Synchronisation Cloud Google Apps Script<br>Synthèse vocale : Voix neuronales préenregistrées en anglais et cantonais<br>Protection des enfants : Aucune pub tierce, aucun suivi inter-applications",
   "emergSurgTitle": "Mauvais type de chirurgie ! Le patient est devant la salle !",
   "diagWrongSurgMsg": "« {base} ({mean}) » nécessite un autre type de chirurgie — le patient attend juste devant la salle. Veuillez rédiagnostiquer !",
   "progTapViewHint": "Voir",
@@ -538,5 +538,11 @@
   "repDailyEmpty": "Aucune statistique quotidienne",
   "repTodayTag": "Aujourd'hui",
   "repDailySubFmt": "1er coup {ok} · Erreurs {acc}",
-  "repDetailTitle": "Consultations Récentes (80 Dernières)"
+  "repDetailTitle": "Consultations Récentes (80 Dernières)",
+  "encyConfirmTitle": "Ouvrir le Guide Médical ?",
+  "encyConfirmMsgHalf": "Consulter le Guide pendant une consultation réduira de moitié (50%) les honoraires de ce patient. Ouvrir quand même ?",
+  "encyConfirmMsg20": "Avec les Lunettes Intelligentes, consulter le Guide ne réduit les honoraires que de 20%. Ouvrir quand même ?",
+  "encyClinicWarn20": "Guide consulté : honoraires réduits de 20% à la caisse.",
+  "encyConfirmYes": "Ouvrir",
+  "encyConfirmNo": "Annuler"
 }

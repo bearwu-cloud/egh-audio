@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "Jugar",
   "broadcast": "Sala de Audio",
   "review": "Repaso",
@@ -237,7 +237,7 @@
   "bldgCelebrateLvFmt": "Doctor Nv.{lv}",
   "bldgCelebrateGoBtn": "Construir →",
   "bldgCelebrateOkBtn": "¡Genial!",
-  "aboutMetaHtml": "Versión: v1.0.86<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
+  "aboutMetaHtml": "Versión: v1.0.87<br>Almacenamiento: Local + sincronización en la nube con Google Apps Script<br>Síntesis de voz: Locución neuronal pregrabada en inglés y cantonés<br>Privacidad infantil: Sin anuncios de terceros ni rastreo entre aplicaciones",
   "emergSurgTitle": "¡Cirugía incorrecta! ¡El paciente está fuera del consultorio!",
   "diagWrongSurgMsg": "«{base} ({mean})» requiere otro tipo de cirugía; el paciente sigue esperando fuera del consultorio. ¡Vuelve a diagnosticar!",
   "progTapViewHint": "Ver",
@@ -536,5 +536,11 @@
   "repDailyEmpty": "Aún no hay estadísticas diarias",
   "repTodayTag": "Hoy",
   "repDailySubFmt": "1er intento {ok} · Errores {acc}",
-  "repDetailTitle": "Consultas Recientes (Últimas 80)"
+  "repDetailTitle": "Consultas Recientes (Últimas 80)",
+  "encyConfirmTitle": "¿Abrir la Guía de Verbos?",
+  "encyConfirmMsgHalf": "Consultar la Guía durante una consulta reducirá a la mitad (50%) los honorarios de este paciente. ¿Abrir de todos modos?",
+  "encyConfirmMsg20": "Con Gafas Inteligentes equipadas, consultar la Guía solo reduce el pago un 20%. ¿Abrir de todos modos?",
+  "encyClinicWarn20": "Guía consultada en este caso: el cobro se reducirá un 20% al finalizar.",
+  "encyConfirmYes": "Abrir Guía",
+  "encyConfirmNo": "Cancelar"
 }

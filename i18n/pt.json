@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "Iniciar Jogo",
   "broadcast": "Sala de Áudio",
   "review": "Sala de Revisão",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Conquista Desbloqueada!",
   "achCelebrateNextBtn": "Ver Certificado →",
   "achCelebrateRewardFmt": "Bônus +${reward}",
-  "aboutMetaHtml": "Versão: v1.0.86<br>Armazenamento: Local + Sincronização na Nuvem (Google Apps Script)<br>Síntese de Voz: Voz neural pré-gravada em inglês e cantonês<br>Privacidade Infantil: Sem anúncios de terceiros, sem rastreamento entre apps",
+  "aboutMetaHtml": "Versão: v1.0.87<br>Armazenamento: Local + Sincronização na Nuvem (Google Apps Script)<br>Síntese de Voz: Voz neural pré-gravada em inglês e cantonês<br>Privacidade Infantil: Sem anúncios de terceiros, sem rastreamento entre apps",
   "emergSurgTitle": "Tipo de Cirurgia Errado! O paciente está fora da sala!",
   "diagWrongSurgMsg": "\"{base} ({mean})\" precisa de outro tipo de cirurgia — o paciente está esperando fora da sala clínica. Rediagnostique!",
   "progTapViewHint": "Ver",
@@ -538,5 +538,11 @@
   "repDailyEmpty": "Ainda sem estatísticas diárias",
   "repTodayTag": "Hoje",
   "repDailySubFmt": "1ª tentativa {ok} · Erros {acc}",
-  "repDetailTitle": "Consultas Recentes (Últimas 80)"
+  "repDetailTitle": "Consultas Recentes (Últimas 80)",
+  "encyConfirmTitle": "Abrir o Guia Médico?",
+  "encyConfirmMsgHalf": "Consultar o Guia durante a consulta reduzirá pela metade (50%) os honorários deste paciente. Abrir mesmo assim?",
+  "encyConfirmMsg20": "Com Óculos Inteligentes equipados, consultar o Guia reduz os honorários apenas em 20%. Abrir mesmo assim?",
+  "encyClinicWarn20": "Guia consultado neste caso — honorários reduzidos em 20% no caixa.",
+  "encyConfirmYes": "Abrir Guia",
+  "encyConfirmNo": "Cancelar"
 }

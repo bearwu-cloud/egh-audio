@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "start": "Spiel starten",
   "broadcast": "Audio-Raum",
   "review": "Übungsraum",
@@ -232,7 +232,7 @@
   "achCelebrateTag": "Erfolg freigeschaltet!",
   "achCelebrateNextBtn": "Urkunde ansehen →",
   "achCelebrateRewardFmt": "Bonus +${reward}",
-  "aboutMetaHtml": "Version: v1.0.86<br>Speicher: Lokal + Google Apps Script Cloud-Sync<br>Sprachausgabe: Voraufgenommene neuronale Englisch- & Kantonesisch-Stimmen<br>Kinderschutz: Keine Werbung Dritter, kein App-übergreifendes Tracking",
+  "aboutMetaHtml": "Version: v1.0.87<br>Speicher: Lokal + Google Apps Script Cloud-Sync<br>Sprachausgabe: Voraufgenommene neuronale Englisch- & Kantonesisch-Stimmen<br>Kinderschutz: Keine Werbung Dritter, kein App-übergreifendes Tracking",
   "emergSurgTitle": "Falscher OP-Typ! Patient wartet vor dem Behandlungszimmer!",
   "diagWrongSurgMsg": "„{base} ({mean})“ braucht einen anderen OP-Typ – der Patient wartet direkt vor dem Raum. Bitte neu diagnostizieren!",
   "progTapViewHint": "Ansehen",
@@ -538,5 +538,11 @@
   "repDailyEmpty": "Noch keine Tagesstatistik",
   "repTodayTag": "Heute",
   "repDailySubFmt": "1. Versuch {ok} · Fehler {acc}",
-  "repDetailTitle": "Letzte Behandlungen (Max. 80)"
+  "repDetailTitle": "Letzte Behandlungen (Max. 80)",
+  "encyConfirmTitle": "Verben-Lexikon öffnen?",
+  "encyConfirmMsgHalf": "Das Nachschlagen während der Behandlung halbiert das Honorar für diesen Patienten (50%). Trotzdem öffnen?",
+  "encyConfirmMsg20": "Mit Smart-Brille verringert das Nachschlagen das Honorar nur um 20%. Trotzdem öffnen?",
+  "encyClinicWarn20": "Lexikon in diesem Fall genutzt – Honorar wird an der Kasse um 20% reduziert.",
+  "encyConfirmYes": "Öffnen",
+  "encyConfirmNo": "Abbrechen"
 }
