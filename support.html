@@ -38,10 +38,88 @@
     </div>
 
     <div class="card">
-      <h2>隱私權與意見反映（Privacy &amp; Contact）</h2>
-      <p>查閱完整資料保護說明，請前往 <a href="./privacy.html">隱私權政策（Privacy Policy）</a>。</p>
-      <p>如遇到問題或希望提交教學建議，請透過 GitHub 專案支援頁聯絡開發團隊：<a href="https://github.com/bearwu-cloud/egh-audio/issues" target="_blank" rel="noopener noreferrer">提交問題回報 / Submit Support Issue</a>。</p>
+      <h2>聯絡我們（支援表單 Contact Support）</h2>
+      <p style="margin-top:0;">請由家長或老師填寫您的回覆電郵、主題與內容，系統將直接安全傳送至開發團隊（僅用於回覆您的支援查詢）。</p>
+      <form id="webContactForm" onsubmit="return submitWebContactForm(event)">
+        <div style="margin-bottom:10px;">
+          <label for="wcEmail" style="display:block;font-size:13px;font-weight:700;color:#334155;margin-bottom:4px;">您的電郵（Reply Email）</label>
+          <input id="wcEmail" type="email" required maxlength="160" placeholder="name@example.com" style="width:100%;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;" />
+        </div>
+        <div style="margin-bottom:10px;">
+          <label for="wcSubject" style="display:block;font-size:13px;font-weight:700;color:#334155;margin-bottom:4px;">內容主題（Subject）</label>
+          <input id="wcSubject" type="text" required maxlength="120" placeholder="例如：帳號查詢、功能建議、問題回報" style="width:100%;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;" />
+        </div>
+        <div style="margin-bottom:10px;">
+          <label for="wcMessage" style="display:block;font-size:13px;font-weight:700;color:#334155;margin-bottom:4px;">內容（Message）</label>
+          <textarea id="wcMessage" required maxlength="3000" rows="4" placeholder="請描述您的問題或建議..." style="width:100%;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;font-family:inherit;resize:vertical;"></textarea>
+        </div>
+        <input id="wcHp" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;width:1px;height:1px;" aria-hidden="true" />
+        <div id="wcStatus" style="font-size:13px;font-weight:700;min-height:20px;margin-bottom:8px;"></div>
+        <button id="wcSubmitBtn" type="submit" style="background:#0f766e;color:#fff;border:none;border-radius:10px;padding:11px 20px;font-size:14.5px;font-weight:700;cursor:pointer;">送出電郵 / Send Message</button>
+      </form>
+      <p style="margin-top:12px;font-size:13px;color:#475569;">您亦可在軟件內的「設定 → 聯絡我們」提交表單，或查閱 <a href="./privacy.html">隱私權政策（Privacy Policy）</a> 與 <a href="https://github.com/bearwu-cloud/egh-audio/issues" target="_blank" rel="noopener noreferrer">GitHub 專案支援頁</a>。</p>
     </div>
   </div>
+  <script>
+    var CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzklD1AKMRq6cQ5GzhTIYUmr7eSAIY7F5hbICdHSXlFIzhBFg3pLOZnIcAdvfvzIhKe4Q/exec';
+    function submitWebContactForm(e) {
+      e.preventDefault();
+      var emailEl = document.getElementById('wcEmail');
+      var subEl = document.getElementById('wcSubject');
+      var msgEl = document.getElementById('wcMessage');
+      var hpEl = document.getElementById('wcHp');
+      var stEl = document.getElementById('wcStatus');
+      var btn = document.getElementById('wcSubmitBtn');
+      var email = (emailEl.value || '').trim();
+      var subject = (subEl.value || '').trim();
+      var message = (msgEl.value || '').trim();
+      var hp = (hpEl.value || '').trim();
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        stEl.style.color = '#dc2626';
+        stEl.textContent = '請輸入有效的聯絡電郵地址！';
+        return false;
+      }
+      if (!subject || !message) {
+        stEl.style.color = '#dc2626';
+        stEl.textContent = '請填寫主題與內容！';
+        return false;
+      }
+      btn.disabled = true;
+      stEl.style.color = '#475569';
+      stEl.textContent = '正在傳送訊息...';
+      fetch(CONTACT_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          email: email,
+          subject: subject,
+          message: message,
+          hp: hp,
+          appVersion: 'support-web',
+          lang: 'zh-HK'
+        })
+      })
+      .then(function(r) { return r.json(); })
+      .then(function(res) {
+        btn.disabled = false;
+        if (res && res.ok) {
+          stEl.style.color = '#0f766e';
+          stEl.textContent = '已成功寄出！團隊收到後將盡快回覆至您的電郵。';
+          emailEl.value = '';
+          subEl.value = '';
+          msgEl.value = '';
+        } else {
+          stEl.style.color = '#dc2626';
+          stEl.textContent = (res && res.error) ? res.error : '傳送失敗，請稍後再試。';
+        }
+      })
+      .catch(function() {
+        btn.disabled = false;
+        stEl.style.color = '#dc2626';
+        stEl.textContent = '傳送失敗，請稍後再試或改用 GitHub 專案支援頁。';
+      });
+      return false;
+    }
+  </script>
 </body>
 </html>
