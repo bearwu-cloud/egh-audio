@@ -46,8 +46,16 @@
           <input id="wcEmail" type="email" required maxlength="160" placeholder="name@example.com" style="width:100%;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;" />
         </div>
         <div style="margin-bottom:10px;">
-          <label for="wcSubject" style="display:block;font-size:13px;font-weight:700;color:#334155;margin-bottom:4px;">內容主題（Subject）</label>
-          <input id="wcSubject" type="text" required maxlength="120" placeholder="例如：帳號查詢、功能建議、問題回報" style="width:100%;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;" />
+          <label for="wcSubject" style="display:block;font-size:13px;font-weight:700;color:#334155;margin-bottom:6px;">內容主題（可勾選預設項目或自行填寫 / Subject）</label>
+          <div id="wcPresetGrid" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+            <label style="display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1.5px solid #cbd5e1;border-radius:999px;font-size:12.5px;font-weight:700;color:#334155;cursor:pointer;background:#f8fafc;"><input type="checkbox" class="wc-preset-cb" value="程式錯誤回報" style="accent-color:#0f766e;" />程式錯誤回報</label>
+            <label style="display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1.5px solid #cbd5e1;border-radius:999px;font-size:12.5px;font-weight:700;color:#334155;cursor:pointer;background:#f8fafc;"><input type="checkbox" class="wc-preset-cb" value="功能建議" style="accent-color:#0f766e;" />功能建議</label>
+            <label style="display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1.5px solid #cbd5e1;border-radius:999px;font-size:12.5px;font-weight:700;color:#334155;cursor:pointer;background:#f8fafc;"><input type="checkbox" class="wc-preset-cb" value="帳戶與同步問題" style="accent-color:#0f766e;" />帳戶與同步問題</label>
+            <label style="display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1.5px solid #cbd5e1;border-radius:999px;font-size:12.5px;font-weight:700;color:#334155;cursor:pointer;background:#f8fafc;"><input type="checkbox" class="wc-preset-cb" value="試用與訂閱查詢" style="accent-color:#0f766e;" />試用與訂閱查詢</label>
+            <label style="display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1.5px solid #cbd5e1;border-radius:999px;font-size:12.5px;font-weight:700;color:#334155;cursor:pointer;background:#f8fafc;"><input type="checkbox" class="wc-preset-cb" value="動詞或語音修正" style="accent-color:#0f766e;" />動詞或語音修正</label>
+            <label style="display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1.5px solid #cbd5e1;border-radius:999px;font-size:12.5px;font-weight:700;color:#334155;cursor:pointer;background:#f8fafc;"><input type="checkbox" class="wc-preset-cb" value="學校／教師合作" style="accent-color:#0f766e;" />學校／教師合作</label>
+          </div>
+          <input id="wcSubject" type="text" maxlength="120" placeholder="例如：帳號查詢、功能建議、問題回報（可選填補充）" style="width:100%;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;" />
         </div>
         <div style="margin-bottom:10px;">
           <label for="wcMessage" style="display:block;font-size:13px;font-weight:700;color:#334155;margin-bottom:4px;">內容（Message）</label>
@@ -61,7 +69,7 @@
     </div>
   </div>
   <script>
-    var CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzklD1AKMRq6cQ5GzhTIYUmr7eSAIY7F5hbICdHSXlFIzhBFg3pLOZnIcAdvfvzIhKe4Q/exec';
+    var CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyzVuIaijnBLzSKRfbD4SIKRtYPOj0wKEXFVIwWpWYG2e5NWwGC4OMWnLTiry3N60nfPA/exec';
     function submitWebContactForm(e) {
       e.preventDefault();
       var emailEl = document.getElementById('wcEmail');
@@ -71,7 +79,10 @@
       var stEl = document.getElementById('wcStatus');
       var btn = document.getElementById('wcSubmitBtn');
       var email = (emailEl.value || '').trim();
-      var subject = (subEl.value || '').trim();
+      var customSub = (subEl.value || '').trim();
+      var presets = Array.prototype.slice.call(document.querySelectorAll('.wc-preset-cb:checked')).map(function(cb) { return cb.value; });
+      var presetPart = presets.length ? ('[' + presets.join(' / ') + ']') : '';
+      var subject = (presetPart && customSub) ? (presetPart + ' ' + customSub) : (presetPart || customSub);
       var message = (msgEl.value || '').trim();
       var hp = (hpEl.value || '').trim();
       if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -79,9 +90,14 @@
         stEl.textContent = '請輸入有效的聯絡電郵地址！';
         return false;
       }
-      if (!subject || !message) {
+      if (!subject) {
         stEl.style.color = '#dc2626';
-        stEl.textContent = '請填寫主題與內容！';
+        stEl.textContent = '請勾選預設主題或輸入內容主題！';
+        return false;
+      }
+      if (!message) {
+        stEl.style.color = '#dc2626';
+        stEl.textContent = '請填寫聯絡內容！';
         return false;
       }
       btn.disabled = true;
@@ -92,6 +108,7 @@
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify({
           email: email,
+          presets: presets,
           subject: subject,
           message: message,
           hp: hp,
@@ -108,6 +125,7 @@
           emailEl.value = '';
           subEl.value = '';
           msgEl.value = '';
+          document.querySelectorAll('.wc-preset-cb').forEach(function(cb) { cb.checked = false; });
         } else {
           stEl.style.color = '#dc2626';
           stEl.textContent = (res && res.error) ? res.error : '傳送失敗，請稍後再試。';
